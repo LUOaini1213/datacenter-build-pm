@@ -1,0 +1,972 @@
+year,quarter,campus,quarterly_pue,ttm_pue
+2026,1,Fleet,1.08,1.09
+2026,1,"Berkeley County, South Carolina",1.08,1.09
+2026,1,"Bristow, Virginia",1.07,1.09
+2026,1,"Central Ohio (Columbus), Ohio",1.06,1.06
+2026,1,"Central Ohio (Lancaster), Ohio",1.04,1.04
+2026,1,"Central Ohio (New Albany), Ohio",1.07,1.06
+2026,1,"Changua County, Taiwan",1.11,1.13
+2026,1,"Council Bluffs, Iowa",1.1,1.11
+2026,1,"Council Bluffs, Iowa (2nd facility)",1.07,1.08
+2026,1,"Douglas County, Georgia",1.07,1.09
+2026,1,"Dublin, Ireland",1.08,1.08
+2026,1,"Eemshaven, Netherlands",1.07,1.07
+2026,1,"Fredericia, Denmark",1.06,1.06
+2026,1,"Hamina, Finland",1.1,1.1
+2026,1,"Henderson, Nevada",1.08,1.09
+2026,1,"Inzai, Japan",1.08,1.1
+2026,1,"Jackson County, Alabama",1.09,1.1
+2026,1,"Lenoir, North Carolina",1.08,1.1
+2026,1,"Loudoun County, Virginia",1.07,1.08
+2026,1,"Loudoun County, Virginia (2nd facility)",1.08,1.08
+2026,1,"Mayes County, Oklahoma",1.08,1.11
+2026,1,"Mesa, Arizona",1.22,
+2026,1,"Midlothian, Texas",1.08,1.1
+2026,1,"Montgomery County, Tennessee",1.09,1.09
+2026,1,"Omaha, Nebraska",1.05,1.05
+2026,1,"Papillion, Nebraska",1.07,1.09
+2026,1,"Quilicura, Chile",1.08,1.08
+2026,1,"Red Oak, Texas",1.1,
+2026,1,Singapore,1.12,1.12
+2026,1,Singapore (2nd facility),1.14,1.14
+2026,1,"St. Ghislain, Belgium",1.07,1.08
+2026,1,"Storey County, Nevada",1.11,1.15
+2026,1,"The Dalles, Oregon",1.1,1.1
+2026,1,"The Dalles, Oregon (2nd facility)",1.06,1.06
+2026,1,"The Dalles, Oregon (3rd facility)",1.07,
+2026,2,Fleet,1.10,1.09
+2026,2,"Berkeley County, South Carolina",1.11,1.10
+2026,2,"Bristow, Virginia",1.10,1.09
+2026,2,"Central Ohio (Columbus), Ohio",1.06,1.06
+2026,2,"Central Ohio (Lancaster), Ohio",1.04,1.04
+2026,2,"Central Ohio (New Albany), Ohio",1.08,1.07
+2026,2,"Changua County, Taiwan",1.13,1.13
+2026,2,"Council Bluffs, Iowa",1.12,1.11
+2026,2,"Council Bluffs, Iowa (2nd facility)",1.08,1.08
+2026,2,"Douglas County, Georgia",1.10,1.09
+2026,2,"Dublin, Ireland",1.08,1.08
+2026,2,"Eemshaven, Netherlands",1.07,1.07
+2026,2,"Fort Wayne, Indiana",1.05,
+2026,2,"Fredericia, Denmark",1.06,1.06
+2026,2,"Hamina, Finland",1.09,1.09
+2026,2,"Henderson, Nevada",1.10,1.09
+2026,2,"Inzai, Japan",1.11,1.10
+2026,2,"Jackson County, Alabama",1.12,1.11
+2026,2,"Lenoir, North Carolina",1.10,1.10
+2026,2,"Loudoun County, Virginia",1.09,1.08
+2026,2,"Loudoun County, Virginia (2nd facility)",1.09,1.08
+2026,2,"Mayes County, Oklahoma",1.11,1.11
+2026,2,"Mesa, Arizona",1.28,
+2026,2,"Midlothian, Texas",1.12,1.11
+2026,2,"Montgomery County, Tennessee",1.12,1.09
+2026,2,"Omaha, Nebraska",1.06,1.05
+2026,2,"Papillion, Nebraska",1.09,1.09
+2026,2,"Quilicura, Chile",1.07,1.08
+2026,2,"Red Oak, Texas",1.14,
+2026,2,Singapore,1.13,1.12
+2026,2,Singapore (2nd facility),1.17,1.15
+2026,2,"St. Ghislain, Belgium",1.08,1.08
+2026,2,"Storey County, Nevada",1.17,1.15
+2026,2,"The Dalles, Oregon",1.10,1.10
+2026,2,"The Dalles, Oregon (2nd facility)",1.07,1.06
+2026,2,"The Dalles, Oregon (3rd facility)",1.08,1.08
+2025,1,Fleet,1.08,1.09
+2025,1,"Berkeley County, South Carolina",1.07,1.1
+2025,1,"Bristow, Virginia",1.07,
+2025,1,"Central Ohio (Columbus), Ohio",1.05,1.05
+2025,1,"Central Ohio (Lancaster), Ohio",1.04,1.04
+2025,1,"Central Ohio (New Albany), Ohio",1.05,1.06
+2025,1,"Changua County, Taiwan",1.1,1.12
+2025,1,"Council Bluffs, Iowa",1.1,1.11
+2025,1,"Council Bluffs, Iowa (2nd facility)",1.07,1.07
+2025,1,"Douglas County, Georgia",1.08,1.09
+2025,1,"Dublin, Ireland",1.08,1.08
+2025,1,"Eemshaven, Netherlands",1.07,1.08
+2025,1,"Fredericia, Denmark",1.07,1.07
+2025,1,"Hamina, Finland",1.09,1.1
+2025,1,"Henderson, Nevada",1.07,1.09
+2025,1,"Inzai, Japan",1.12,
+2025,1,"Jackson County, Alabama",1.09,1.1
+2025,1,"Lenoir, North Carolina",1.08,1.13
+2025,1,"Loudoun County, Virginia",1.07,1.09
+2025,1,"Loudoun County, Virginia (2nd facility)",1.07,1.08
+2025,1,"Mayes County, Oklahoma",1.09,1.11
+2025,1,"Midlothian, Texas",1.08,1.1
+2025,1,"Montgomery County, Tennessee",1.08,1.1
+2025,1,"Omaha, Nebraska",1.06,
+2025,1,"Papillion, Nebraska",1.08,1.09
+2025,1,"Quilicura, Chile",1.09,1.09
+2025,1,Singapore,1.12,1.13
+2025,1,Singapore (2nd facility),1.14,1.15
+2025,1,"St. Ghislain, Belgium",1.07,1.08
+2025,1,"Storey County, Nevada",1.09,1.14
+2025,1,"The Dalles, Oregon",1.1,1.1
+2025,1,"The Dalles, Oregon (2nd facility)",1.06,1.07
+2025,2,Fleet,1.10,1.09
+2025,2,"Berkeley County, South Carolina",1.11,1.10
+2025,2,"Bristow, Virginia",1.08,1.07
+2025,2,"Central Ohio (Columbus), Ohio",1.05,1.05
+2025,2,"Central Ohio (Lancaster), Ohio",1.04,1.04
+2025,2,"Central Ohio (New Albany), Ohio",1.07,1.06
+2025,2,"Changua County, Taiwan",1.14,1.13
+2025,2,"Council Bluffs, Iowa",1.11,1.11
+2025,2,"Council Bluffs, Iowa (2nd facility)",1.08,1.07
+2025,2,"Douglas County, Georgia",1.10,1.09
+2025,2,"Dublin, Ireland",1.08,1.08
+2025,2,"Eemshaven, Netherlands",1.07,1.07
+2025,2,"Fredericia, Denmark",1.06,1.07
+2025,2,"Hamina, Finland",1.09,1.10
+2025,2,"Henderson, Nevada",1.09,1.09
+2025,2,"Inzai, Japan",1.14,
+2025,2,"Jackson County, Alabama",1.11,1.10
+2025,2,"Lenoir, North Carolina",1.10,1.13
+2025,2,"Loudoun County, Virginia",1.08,1.08
+2025,2,"Loudoun County, Virginia (2nd facility)",1.08,1.08
+2025,2,"Mayes County, Oklahoma",1.16,1.12
+2025,2,"Midlothian, Texas",1.11,1.10
+2025,2,"Montgomery County, Tennessee",1.11,1.10
+2025,2,"Omaha, Nebraska",1.04,
+2025,2,"Papillion, Nebraska",1.09,1.09
+2025,2,"Quilicura, Chile",1.08,1.09
+2025,2,Singapore,1.13,1.13
+2025,2,Singapore (2nd facility),1.15,1.14
+2025,2,"St. Ghislain, Belgium",1.08,1.08
+2025,2,"Storey County, Nevada",1.16,1.14
+2025,2,"The Dalles, Oregon",1.10,1.10
+2025,2,"The Dalles, Oregon (2nd facility)",1.06,1.06
+2025,3,Fleet,1.11,1.09
+2025,3,"Berkeley County, South Carolina",1.12,1.10
+2025,3,"Bristow, Virginia",1.12,1.09
+2025,3,"Central Ohio (Columbus), Ohio",1.07,1.06
+2025,3,"Central Ohio (Lancaster), Ohio",1.04,1.04
+2025,3,"Central Ohio (New Albany), Ohio",1.07,1.06
+2025,3,"Changua County, Taiwan",1.16,1.13
+2025,3,"Council Bluffs, Iowa",1.14,1.11
+2025,3,"Council Bluffs, Iowa (2nd facility)",1.10,1.08
+2025,3,"Douglas County, Georgia",1.12,1.09
+2025,3,"Dublin, Ireland",1.08,1.08
+2025,3,"Eemshaven, Netherlands",1.08,1.07
+2025,3,"Fredericia, Denmark",1.06,1.07
+2025,3,"Hamina, Finland",1.10,1.10
+2025,3,"Henderson, Nevada",1.12,1.09
+2025,3,"Inzai, Japan",1.14,1.14
+2025,3,"Jackson County, Alabama",1.13,1.10
+2025,3,"Lenoir, North Carolina",1.12,1.10
+2025,3,"Loudoun County, Virginia",1.10,1.08
+2025,3,"Loudoun County, Virginia (2nd facility)",1.10,1.08
+2025,3,"Mayes County, Oklahoma",1.15,1.12
+2025,3,"Midlothian, Texas",1.13,1.10
+2025,3,"Montgomery County, Tennessee",1.10,1.10
+2025,3,"Omaha, Nebraska",1.04,
+2025,3,"Papillion, Nebraska",1.11,1.09
+2025,3,"Quilicura, Chile",1.08,1.09
+2025,3,Singapore,1.12,1.13
+2025,3,Singapore (2nd facility),1.15,1.14
+2025,3,"St. Ghislain, Belgium",1.08,1.08
+2025,3,"Storey County, Nevada",1.22,1.15
+2025,3,"The Dalles, Oregon",1.11,1.10
+2025,3,"The Dalles, Oregon (2nd facility)",1.08,1.07
+2025,3,"The Dalles, Oregon (3rd facility)",1.09,
+2025,4,Fleet,1.08,1.09
+2025,4,"Berkeley County, South Carolina",1.08,1.09
+2025,4,"Bristow, Virginia",1.07,1.09
+2025,4,"Central Ohio (Columbus), Ohio",1.05,1.06
+2025,4,"Central Ohio (Lancaster), Ohio",1.04,1.04
+2025,4,"Central Ohio (New Albany), Ohio",1.06,1.06
+2025,4,"Changua County, Taiwan",1.12,1.13
+2025,4,"Council Bluffs, Iowa",1.09,1.11
+2025,4,"Council Bluffs, Iowa (2nd facility)",1.07,1.08
+2025,4,"Douglas County, Georgia",1.07,1.09
+2025,4,"Dublin, Ireland",1.08,1.08
+2025,4,"Eemshaven, Netherlands",1.07,1.07
+2025,4,"Fredericia, Denmark",1.06,1.07
+2025,4,"Hamina, Finland",1.09,1.10
+2025,4,"Henderson, Nevada",1.08,1.09
+2025,4,"Inzai, Japan",1.07,1.11
+2025,4,"Jackson County, Alabama",1.09,1.10
+2025,4,"Lenoir, North Carolina",1.08,1.10
+2025,4,"Loudoun County, Virginia",1.07,1.08
+2025,4,"Loudoun County, Virginia (2nd facility)",1.07,1.08
+2025,4,"Mayes County, Oklahoma",1.09,1.12
+2025,4,"Midlothian, Texas",1.09,1.10
+2025,4,"Montgomery County, Tennessee",1.06,1.09
+2025,4,"Omaha, Nebraska",1.05,1.05
+2025,4,"Papillion, Nebraska",1.07,1.09
+2025,4,"Quilicura, Chile",1.08,1.08
+2025,4,Singapore,1.12,1.12
+2025,4,Singapore (2nd facility),1.14,1.14
+2025,4,"St. Ghislain, Belgium",1.07,1.08
+2025,4,"Storey County, Nevada",1.11,1.14
+2025,4,"The Dalles, Oregon",1.10,1.10
+2025,4,"The Dalles, Oregon (2nd facility)",1.06,1.06
+2025,4,"The Dalles, Oregon (3rd facility)",1.07,
+2024,1,Fleet,1.08,1.09
+2024,1,"Douglas County, Georgia",1.07,1.09
+2024,1,"Lenoir, North Carolina",1.08,1.10
+2024,1,"Berkeley County, South Carolina",1.08,1.10
+2024,1,"Montgomery County, Tennessee",1.09,1.10
+2024,1,"Jackson County, Alabama",1.08,1.10
+2024,1,"Loudoun County, Virginia",1.08,1.09
+2024,1,"Loudoun County, Virginia (2nd facility)",1.07,1.08
+2024,1,"New Albany, Ohio",1.08,1.09
+2024,1,"Council Bluffs, Iowa",1.12,1.12
+2024,1,"Council Bluffs, Iowa (2nd facility)",1.07,1.08
+2024,1,"Papillion, Nebraska",1.09,1.09
+2024,1,"Mayes County, Oklahoma",1.08,1.10
+2024,1,"Midlothian, Texas",1.09,1.12
+2024,1,"The Dalles, Oregon",1.10,1.10
+2024,1,"The Dalles, Oregon (2nd facility)",1.06,1.07
+2024,1,"Henderson, Nevada",1.07,1.08
+2024,1,"Storey County, Nevada",1.12,1.17
+2024,1,"Dublin, Ireland",1.08,1.08
+2024,1,"St. Ghislain, Belgium",1.08,1.09
+2024,1,"Eemshaven, Netherlands",1.07,1.07
+2024,1,"Fredericia, Denmark",1.09,1.09
+2024,1,"Hamina, Finland",1.09,1.09
+2024,1,"Changua County, Taiwan",1.10,1.12
+2024,1,Singapore,1.13,1.13
+2024,1,Singapore (2nd facility),1.16,1.18
+2024,1,"Quilicura, Chile",1.11,1.10
+2024,2,Fleet,1.10,1.10
+2024,2,"Douglas County, Georgia",1.10,1.09
+2024,2,"Lenoir, North Carolina",1.11,1.10
+2024,2,"Berkeley County, South Carolina",1.11,1.10
+2024,2,"Montgomery County, Tennessee",1.11,1.10
+2024,2,"Jackson County, Alabama",1.11,1.10
+2024,2,"Loudoun County, Virginia",1.09,1.09
+2024,2,"Loudoun County, Virginia (2nd facility)",1.08,1.08
+2024,2,"New Albany, Ohio",1.09,1.09
+2024,2,"Council Bluffs, Iowa",1.11,1.12
+2024,2,"Council Bluffs, Iowa (2nd facility)",1.07,1.07
+2024,2,"Papillion, Nebraska",1.09,1.09
+2024,2,"Mayes County, Oklahoma",1.12,1.11
+2024,2,"Midlothian, Texas",1.12,1.11
+2024,2,"The Dalles, Oregon",1.10,1.10
+2024,2,"The Dalles, Oregon (2nd facility)",1.06,1.06
+2024,2,"Henderson, Nevada",1.09,1.08
+2024,2,"Storey County, Nevada",1.16,1.16
+2024,2,"Dublin, Ireland",1.08,1.08
+2024,2,"St. Ghislain, Belgium",1.08,1.08
+2024,2,"Eemshaven, Netherlands",1.08,1.08
+2024,2,"Fredericia, Denmark",1.08,1.09
+2024,2,"Hamina, Finland",1.10,1.10
+2024,2,"Changua County, Taiwan",1.13,1.12
+2024,2,Singapore,1.13,1.13
+2024,2,Singapore (2nd facility),1.15,1.17
+2024,2,"Quilicura, Chile",1.09,1.10
+2024,3,Fleet,1.11,1.1
+2024,3,"Douglas County, Georgia",1.12,1.09
+2024,3,"Lenoir, North Carolina",1.24,1.13
+2024,3,"Berkeley County, South Carolina",1.13,1.10
+2024,3,"Montgomery County, Tennessee",1.13,1.10
+2024,3,"Jackson County, Alabama",1.13,1.10
+2024,3,"Loudoun County, Virginia",1.11,1.09
+2024,3,"Loudoun County, Virginia (2nd facility)",1.09,1.08
+2024,3,"Central Ohio (Columbus), Ohio",1.05,
+2024,3,"Central Ohio (New Albany), Ohio",1.07,1.08
+2024,3,"Central Ohio (Lancaster), Ohio",1.04,
+2024,3,"Council Bluffs, Iowa",1.13,1.11
+2024,3,"Council Bluffs, Iowa (2nd facility)",1.08,1.07
+2024,3,"Papillion, Nebraska",1.1,1.09
+2024,3,"Mayes County, Oklahoma",1.14,1.11
+2024,3,"Midlothian, Texas",1.13,1.11
+2024,3,"The Dalles, Oregon",1.11,1.10
+2024,3,"The Dalles, Oregon (2nd facility)",1.08,1.07
+2024,3,"Henderson, Nevada",1.11,1.09
+2024,3,"Storey County, Nevada",1.22,1.17
+2024,3,"Dublin, Ireland",1.07,1.08
+2024,3,"St. Ghislain, Belgium",1.08,1.08
+2024,3,"Eemshaven, Netherlands",1.08,1.08
+2024,3,"Fredericia, Denmark",1.07,1.08
+2024,3,"Hamina, Finland",1.1,1.10
+2024,3,"Changua County, Taiwan",1.15,1.12
+2024,3,Singapore,1.13,1.13
+2024,3,Singapore (2nd facility),1.15,1.16
+2024,3,"Quilicura, Chile",1.09,1.10
+2024,4,Fleet,1.08,1.09
+2024,4,"Berkeley County, South Carolina",1.08,1.1
+2024,4,"Central Ohio (Columbus), Ohio",1.05,1.06
+2024,4,"Central Ohio (Lancaster), Ohio",1.04,
+2024,4,"Central Ohio (New Albany), Ohio",1.05,1.07
+2024,4,"Changua County, Taiwan",1.12,1.13
+2024,4,"Council Bluffs, Iowa",1.09,1.11
+2024,4,"Council Bluffs, Iowa (2nd facility)",1.06,1.07
+2024,4,"Douglas County, Georgia",1.08,1.09
+2024,4,"Dublin, Ireland",1.08,1.08
+2024,4,"Eemshaven, Netherlands",1.07,1.08
+2024,4,"Fredericia, Denmark",1.07,1.07
+2024,4,"Hamina, Finland",1.09,1.1
+2024,4,"Henderson, Nevada",1.08,1.09
+2024,4,"Inzai, Japan",1.15,
+2024,4,"Jackson County, Alabama",1.09,1.1
+2024,4,"Lenoir, North Carolina",1.08,1.13
+2024,4,"Loudoun County, Virginia",1.07,1.09
+2024,4,"Loudoun County, Virginia (2nd facility)",1.07,1.08
+2024,4,"Mayes County, Oklahoma",1.09,1.11
+2024,4,"Midlothian, Texas",1.08,1.1
+2024,4,"Montgomery County, Tennessee",1.08,1.1
+2024,4,"Papillion, Nebraska",1.08,1.09
+2024,4,"Quilicura, Chile",1.09,1.09
+2024,4,RLF- New Campus,1.06,
+2024,4,Singapore,1.13,1.13
+2024,4,Singapore (2nd facility),1.14,1.15
+2024,4,"St. Ghislain, Belgium",1.07,1.08
+2024,4,"Storey County, Nevada",1.11,1.16
+2024,4,"The Dalles, Oregon",1.1,1.1
+2024,4,"The Dalles, Oregon (2nd facility)",1.06,1.06
+2023,1,Fleet,1.08,1.10
+2023,1,"Douglas County, Georgia",1.07,1.09
+2023,1,"Lenoir, North Carolina",1.08,1.09
+2023,1,"Lowcountry, South Carolina",1.08,1.10
+2023,1,"Montgomery County, Tennessee",1.10,1.11
+2023,1,"Jackson County, Alabama",1.09,1.11
+2023,1,"Loudoun County, Virginia",1.07,1.08
+2023,1,"Loudoun County, Virginia (2nd facility)",1.07,1.08
+2023,1,"New Albany, Ohio",1.13,1.14
+2023,1,"Council Bluffs, Iowa",1.10,1.11
+2023,1,"Council Bluffs, Iowa (2nd facility)",1.07,1.08
+2023,1,"Papillion, Nebraska",1.12,1.12
+2023,1,"Mayes County, Oklahoma",1.08,1.10
+2023,1,"Midlothian, Texas",1.11,1.14
+2023,1,"The Dalles, Oregon",1.09,1.10
+2023,1,"The Dalles, Oregon (2nd facility)",1.07,1.07
+2023,1,"Henderson, Nevada",1.07,1.10
+2023,1,"Storey County, Nevada",1.18,
+2023,1,"Dublin, Ireland",1.09,1.09
+2023,1,"St. Ghislain, Belgium",1.09,1.09
+2023,1,"Eemshaven, Netherlands",1.07,1.07
+2023,1,"Fredericia, Denmark",1.12,1.11
+2023,1,"Hamina, Finland",1.09,1.09
+2023,1,"Changhua County, Taiwan",1.09,1.12
+2023,1,Singapore,1.13,1.13
+2023,1,Singapore (2nd facility),1.19,1.20
+2023,1,"Quilicura, Chile",1.09,1.09
+2023,2,Fleet,1.10,1.10
+2023,2,"Douglas County, Georgia",1.09,1.09
+2023,2,"Lenoir, North Carolina",1.09,1.09
+2023,2,"Lowcountry, South Carolina",1.11,1.10
+2023,2,"Montgomery County, Tennessee",1.10,1.10
+2023,2,"Jackson County, Alabama",1.11,1.11
+2023,2,"Loudoun County, Virginia",1.08,1.08
+2023,2,"Loudoun County, Virginia (2nd facility)",1.08,1.08
+2023,2,"New Albany, Ohio",1.10,1.13
+2023,2,"Council Bluffs, Iowa",1.11,1.11
+2023,2,"Council Bluffs, Iowa (2nd facility)",1.08,1.08
+2023,2,"Papillion, Nebraska",1.09,1.11
+2023,2,"Mayes County, Oklahoma",1.10,1.10
+2023,2,"Midlothian, Texas",1.14,1.14
+2023,2,"The Dalles, Oregon",1.10,1.10
+2023,2,"The Dalles, Oregon (2nd facility)",1.07,1.06
+2023,2,"Henderson, Nevada",1.08,1.09
+2023,2,"Storey County, Nevada",1.20,1.22
+2023,2,"Dublin, Ireland",1.08,1.09
+2023,2,"St. Ghislain, Belgium",1.08,1.09
+2023,2,"Eemshaven, Netherlands",1.07,1.07
+2023,2,"Fredericia, Denmark",1.10,1.11
+2023,2,"Hamina, Finland",1.09,1.09
+2023,2,"Changhua County, Taiwan",1.13,1.12
+2023,2,Singapore,1.13,1.13
+2023,2,Singapore (2nd facility),1.19,1.20
+2023,2,"Quilicura, Chile",1.09,1.09
+2023,3,Fleet,1.12,1.10
+2023,3,"Douglas County, Georgia",1.13,1.09
+2023,3,"Lenoir, North Carolina",1.12,1.09
+2023,3,"Lowcountry, South Carolina",1.14,1.11
+2023,3,"Montgomery County, Tennessee",1.13,1.10
+2023,3,"Jackson County, Alabama",1.13,1.11
+2023,3,"Loudoun County, Virginia",1.10,1.08
+2023,3,"Loudoun County, Virginia (2nd facility)",1.11,1.08
+2023,3,"New Albany, Ohio",1.11,1.11
+2023,3,"Council Bluffs, Iowa",1.14,1.11
+2023,3,"Council Bluffs, Iowa (2nd facility)",1.09,1.08
+2023,3,"Papillion, Nebraska",1.10,1.10
+2023,3,"Mayes County, Oklahoma",1.14,1.10
+2023,3,"Midlothian, Texas",1.16,1.13
+2023,3,"The Dalles, Oregon",1.10,1.10
+2023,3,"The Dalles, Oregon (2nd facility)",1.08,1.06
+2023,3,"Henderson, Nevada",1.10,1.09
+2023,3,"Storey County, Nevada",1.24,1.21
+2023,3,"Dublin, Ireland",1.08,1.09
+2023,3,"St. Ghislain, Belgium",1.09,1.09
+2023,3,"Eemshaven, Netherlands",1.09,1.07
+2023,3,"Fredericia, Denmark",1.08,1.11
+2023,3,"Hamina, Finland",1.10,1.09
+2023,3,"Changua County, Taiwan",1.15,1.12
+2023,3,Singapore,1.13,1.13
+2023,3,Singapore (2nd facility),1.19,1.19
+2023,3,"Quilicura, Chile",1.09,1.09
+2023,4,Fleet,1.08,1.10
+2023,4,"Douglas County, Georgia",1.08,1.09
+2023,4,"Lenoir, North Carolina",1.08,1.09
+2023,4,"Lowcountry, South Carolina",1.08,1.10
+2023,4,"Montgomery County, Tennessee",1.09,1.10
+2023,4,"Jackson County, Alabama",1.09,1.10
+2023,4,"Loudoun County, Virginia",1.09,1.08
+2023,4,"Loudoun County, Virginia (2nd facility)",1.07,1.08
+2023,4,"New Albany, Ohio",1.08,1.10
+2023,4,"Council Bluffs, Iowa",1.10,1.11
+2023,4,"Council Bluffs, Iowa (2nd facility)",1.07,1.08
+2023,4,"Papillion, Nebraska",1.08,1.09
+2023,4,"Mayes County, Oklahoma",1.08,1.10
+2023,4,"Midlothian, Texas",1.10,1.13
+2023,4,"The Dalles, Oregon",1.10,1.10
+2023,4,"The Dalles, Oregon (2nd facility)",1.06,1.07
+2023,4,"Henderson, Nevada",1.07,1.08
+2023,4,"Storey County, Nevada",1.14,1.19
+2023,4,"Dublin, Ireland",1.08,1.08
+2023,4,"St. Ghislain, Belgium",1.08,1.09
+2023,4,"Eemshaven, Netherlands",1.07,1.08
+2023,4,"Fredericia, Denmark",1.10,1.10
+2023,4,"Hamina, Finland",1.09,1.09
+2023,4,"Changua County, Taiwan",1.11,1.12
+2023,4,Singapore,1.13,1.13
+2023,4,Singapore (2nd facility),1.17,1.19
+2023,4,"Quilicura, Chile",1.09,1.09
+2022,1,Fleet,1.09,1.10
+2022,1,"Douglas County, Georgia",1.08,1.09
+2022,1,"Lenoir, North Carolina",1.08,1.09
+2022,1,"Lowcountry, South Carolina",1.08,1.10
+2022,1,"Montgomery County, Tennessee",1.11,1.11
+2022,1,"Jackson County, Alabama",1.10,1.12
+2022,1,"Loudoun County, Virginia",1.07,1.09
+2022,1,"Loudoun County, Virginia (2nd facility)",1.08,1.11
+2022,1,"New Albany, Ohio",1.14,
+2022,1,"Council Bluffs, Iowa",1.11,1.11
+2022,1,"Council Bluffs, Iowa (2nd facility)",1.07,1.09
+2022,1,"Papillion, Nebraska",1.18,
+2022,1,"Mayes County, Oklahoma",1.08,1.10
+2022,1,"Midlothian, Texas",1.16,
+2022,1,"The Dalles, Oregon",1.10,1.11
+2022,1,"The Dalles, Oregon (2nd facility)",1.08,1.06
+2022,1,"Henderson, Nevada",1.09,
+2022,1,"Dublin, Ireland",1.09,1.09
+2022,1,"St. Ghislain, Belgium",1.08,1.08
+2022,1,"Eemshaven, Netherlands",1.06,1.08
+2022,1,"Fredericia, Denmark",1.13,
+2022,1,"Hamina, Finland",1.09,1.09
+2022,1,"Changua County, Taiwan",1.10,1.12
+2022,1,Singapore,1.13,1.13
+2022,1,Singapore (2nd facility),1.23,
+2022,1,"Quilicura, Chile",1.10,1.09
+2022,2,Fleet,1.10,1.10
+2022,2,"Douglas County, Georgia",1.10,1.09
+2022,2,"Lenoir, North Carolina",1.09,1.09
+2022,2,"Lowcountry, South Carolina",1.10,1.10
+2022,2,"Montgomery County, Tennessee",1.12,1.11
+2022,2,"Jackson County, Alabama",1.12,1.12
+2022,2,"Loudoun County, Virginia",1.09,1.09
+2022,2,"Loudoun County, Virginia (2nd facility)",1.09,1.10
+2022,2,"New Albany, Ohio",1.13,
+2022,2,"Council Bluffs, Iowa",1.12,1.12
+2022,2,"Council Bluffs, Iowa (2nd facility)",1.08,1.09
+2022,2,"Papillion, Nebraska",1.12,
+2022,2,"Mayes County, Oklahoma",1.11,1.10
+2022,2,"Midlothian, Texas",1.18,
+2022,2,"The Dalles, Oregon",1.09,1.11
+2022,2,"The Dalles, Oregon (2nd facility)",1.07,1.07
+2022,2,"Henderson, Nevada",1.10,
+2022,2,"Dublin, Ireland",1.09,1.09
+2022,2,"St. Ghislain, Belgium",1.09,1.09
+2022,2,"Eemshaven, Netherlands",1.07,1.08
+2022,2,"Fredericia, Denmark",1.11,
+2022,2,"Hamina, Finland",1.09,1.09
+2022,2,"Changua County, Taiwan",1.13,1.12
+2022,2,Singapore,1.14,1.13
+2022,2,Singapore (2nd facility),1.23,
+2022,2,"Quilicura, Chile",1.09,1.10
+2022,3,Fleet,1.12,1.10
+2022,3,"Douglas County, Georgia",1.12,1.09
+2022,3,"Lenoir, North Carolina",1.11,1.09
+2022,3,"Lowcountry, South Carolina",1.13,1.10
+2022,3,"Montgomery County, Tennessee",1.14,1.12
+2022,3,"Jackson County, Alabama",1.14,1.12
+2022,3,"Loudoun County, Virginia",1.11,1.09
+2022,3,"Loudoun County, Virginia (2nd facility)",1.11,1.10
+2022,3,"New Albany, Ohio",1.18,
+2022,3,"Council Bluffs, Iowa",1.14,1.12
+2022,3,"Council Bluffs, Iowa (2nd facility)",1.10,1.08
+2022,3,"Papillion, Nebraska",1.13,1.14
+2022,3,"Mayes County, Oklahoma",1.13,1.10
+2022,3,"Midlothian, Texas",1.19,1.18
+2022,3,"The Dalles, Oregon",1.10,1.10
+2022,3,"The Dalles, Oregon (2nd facility)",1.08,1.07
+2022,3,"Henderson, Nevada",1.15,1.12
+2022,3,"Storey County, Nevada",1.29,
+2022,3,"Dublin, Ireland",1.09,1.09
+2022,3,"St. Ghislain, Belgium",1.09,1.09
+2022,3,"Eemshaven, Netherlands",1.08,1.07
+2022,3,"Fredericia, Denmark",1.11,
+2022,3,"Hamina, Finland",1.09,1.09
+2022,3,"Changua County, Taiwan",1.14,1.12
+2022,3,Singapore,1.13,1.13
+2022,3,Singapore (2nd facility),1.21,
+2022,3,"Quilicura, Chile",1.09,1.09
+2022,4,Fleet,1.08,1.10
+2022,4,"Douglas County, Georgia",1.07,1.09
+2022,4,"Lenoir, North Carolina",1.08,1.09
+2022,4,"Lowcountry, South Carolina",1.08,1.10
+2022,4,"Montgomery County, Tennessee",1.08,1.11
+2022,4,"Jackson County, Alabama",1.10,1.12
+2022,4,"Loudoun County, Virginia",1.07,1.09
+2022,4,"Loudoun County, Virginia (2nd facility)",1.07,1.09
+2022,4,"New Albany, Ohio",1.13,1.14
+2022,4,"Council Bluffs, Iowa",1.10,1.12
+2022,4,"Council Bluffs, Iowa (2nd facility)",1.07,1.08
+2022,4,"Papillion, Nebraska",1.10,1.13
+2022,4,"Mayes County, Oklahoma",1.07,1.10
+2022,4,"Midlothian, Texas",1.12,1.16
+2022,4,"The Dalles, Oregon",1.09,1.10
+2022,4,"The Dalles, Oregon (2nd facility)",1.05,1.07
+2022,4,"Henderson, Nevada",1.09,1.11
+2022,4,"Storey County, Nevada",1.20,
+2022,4,"Dublin, Ireland",1.09,1.09
+2022,4,"St. Ghislain, Belgium",1.09,1.09
+2022,4,"Eemshaven, Netherlands",1.07,1.07
+2022,4,"Fredericia, Denmark",1.12,1.12
+2022,4,"Hamina, Finland",1.09,1.09
+2022,4,"Changua County, Taiwan",1.11,1.12
+2022,4,Singapore,1.13,1.13
+2022,4,Singapore (2nd facility),1.19,1.21
+2022,4,"Quilicura, Chile",1.09,1.09
+2021,1,Fleet,1.09,1.10
+2021,1,"Douglas County, Georgia",1.08,1.10
+2021,1,"Lenoir, North Carolina",1.08,1.09
+2021,1,"Lowcountry, South Carolina",1.08,1.11
+2021,1,"Montgomery County, Tennessee",1.09,1.14
+2021,1,"Jackson County, Alabama",1.11,1.16
+2021,1,"Loudoun County, Virginia",1.10,
+2021,1,"Loudoun County, Virginia (2nd facility)",1.14,
+2021,1,"Council Bluffs, Iowa",1.11,1.11
+2021,1,"Council Bluffs, Iowa (2nd facility)",1.08,1.09
+2021,1,"Mayes County, Oklahoma",1.08,1.11
+2021,1,"The Dalles, Oregon",1.10,1.10
+2021,1,"The Dalles, Oregon (2nd facility)",1.06,1.07
+2021,1,"Dublin, Ireland",1.09,1.09
+2021,1,"St. Ghislain, Belgium",1.09,1.09
+2021,1,"Eemshaven, Netherlands",1.08,1.09
+2021,1,"Hamina, Finland",1.09,1.09
+2021,1,"Changhua County, Taiwan",1.10,1.12
+2021,1,Singapore,1.12,1.13
+2021,1,"Quilicura, Chile",1.09,1.08
+2021,2,Fleet,1.10,1.10
+2021,2,"Douglas County, Georgia",1.09,1.10
+2021,2,"Lenoir, North Carolina",1.10,1.09
+2021,2,"Lowcountry, South Carolina",1.11,1.11
+2021,2,"Montgomery County, Tennessee",1.10,1.12
+2021,2,"Jackson County, Alabama",1.13,1.14
+2021,2,"Loudoun County, Virginia",1.10,
+2021,2,"Loudoun County, Virginia (2nd facility)",1.15,
+2021,2,"Council Bluffs, Iowa",1.11,1.11
+2021,2,"Council Bluffs, Iowa (2nd facility)",1.09,1.09
+2021,2,"Mayes County, Oklahoma",1.11,1.11
+2021,2,"The Dalles, Oregon",1.11,1.10
+2021,2,"The Dalles, Oregon (2nd facility)",1.06,1.06
+2021,2,"Dublin, Ireland",1.10,1.09
+2021,2,"St. Ghislain, Belgium",1.08,1.09
+2021,2,"Eemshaven, Netherlands",1.08,1.09
+2021,2,"Hamina, Finland",1.09,1.09
+2021,2,"Changua County, Taiwan",1.13,1.12
+2021,2,Singapore,1.13,1.13
+2021,2,"Quilicura, Chile",1.08,1.08
+2021,3,Fleet,1.12,1.10
+2021,3,"Douglas County, Georgia",1.12,1.10
+2021,3,"Lenoir, North Carolina",1.11,1.09
+2021,3,"Lowcountry, South Carolina",1.13,1.11
+2021,3,"Montgomery County, Tennessee",1.14,1.11
+2021,3,"Jackson County, Alabama",1.15,1.13
+2021,3,"Loudoun County, Virginia",1.11,
+2021,3,"Loudoun County, Virginia (2nd facility)",1.16,
+2021,3,"Council Bluffs, Iowa",1.13,1.11
+2021,3,"Council Bluffs, Iowa (2nd facility)",1.11,1.09
+2021,3,"Mayes County, Oklahoma",1.14,1.11
+2021,3,"The Dalles, Oregon",1.12,1.11
+2021,3,"The Dalles, Oregon (2nd facility)",1.07,1.06
+2021,3,"Dublin, Ireland",1.09,1.09
+2021,3,"St. Ghislain, Belgium",1.09,1.08
+2021,3,"Eemshaven, Netherlands",1.09,1.09
+2021,3,"Hamina, Finland",1.09,1.09
+2021,3,"Changua County, Taiwan",1.14,1.12
+2021,3,Singapore,1.13,1.13
+2021,3,"Quilicura, Chile",1.10,1.09
+2021,4,Fleet,1.09,1.10
+2021,4,"Douglas County, Georgia",1.08,1.09
+2021,4,"Lenoir, North Carolina",1.08,1.09
+2021,4,"Lowcountry, South Carolina",1.09,1.10
+2021,4,"Montgomery County, Tennessee",1.09,1.10
+2021,4,"Jackson County, Alabama",1.11,1.13
+2021,4,"Loudoun County, Virginia",1.09,1.10
+2021,4,"Loudoun County, Virginia (2nd facility)",1.09,1.13
+2021,4,"Council Bluffs, Iowa",1.10,1.12
+2021,4,"Council Bluffs, Iowa (2nd facility)",1.07,1.09
+2021,4,"Papillion, Nebraska",1.15,
+2021,4,"Mayes County, Oklahoma",1.08,1.10
+2021,4,"Midlothian, Texas",1.17,
+2021,4,"The Dalles, Oregon",1.11,1.11
+2021,4,"The Dalles, Oregon (2nd facility)",1.05,1.06
+2021,4,"Henderson, Nevada",1.10,
+2021,4,"Dublin, Ireland",1.09,1.09
+2021,4,"St. Ghislain, Belgium",1.08,1.08
+2021,4,"Eemshaven, Netherlands",1.08,1.08
+2021,4,"Hamina, Finland",1.09,1.09
+2021,4,"Changua County, Taiwan",1.12,1.12
+2021,4,Singapore,1.13,1.13
+2021,4,"Quilicura, Chile",1.10,1.09
+2020,1,Fleet,1.09,1.10
+2020,1,"Douglas County, Georgia",1.09,1.11
+2020,1,"Lenoir, North Carolina",1.08,1.10
+2020,1,"Lowcountry, South Carolina",1.09,1.11
+2020,1,"Council Bluffs, Iowa",1.10,1.11
+2020,1,"Council Bluffs, Iowa (2nd facility)",1.08,1.09
+2020,1,"Mayes County, Oklahoma",1.10,1.11
+2020,1,"The Dalles, Oregon",1.11,1.11
+2020,1,"The Dalles, Oregon (2nd facility)",1.08,1.07
+2020,1,"Dublin, Ireland",1.09,1.11
+2020,1,"St. Ghislain, Belgium",1.08,1.08
+2020,1,"Eemshaven, Netherlands",1.09,1.09
+2020,1,"Hamina, Finland",1.09,1.09
+2020,1,"Changhua County, Taiwan",1.11,1.13
+2020,1,Singapore,1.14,1.15
+2020,1,"Quilicura, Chile",1.09,1.09
+2020,2,Fleet,1.11,1.10
+2020,2,"Douglas County, Georgia",1.10,1.11
+2020,2,"Lenoir, North Carolina",1.09,1.09
+2020,2,"Lowcountry, South Carolina",1.11,1.11
+2020,2,"Montgomery County, Tennessee",1.17,
+2020,2,"Jackson County, Alabama",1.19,
+2020,2,"Council Bluffs, Iowa",1.11,1.11
+2020,2,"Council Bluffs, Iowa (2nd facility)",1.09,1.10
+2020,2,"Mayes County, Oklahoma",1.12,1.12
+2020,2,"The Dalles, Oregon",1.11,1.11
+2020,2,"The Dalles, Oregon (2nd facility)",1.08,1.08
+2020,2,"Dublin, Ireland",1.09,1.10
+2020,2,"St. Ghislain, Belgium",1.08,1.08
+2020,2,"Eemshaven, Netherlands",1.09,1.09
+2020,2,"Hamina, Finland",1.09,1.09
+2020,2,"Changhua County, Taiwan",1.14,1.13
+2020,2,Singapore,1.15,1.14
+2020,2,"Quilicura, Chile",1.08,1.09
+2020,3,Fleet,1.13,1.11
+2020,3,"Douglas County, Georgia",1.13,1.10
+2020,3,"Lenoir, North Carolina",1.12,1.09
+2020,3,"Lowcountry, South Carolina",1.14,1.11
+2020,3,"Montgomery County, Tennessee",1.20,
+2020,3,"Jackson County, Alabama",1.21,
+2020,3,"Council Bluffs, Iowa",1.13,1.11
+2020,3,"Council Bluffs, Iowa (2nd facility)",1.11,1.10
+2020,3,"Mayes County, Oklahoma",1.16,1.12
+2020,3,"The Dalles, Oregon",1.11,1.11
+2020,3,"The Dalles, Oregon (2nd facility)",1.08,1.08
+2020,3,"Dublin, Ireland",1.09,1.09
+2020,3,"St. Ghislain, Belgium",1.09,1.08
+2020,3,"Eemshaven, Netherlands",1.10,1.09
+2020,3,"Hamina, Finland",1.09,1.09
+2020,3,"Changhua County, Taiwan",1.15,1.13
+2020,3,Singapore,1.14,1.14
+2020,3,"Quilicura, Chile",1.08,1.08
+2020,4,Fleet,1.09,1.10
+2020,4,"Douglas County, Georgia",1.08,1.10
+2020,4,"Lenoir, North Carolina",1.08,1.09
+2020,4,"Lowcountry, South Carolina",1.09,1.11
+2020,4,"Montgomery County, Tennessee",1.11,
+2020,4,"Jackson County, Alabama",1.13,
+2020,4,"Council Bluffs, Iowa",1.10,1.11
+2020,4,"Council Bluffs, Iowa (2nd facility)",1.08,1.09
+2020,4,"Mayes County, Oklahoma",1.10,1.12
+2020,4,"The Dalles, Oregon",1.10,1.10
+2020,4,"The Dalles, Oregon (2nd facility)",1.06,1.07
+2020,4,"Dublin, Ireland",1.09,1.09
+2020,4,"St. Ghislain, Belgium",1.08,1.08
+2020,4,"Eemshaven, Netherlands",1.08,1.09
+2020,4,"Hamina, Finland",1.09,1.09
+2020,4,"Changhua County, Taiwan",1.11,1.13
+2020,4,Singapore,1.13,1.14
+2020,4,"Quilicura, Chile",1.08,1.08
+2019,1,Fleet,1.09,1.11
+2019,1,"Douglas County, Georgia",1.10,1.12
+2019,1,"Lenoir, North Carolina",1.09,1.10
+2019,1,"Lowcountry, South Carolina",1.08,1.11
+2019,1,"Council Bluffs, Iowa",1.12,1.12
+2019,1,"Council Bluffs, Iowa (2nd facility)",1.08,1.09
+2019,1,"Mayes County, Oklahoma",1.08,1.10
+2019,1,"The Dalles, Oregon",1.11,1.12
+2019,1,"The Dalles, Oregon (2nd facility)",1.07,
+2019,1,"Dublin, Ireland",1.13,1.12
+2019,1,"St. Ghislain, Belgium",1.09,1.09
+2019,1,"Eemshaven, Netherlands",1.09,1.10
+2019,1,"Hamina, Finland",1.09,1.09
+2019,1,"Changhua County, Taiwan",1.11,1.14
+2019,1,Singapore,1.15,1.17
+2019,1,"Quilicura, Chile",1.10,1.11
+2019,2,Fleet,1.11,1.11
+2019,2,"Douglas County, Georgia",1.13,1.12
+2019,2,"Lenoir, North Carolina",1.10,1.10
+2019,2,"Lowcountry, South Carolina",1.12,1.11
+2019,2,"Council Bluffs, Iowa",1.11,1.11
+2019,2,"Council Bluffs, Iowa (2nd facility)",1.09,1.09
+2019,2,"Mayes County, Oklahoma",1.11,1.10
+2019,2,"The Dalles, Oregon",1.11,1.12
+2019,2,"The Dalles, Oregon (2nd facility)",1.06,1.11
+2019,2,"Dublin, Ireland",1.13,1.12
+2019,2,"St. Ghislain, Belgium",1.09,1.09
+2019,2,"Eemshaven, Netherlands",1.09,1.10
+2019,2,"Hamina, Finland",1.09,1.09
+2019,2,"Changhua County, Taiwan",1.14,1.13
+2019,2,Singapore,1.15,1.16
+2019,2,"Quilicura, Chile",1.09,1.10
+2019,3,Fleet,1.13,1.11
+2019,3,"Douglas County, Georgia",1.16,1.12
+2019,3,"Lenoir, North Carolina",1.12,1.10
+2019,3,"Lowcountry, South Carolina",1.14,1.11
+2019,3,"Council Bluffs, Iowa",1.14,1.12
+2019,3,"Council Bluffs, Iowa (2nd facility)",1.11,1.09
+2019,3,"Mayes County, Oklahoma",1.15,1.10
+2019,3,"The Dalles, Oregon",1.12,1.11
+2019,3,"The Dalles, Oregon (2nd facility)",1.07,1.11
+2019,3,"Dublin, Ireland",1.13,1.12
+2019,3,"St. Ghislain, Belgium",1.09,1.09
+2019,3,"Eemshaven, Netherlands",1.10,1.09
+2019,3,"Hamina, Finland",1.09,1.09
+2019,3,"Changhua County, Taiwan",1.15,1.13
+2019,3,Singapore,1.15,1.15
+2019,3,"Quilicura, Chile",1.09,1.09
+2019,4,Fleet,1.09,1.10
+2019,4,"Douglas County, Georgia",1.10,1.12
+2019,4,"Lenoir, North Carolina",1.08,1.10
+2019,4,"Lowcountry, South Carolina",1.10,1.11
+2019,4,"Council Bluffs, Iowa",1.10,1.12
+2019,4,"Council Bluffs, Iowa (2nd facility)",1.07,1.09
+2019,4,"Mayes County, Oklahoma",1.08,1.10
+2019,4,"The Dalles, Oregon",1.11,1.11
+2019,4,"The Dalles, Oregon (2nd facility)",1.08,1.07
+2019,4,"Dublin, Ireland",1.10,1.12
+2019,4,"St. Ghislain, Belgium",1.08,1.09
+2019,4,"Eemshaven, Netherlands",1.08,1.09
+2019,4,"Hamina, Finland",1.09,1.09
+2019,4,"Changhua County, Taiwan",1.12,1.13
+2019,4,Singapore,1.14,1.15
+2019,4,"Quilicura, Chile",1.09,1.09
+2018,1,Fleet,1.10,1.11
+2018,1,"Douglas County, Georgia",1.10,1.11
+2018,1,"Lenoir, North Carolina",1.10,1.10
+2018,1,"Lowcountry, South Carolina",1.10,1.12
+2018,1,"Council Bluffs, Iowa",1.14,1.13
+2018,1,"Council Bluffs, Iowa (2nd facility)",1.09,1.10
+2018,1,"Mayes County, Oklahoma",1.08,1.11
+2018,1,"The Dalles, Oregon",1.14,1.14
+2018,1,"Dublin, Ireland",1.11,1.11
+2018,1,"St. Ghislain, Belgium",1.08,1.09
+2018,1,"Eemshaven, Netherlands",1.11,1.11
+2018,1,"Hamina, Finland",1.09,1.09
+2018,1,"Changhua County, Taiwan",1.12,1.14
+2018,1,Singapore,1.16,1.17
+2018,1,"Quilicura, Chile",1.14,1.14
+2018,2,Fleet,1.12,1.11
+2018,2,"Douglas County, Georgia",1.12,1.11
+2018,2,"Lenoir, North Carolina",1.11,1.11
+2018,2,"Lowcountry, South Carolina",1.13,1.12
+2018,2,"Council Bluffs, Iowa",1.13,1.14
+2018,2,"Council Bluffs, Iowa (2nd facility)",1.10,1.10
+2018,2,"Mayes County, Oklahoma",1.11,1.11
+2018,2,"The Dalles, Oregon",1.13,1.14
+2018,2,"Dublin, Ireland",1.12,1.11
+2018,2,"St. Ghislain, Belgium",1.08,1.08
+2018,2,"Eemshaven, Netherlands",1.11,1.11
+2018,2,"Hamina, Finland",1.09,1.09
+2018,2,"Changhua County, Taiwan",1.16,1.14
+2018,2,Singapore,1.20,1.18
+2018,2,"Quilicura, Chile",1.13,1.14
+2018,3,Fleet,1.13,1.11
+2018,3,"Douglas County, Georgia",1.16,1.12
+2018,3,"Lenoir, North Carolina",1.13,1.11
+2018,3,"Lowcountry, South Carolina",1.15,1.12
+2018,3,"Council Bluffs, Iowa",1.14,1.14
+2018,3,"Council Bluffs, Iowa (2nd facility)",1.11,1.10
+2018,3,"Mayes County, Oklahoma",1.13,1.11
+2018,3,"The Dalles, Oregon",1.13,1.13
+2018,3,"The Dalles, Oregon (2nd facility)",1.08,
+2018,3,"Dublin, Ireland",1.11,1.11
+2018,3,"St. Ghislain, Belgium",1.10,1.09
+2018,3,"Eemshaven, Netherlands",1.12,1.11
+2018,3,"Hamina, Finland",1.10,1.09
+2018,3,"Changhua County, Taiwan",1.17,1.15
+2018,3,Singapore,1.18,1.18
+2018,3,"Quilicura, Chile",1.12,1.13
+2018,4,Fleet,1.10,1.11
+2018,4,"Douglas County, Georgia",1.10,1.12
+2018,4,"Lenoir, North Carolina",1.09,1.11
+2018,4,"Lowcountry, South Carolina",1.10,1.12
+2018,4,"Council Bluffs, Iowa",1.11,1.12
+2018,4,"Council Bluffs, Iowa (2nd facility)",1.08,1.09
+2018,4,"Mayes County, Oklahoma",1.08,1.10
+2018,4,"The Dalles, Oregon",1.11,1.13
+2018,4,"The Dalles, Oregon (2nd facility)",1.24,
+2018,4,"Dublin, Ireland",1.12,1.11
+2018,4,"St. Ghislain, Belgium",1.10,1.09
+2018,4,"Eemshaven, Netherlands",1.10,1.11
+2018,4,"Hamina, Finland",1.09,1.09
+2018,4,"Changhua County, Taiwan",1.12,1.14
+2018,4,Singapore,1.17,1.18
+2018,4,"Quilicura, Chile",1.10,1.12
+2017,1,Fleet,1.11,1.12
+2017,1,"Douglas County, Georgia",1.11,1.12
+2017,1,"Lenoir, North Carolina",1.10,1.10
+2017,1,"Lowcountry, South Carolina",1.10,1.12
+2017,1,"Council Bluffs, Iowa",1.10,1.11
+2017,1,"Council Bluffs, Iowa (2nd facility)",1.10,1.11
+2017,1,"Mayes County, Oklahoma",1.11,1.12
+2017,1,"The Dalles, Oregon",1.14,1.13
+2017,1,"Dublin, Ireland",1.12,1.13
+2017,1,"St. Ghislain, Belgium",1.09,1.09
+2017,1,"Eemshaven, Netherlands",1.22,
+2017,1,"Hamina, Finland",1.10,1.12
+2017,1,"Changhua County, Taiwan",1.12,1.16
+2017,1,Singapore,1.18,1.19
+2017,1,"Quilicura, Chile",1.14,1.12
+2017,2,Fleet,1.11,1.12
+2017,2,"Douglas County, Georgia",1.12,1.12
+2017,2,"Lenoir, North Carolina",1.10,1.10
+2017,2,"Lowcountry, South Carolina",1.13,1.12
+2017,2,"Council Bluffs, Iowa",1.11,1.11
+2017,2,"Council Bluffs, Iowa (2nd facility)",1.10,1.11
+2017,2,"Mayes County, Oklahoma",1.12,1.12
+2017,2,"The Dalles, Oregon",1.14,1.13
+2017,2,"Dublin, Ireland",1.12,1.13
+2017,2,"St. Ghislain, Belgium",1.09,1.09
+2017,2,"Eemshaven, Netherlands",1.10,
+2017,2,"Hamina, Finland",1.09,1.11
+2017,2,"Changhua County, Taiwan",1.15,1.15
+2017,2,Singapore,1.18,1.19
+2017,2,"Quilicura, Chile",1.14,1.13
+2017,3,Fleet,1.13,1.12
+2017,3,"Douglas County, Georgia",1.14,1.12
+2017,3,"Lenoir, North Carolina",1.12,1.10
+2017,3,"Lowcountry, South Carolina",1.16,1.13
+2017,3,"Council Bluffs, Iowa",1.15,1.11
+2017,3,"Council Bluffs, Iowa (2nd facility)",1.12,1.10
+2017,3,"Mayes County, Oklahoma",1.14,1.12
+2017,3,"The Dalles, Oregon",1.15,1.14
+2017,3,"Dublin, Ireland",1.11,1.12
+2017,3,"St. Ghislain, Belgium",1.09,1.09
+2017,3,"Eemshaven, Netherlands",1.11,
+2017,3,"Hamina, Finland",1.09,1.10
+2017,3,"Changhua County, Taiwan",1.17,1.15
+2017,3,Singapore,1.17,1.18
+2017,3,"Quilicura, Chile",1.14,1.13
+2017,4,Fleet,1.10,1.11
+2017,4,"Douglas County, Georgia",1.10,1.12
+2017,4,"Lenoir, North Carolina",1.10,1.10
+2017,4,"Lowcountry, South Carolina",1.11,1.13
+2017,4,"Council Bluffs, Iowa",1.15,1.12
+2017,4,"Council Bluffs, Iowa (2nd facility)",1.08,1.10
+2017,4,"Mayes County, Oklahoma",1.09,1.12
+2017,4,"The Dalles, Oregon",1.14,1.14
+2017,4,"Dublin, Ireland",1.11,1.11
+2017,4,"St. Ghislain, Belgium",1.08,1.09
+2017,4,"Eemshaven, Netherlands",1.12,1.13
+2017,4,"Hamina, Finland",1.09,1.09
+2017,4,"Changhua County, Taiwan",1.13,1.14
+2017,4,Singapore,1.17,1.18
+2017,4,"Quilicura, Chile",1.13,1.14
+2016,1,Fleet-wide quarterly PUE:,1.11,
+2016,1,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2016,2,Fleet,1.12,1.12
+2016,2,"Douglas County, Georgia",1.12,1.11
+2016,2,"Lenoir, North Carolina",1.10,1.11
+2016,2,"Lowcountry, South Carolina",1.13,1.13
+2016,2,"Council Bluffs, Iowa",1.10,1.10
+2016,2,"Council Bluffs, Iowa (2nd facility)",1.11,1.12
+2016,2,"Mayes County, Oklahoma",1.11,1.11
+2016,2,"The Dalles, Oregon",1.13,1.13
+2016,2,"Dublin, Ireland",1.17,1.15
+2016,2,"St. Ghislain, Belgium",1.09,1.09
+2016,2,"Hamina, Finland",1.12,1.11
+2016,2,"Changhua County, Taiwan",1.20,1.18
+2016,2,Singapore,1.19,1.21
+2016,2,"Quilicura, Chile",1.12,1.15
+2016,3,Fleet,1.14,1.12
+2016,3,"Douglas County, Georgia",1.16,1.12
+2016,3,"Lenoir, North Carolina",1.12,1.11
+2016,3,"Lowcountry, South Carolina",1.16,1.13
+2016,3,"Council Bluffs, Iowa",1.14,1.10
+2016,3,"Council Bluffs, Iowa (2nd facility)",1.14,1.12
+2016,3,"Mayes County, Oklahoma",1.15,1.12
+2016,3,"The Dalles, Oregon",1.13,1.13
+2016,3,"Dublin, Ireland",1.15,1.15
+2016,3,"St. Ghislain, Belgium",1.10,1.09
+2016,3,"Hamina, Finland",1.13,1.12
+2016,3,"Changhua County, Taiwan",1.20,1.18
+2016,3,Singapore,1.20,1.21
+2016,3,"Quilicura, Chile",1.11,1.12
+2016,4,Fleet,1.11,1.12
+2016,4,"Douglas County, Georgia",1.11,1.12
+2016,4,"Lenoir, North Carolina",1.10,1.10
+2016,4,"Lowcountry, South Carolina",1.10,1.13
+2016,4,"Council Bluffs, Iowa",1.10,1.10
+2016,4,"Council Bluffs, Iowa (2nd facility)",1.10,1.11
+2016,4,"Mayes County, Oklahoma",1.11,1.12
+2016,4,"The Dalles, Oregon",1.12,1.13
+2016,4,"Dublin, Ireland",1.17,1.15
+2016,4,"St. Ghislain, Belgium",1.09,1.09
+2016,4,"Hamina, Finland",1.12,1.12
+2016,4,"Changhua County, Taiwan",1.15,1.17
+2016,4,Singapore,1.19,1.20
+2016,4,"Quilicura, Chile",1.11,1.11
+2015,1,Fleet-wide quarterly PUE:,1.11,
+2015,1,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2015,2,Fleet-wide quarterly PUE:,1.12,
+2015,2,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2015,3,Fleet-wide quarterly PUE:,1.14,
+2015,3,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2015,4,Fleet-wide quarterly PUE:,1.11,
+2015,4,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2014,1,Fleet-wide quarterly PUE:,1.11,
+2014,1,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2014,2,Fleet-wide quarterly PUE:,1.11,
+2014,2,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2014,3,Fleet-wide quarterly PUE:,1.13,
+2014,3,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2014,4,Fleet-wide quarterly PUE:,1.11,
+2014,4,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2013,1,Fleet-wide quarterly PUE:,1.12,
+2013,1,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2013,2,Fleet-wide quarterly PUE:,1.12,
+2013,2,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2013,3,Fleet-wide quarterly PUE:,1.14,
+2013,3,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2013,4,Fleet-wide quarterly PUE:,1.11,
+2013,4,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2012,1,Fleet-wide quarterly PUE:,1.11,
+2012,1,Fleet-wide trailing twelve-month (TTM) PUE:,1.13,
+2012,2,Fleet-wide quarterly PUE:,1.12,
+2012,2,Fleet-wide trailing twelve-month (TTM) PUE:,1.13,
+2012,3,Fleet-wide trailing twelve-month (TTM) PUE:,1.13,
+2012,4,Fleet-wide quarterly PUE:,1.11,
+2012,4,Fleet-wide trailing twelve-month (TTM) PUE:,1.12,
+2011,1,Fleet-wide quarterly PUE:,1.13,
+2011,1,Fleet-wide trailing twelve-month (TTM) PUE:,1.16,
+2011,2,Fleet-wide quarterly PUE:,1.14,
+2011,2,Fleet-wide trailing twelve-month (TTM) PUE:,1.15,
+2011,3,Fleet-wide quarterly PUE:,1.16,
+2011,3,Fleet-wide trailing twelve-month (TTM) PUE:,1.14,
+2011,4,Fleet-wide quarterly PUE:,1.12,
+2011,4,Fleet-wide trailing twelve-month (TTM) PUE:,1.14,
+2010,1,Fleet-wide quarterly PUE:,1.15,
+2010,1,Fleet-wide trailing twelve-month (TTM) PUE:,1.18,
+2010,2,Fleet-wide quarterly PUE:,1.17,
+2010,2,Fleet-wide trailing twelve-month (TTM) PUE:,1.18,
+2010,3,Fleet-wide quarterly PUE:,1.20,
+2010,3,Fleet-wide trailing twelve-month (TTM) PUE:,1.17,
+2010,4,Fleet-wide quarterly PUE:,1.13,
+2010,4,Fleet-wide trailing twelve-month (TTM) PUE:,1.16,
+2009,1,Fleet-wide quarterly PUE:,1.15,
+2009,1,Fleet-wide trailing twelve-month (TTM) PUE:,1.19,
+2009,2,Fleet-wide quarterly PUE:,1.20,
+2009,2,Fleet-wide trailing twelve-month (TTM) PUE:,1.19,
+2009,3,Fleet-wide quarterly PUE:,1.22,
+2009,3,Fleet-wide trailing twelve-month (TTM) PUE:,1.19,
+2009,4,Fleet-wide quarterly PUE:,1.16,
+2009,4,Fleet-wide trailing twelve-month (TTM) PUE:,1.19,
+2008,3,Fleet-wide quarterly PUE:,1.23,
+2008,3,Fleet-wide trailing twelve-month (TTM) PUE:,1.21,
+2008,4,Fleet-wide quarterly PUE:,1.16,
+2008,4,Fleet-wide trailing twelve-month (TTM) PUE:,1.20,

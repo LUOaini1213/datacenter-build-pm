@@ -1,0 +1,34 @@
+{
+  "_note": "Weather stations from NOAA GHCNh (DOI 10.25921/jp3d-3v19). Campus/site coordinates are approximate town coordinates used only to report the station-to-site distance.",
+  "years": [2024, 2025],
+  "china_candidates": [
+    {"key": "zhongwei", "city_en": "Zhongwei (Ningxia)", "city_zh": "中卫", "province_zh": "宁夏", "cluster_zh": "中卫集群", "hub_node": true,
+     "ghcnh_id": "CHM00053705", "station": "ZHONGNING", "site_lat": 37.51, "site_lon": 105.19},
+    {"key": "horinger", "city_en": "Horinger / Hohhot (Inner Mongolia)", "city_zh": "和林格尔（呼和浩特）", "province_zh": "内蒙古", "cluster_zh": "和林格尔集群", "hub_node": true,
+     "ghcnh_id": "CHI0000ZBHH", "station": "BAITA (Hohhot airport)", "site_lat": 40.38, "site_lon": 111.82},
+    {"key": "guian", "city_en": "Gui'an / Guiyang (Guizhou)", "city_zh": "贵安（贵阳）", "province_zh": "贵州", "cluster_zh": "贵安集群", "hub_node": true,
+     "ghcnh_id": "CHI0000ZUGY", "station": "LONGDONGBAO (Guiyang airport)", "site_lat": 26.40, "site_lon": 106.45},
+    {"key": "shaoguan", "city_en": "Shaoguan (Guangdong)", "city_zh": "韶关", "province_zh": "广东", "cluster_zh": "韶关集群", "hub_node": true,
+     "ghcnh_id": "CHM00059082", "station": "SHAOGUAN", "site_lat": 24.80, "site_lon": 113.60},
+    {"key": "guangzhou", "city_en": "Guangzhou (Guangdong)", "city_zh": "广州", "province_zh": "广东", "cluster_zh": "", "hub_node": false,
+     "ghcnh_id": "CHI0000ZGGG", "station": "BAIYUN INTL (Guangzhou airport)", "site_lat": 23.13, "site_lon": 113.26}
+  ],
+  "google_campuses": [
+    {"campus": "The Dalles, Oregon", "set": "calibration", "ghcnh_id": "USW00024219", "station": "DALLESPORT AP", "site_lat": 45.63, "site_lon": -121.20},
+    {"campus": "Council Bluffs, Iowa", "set": "calibration", "ghcnh_id": "USW00004908", "station": "COUNCIL BLUFFS AP", "site_lat": 41.22, "site_lon": -95.86},
+    {"campus": "Douglas County, Georgia", "set": "calibration", "ghcnh_id": "USW00013874", "station": "ATLANTA HARTSFIELD-JACKSON INT", "site_lat": 33.78, "site_lon": -84.66},
+    {"campus": "Henderson, Nevada", "set": "calibration", "ghcnh_id": "USW00053127", "station": "LAS VEGAS HENDERSON AP", "site_lat": 36.03, "site_lon": -115.01},
+    {"campus": "Dublin, Ireland", "set": "calibration", "ghcnh_id": "EII0000EIDW", "station": "DUBLIN", "site_lat": 53.32, "site_lon": -6.43},
+    {"campus": "Singapore", "set": "calibration", "ghcnh_id": "SNI0000WSSS", "station": "SINGAPORE CHANGI INTL", "site_lat": 1.35, "site_lon": 103.70},
+    {"campus": "Quilicura, Chile", "set": "calibration", "ghcnh_id": "CIN00330021", "station": "PUDAHUEL SANTIAGO", "site_lat": -33.36, "site_lon": -70.73},
+    {"campus": "Midlothian, Texas", "set": "calibration", "ghcnh_id": "USW00053966", "station": "MID WAY RGNL AP", "site_lat": 32.47, "site_lon": -96.99},
+    {"campus": "Changhua County, Taiwan", "aliases": ["Changua County, Taiwan"], "set": "holdout", "ghcnh_id": "TWI0000RCMQ", "station": "CHING CHUAN KANG AB", "site_lat": 24.10, "site_lon": 120.42},
+    {"campus": "Mayes County, Oklahoma", "set": "holdout", "ghcnh_id": "USW00013968", "station": "TULSA INTL AP", "station_note": "nearer MID AMERICA INDUSTRIAL (USI0000KH71) has no 2024 file in GHCNh (HTTP 404 on 2026-11-15)", "site_lat": 36.24, "site_lon": -95.32},
+    {"campus": "Storey County, Nevada", "set": "holdout", "ghcnh_id": "USW00023185", "station": "RENO AP", "site_lat": 39.55, "site_lon": -119.43},
+    {"campus": "St. Ghislain, Belgium", "set": "holdout", "ghcnh_id": "BEI0000EBCI", "station": "BRUSSELS SOUTH (Charleroi)", "site_lat": 50.45, "site_lon": 3.82},
+    {"campus": "Lenoir, North Carolina", "set": "holdout", "ghcnh_id": "USW00003810", "station": "HICKORY FAA AP", "site_lat": 35.91, "site_lon": -81.54},
+    {"campus": "Hamina, Finland", "set": "holdout", "ghcnh_id": "FIM00002976", "station": "KOTKA RANKKI", "site_lat": 60.55, "site_lon": 27.12,
+     "a_priori_note": "campus uses sea-water cooling, which the model does not represent; kept in the hold-out set to show a known failure mode"},
+    {"campus": "Inzai, Japan", "set": "holdout", "ghcnh_id": "JAI0000RJAA", "station": "NARITA INTL", "site_lat": 35.83, "site_lon": 140.15}
+  ]
+}

@@ -1,0 +1,1282 @@
+{
+ "stations": {
+  "CHM00053705_2024": {
+   "label": "zhongwei",
+   "ghcnh_id": "CHM00053705",
+   "year": 2024,
+   "qc": {
+    "records": 2492,
+    "t_rejected_qc": 13,
+    "td_rejected_qc": 1,
+    "p_rejected_qc": 0,
+    "elevation_m": 1193.0
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 2477,
+    "interpolated": 6058,
+    "climatological_fill": 249
+   },
+   "wetbulb_check": {
+    "n": 2477,
+    "mean_abs_diff_k": 0.195211,
+    "max_abs_diff_k": 0.595011,
+    "bias_k": -0.114965
+   },
+   "design_conditions": {
+    "tdb_mean_c": 12.23622,
+    "twb_mean_c": 6.860563,
+    "tdb_p99_6_c": 34.6,
+    "twb_p99_6_c": 21.969901,
+    "twb_max_c": 23.018416
+   },
+   "bin_vs_hourly_pue_abs_diff": 6e-06
+  },
+  "CHM00053705_2025": {
+   "label": "zhongwei",
+   "ghcnh_id": "CHM00053705",
+   "year": 2025,
+   "qc": {
+    "records": 2496,
+    "t_rejected_qc": 9,
+    "td_rejected_qc": 10,
+    "p_rejected_qc": 0,
+    "elevation_m": 1193.0
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 2477,
+    "interpolated": 6065,
+    "climatological_fill": 218
+   },
+   "wetbulb_check": {
+    "n": 2477,
+    "mean_abs_diff_k": 0.193802,
+    "max_abs_diff_k": 0.59104,
+    "bias_k": -0.073582
+   },
+   "design_conditions": {
+    "tdb_mean_c": 11.984223,
+    "twb_mean_c": 6.188404,
+    "tdb_p99_6_c": 35.1952,
+    "twb_p99_6_c": 22.75138,
+    "twb_max_c": 23.887038
+   },
+   "bin_vs_hourly_pue_abs_diff": 3e-06
+  },
+  "CHI0000ZBHH_2024": {
+   "label": "horinger",
+   "ghcnh_id": "CHI0000ZBHH",
+   "year": 2024,
+   "qc": {
+    "records": 8716,
+    "t_rejected_qc": 15,
+    "td_rejected_qc": 20,
+    "p_rejected_qc": 2,
+    "elevation_m": 1083.9
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8685,
+    "interpolated": 91,
+    "climatological_fill": 8
+   },
+   "wetbulb_check": {
+    "n": 2757,
+    "mean_abs_diff_k": 0.200458,
+    "max_abs_diff_k": 5.85332,
+    "bias_k": -0.075014
+   },
+   "design_conditions": {
+    "tdb_mean_c": 8.212969,
+    "twb_mean_c": 3.840801,
+    "tdb_p99_6_c": 32.0868,
+    "twb_p99_6_c": 21.212969,
+    "twb_max_c": 23.63119
+   },
+   "bin_vs_hourly_pue_abs_diff": 2.8e-05
+  },
+  "CHI0000ZBHH_2025": {
+   "label": "horinger",
+   "ghcnh_id": "CHI0000ZBHH",
+   "year": 2025,
+   "qc": {
+    "records": 8689,
+    "t_rejected_qc": 8,
+    "td_rejected_qc": 26,
+    "p_rejected_qc": 0,
+    "elevation_m": 1083.9
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8655,
+    "interpolated": 86,
+    "climatological_fill": 19
+   },
+   "wetbulb_check": {
+    "n": 2769,
+    "mean_abs_diff_k": 0.179855,
+    "max_abs_diff_k": 2.634656,
+    "bias_k": -0.039523
+   },
+   "design_conditions": {
+    "tdb_mean_c": 7.353574,
+    "twb_mean_c": 3.259278,
+    "tdb_p99_6_c": 31.0,
+    "twb_p99_6_c": 22.217849,
+    "twb_max_c": 24.052414
+   },
+   "bin_vs_hourly_pue_abs_diff": 4.4e-05
+  },
+  "CHI0000ZUGY_2024": {
+   "label": "guian",
+   "ghcnh_id": "CHI0000ZUGY",
+   "year": 2024,
+   "qc": {
+    "records": 8722,
+    "t_rejected_qc": 3,
+    "td_rejected_qc": 5,
+    "p_rejected_qc": 0,
+    "elevation_m": 1138.7
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8701,
+    "interpolated": 76,
+    "climatological_fill": 7
+   },
+   "wetbulb_check": {
+    "n": 2854,
+    "mean_abs_diff_k": 0.168434,
+    "max_abs_diff_k": 1.441735,
+    "bias_k": -0.123402
+   },
+   "design_conditions": {
+    "tdb_mean_c": 16.534138,
+    "twb_mean_c": 13.666811,
+    "tdb_p99_6_c": 33.0,
+    "twb_p99_6_c": 23.790743,
+    "twb_max_c": 24.525818
+   },
+   "bin_vs_hourly_pue_abs_diff": 8.3e-05
+  },
+  "CHI0000ZUGY_2025": {
+   "label": "guian",
+   "ghcnh_id": "CHI0000ZUGY",
+   "year": 2025,
+   "qc": {
+    "records": 8697,
+    "t_rejected_qc": 2,
+    "td_rejected_qc": 2,
+    "p_rejected_qc": 0,
+    "elevation_m": 1138.7
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8693,
+    "interpolated": 67,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 2863,
+    "mean_abs_diff_k": 0.158306,
+    "max_abs_diff_k": 1.272553,
+    "bias_k": -0.123544
+   },
+   "design_conditions": {
+    "tdb_mean_c": 16.074315,
+    "twb_mean_c": 13.291709,
+    "tdb_p99_6_c": 33.0,
+    "twb_p99_6_c": 23.872398,
+    "twb_max_c": 24.767506
+   },
+   "bin_vs_hourly_pue_abs_diff": 8.8e-05
+  },
+  "CHM00059082_2024": {
+   "label": "shaoguan",
+   "ghcnh_id": "CHM00059082",
+   "year": 2024,
+   "qc": {
+    "records": 2830,
+    "t_rejected_qc": 1,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 68.0
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 2829,
+    "interpolated": 5757,
+    "climatological_fill": 198
+   },
+   "wetbulb_check": {
+    "n": 2829,
+    "mean_abs_diff_k": 0.140039,
+    "max_abs_diff_k": 0.538058,
+    "bias_k": -0.106847
+   },
+   "design_conditions": {
+    "tdb_mean_c": 21.265616,
+    "twb_mean_c": 18.543483,
+    "tdb_p99_6_c": 35.933333,
+    "twb_p99_6_c": 28.240357,
+    "twb_max_c": 29.075989
+   },
+   "bin_vs_hourly_pue_abs_diff": 0.0
+  },
+  "CHM00059082_2025": {
+   "label": "shaoguan",
+   "ghcnh_id": "CHM00059082",
+   "year": 2025,
+   "qc": {
+    "records": 2861,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 68.0
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 2860,
+    "interpolated": 5793,
+    "climatological_fill": 107
+   },
+   "wetbulb_check": {
+    "n": 2859,
+    "mean_abs_diff_k": 0.145351,
+    "max_abs_diff_k": 0.491954,
+    "bias_k": -0.114274
+   },
+   "design_conditions": {
+    "tdb_mean_c": 21.336756,
+    "twb_mean_c": 18.313607,
+    "tdb_p99_6_c": 35.565467,
+    "twb_p99_6_c": 28.18448,
+    "twb_max_c": 29.306227
+   },
+   "bin_vs_hourly_pue_abs_diff": 9e-06
+  },
+  "CHI0000ZGGG_2024": {
+   "label": "guangzhou",
+   "ghcnh_id": "CHI0000ZGGG",
+   "year": 2024,
+   "qc": {
+    "records": 18071,
+    "t_rejected_qc": 5,
+    "td_rejected_qc": 6,
+    "p_rejected_qc": 0,
+    "elevation_m": 15.2
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8739,
+    "interpolated": 45,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 2786,
+    "mean_abs_diff_k": 0.155532,
+    "max_abs_diff_k": 2.708597,
+    "bias_k": -0.103312
+   },
+   "design_conditions": {
+    "tdb_mean_c": 23.655493,
+    "twb_mean_c": 20.286024,
+    "tdb_p99_6_c": 37.0,
+    "twb_p99_6_c": 28.874771,
+    "twb_max_c": 29.883213
+   },
+   "bin_vs_hourly_pue_abs_diff": 4.4e-05
+  },
+  "CHI0000ZGGG_2025": {
+   "label": "guangzhou",
+   "ghcnh_id": "CHI0000ZGGG",
+   "year": 2025,
+   "qc": {
+    "records": 17957,
+    "t_rejected_qc": 1,
+    "td_rejected_qc": 6,
+    "p_rejected_qc": 0,
+    "elevation_m": 15.2
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8710,
+    "interpolated": 32,
+    "climatological_fill": 18
+   },
+   "wetbulb_check": {
+    "n": 2804,
+    "mean_abs_diff_k": 0.148974,
+    "max_abs_diff_k": 2.130239,
+    "bias_k": -0.114009
+   },
+   "design_conditions": {
+    "tdb_mean_c": 23.577556,
+    "twb_mean_c": 19.696335,
+    "tdb_p99_6_c": 36.6964,
+    "twb_p99_6_c": 28.413611,
+    "twb_max_c": 29.443386
+   },
+   "bin_vs_hourly_pue_abs_diff": 0.000108
+  },
+  "USW00024219_2024": {
+   "label": "The Dalles, Oregon",
+   "ghcnh_id": "USW00024219",
+   "year": 2024,
+   "qc": {
+    "records": 10227,
+    "t_rejected_qc": 3,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 71.3
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8568,
+    "interpolated": 52,
+    "climatological_fill": 164
+   },
+   "wetbulb_check": {
+    "n": 0
+   },
+   "design_conditions": {
+    "tdb_mean_c": 12.812659,
+    "twb_mean_c": 8.527719,
+    "tdb_p99_6_c": 38.234,
+    "twb_p99_6_c": 21.300766,
+    "twb_max_c": 23.323333
+   },
+   "bin_vs_hourly_pue_abs_diff": 5e-06
+  },
+  "USW00024219_2025": {
+   "label": "The Dalles, Oregon",
+   "ghcnh_id": "USW00024219",
+   "year": 2025,
+   "qc": {
+    "records": 8831,
+    "t_rejected_qc": 4,
+    "td_rejected_qc": 3,
+    "p_rejected_qc": 0,
+    "elevation_m": 71.3
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 7819,
+    "interpolated": 169,
+    "climatological_fill": 772
+   },
+   "wetbulb_check": {
+    "n": 5581,
+    "mean_abs_diff_k": 0.152546,
+    "max_abs_diff_k": 1.483753,
+    "bias_k": -0.145989
+   },
+   "design_conditions": {
+    "tdb_mean_c": 13.475071,
+    "twb_mean_c": 9.086986,
+    "tdb_p99_6_c": 37.2,
+    "twb_p99_6_c": 21.092903,
+    "twb_max_c": 23.063137
+   },
+   "bin_vs_hourly_pue_abs_diff": 2.1e-05
+  },
+  "USW00004908_2024": {
+   "label": "Council Bluffs, Iowa",
+   "ghcnh_id": "USW00004908",
+   "year": 2024,
+   "qc": {
+    "records": 26072,
+    "t_rejected_qc": 36,
+    "td_rejected_qc": 36,
+    "p_rejected_qc": 0,
+    "elevation_m": 381.9
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8485,
+    "interpolated": 69,
+    "climatological_fill": 230
+   },
+   "wetbulb_check": {
+    "n": 8190,
+    "mean_abs_diff_k": 0.150455,
+    "max_abs_diff_k": 1.73986,
+    "bias_k": -0.085992
+   },
+   "design_conditions": {
+    "tdb_mean_c": 12.194187,
+    "twb_mean_c": 9.160113,
+    "tdb_p99_6_c": 33.0,
+    "twb_p99_6_c": 27.230323,
+    "twb_max_c": 29.217359
+   },
+   "bin_vs_hourly_pue_abs_diff": 3.5e-05
+  },
+  "USW00004908_2025": {
+   "label": "Council Bluffs, Iowa",
+   "ghcnh_id": "USW00004908",
+   "year": 2025,
+   "qc": {
+    "records": 26057,
+    "t_rejected_qc": 22,
+    "td_rejected_qc": 21,
+    "p_rejected_qc": 0,
+    "elevation_m": 381.9
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8371,
+    "interpolated": 58,
+    "climatological_fill": 331
+   },
+   "wetbulb_check": {
+    "n": 5249,
+    "mean_abs_diff_k": 0.144954,
+    "max_abs_diff_k": 1.582036,
+    "bias_k": -0.063812
+   },
+   "design_conditions": {
+    "tdb_mean_c": 11.624333,
+    "twb_mean_c": 8.894236,
+    "tdb_p99_6_c": 34.0,
+    "twb_p99_6_c": 28.544064,
+    "twb_max_c": 31.602306
+   },
+   "bin_vs_hourly_pue_abs_diff": 1.9e-05
+  },
+  "USW00013874_2024": {
+   "label": "Douglas County, Georgia",
+   "ghcnh_id": "USW00013874",
+   "year": 2024,
+   "qc": {
+    "records": 13180,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 3,
+    "elevation_m": 308.2
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8781,
+    "interpolated": 3,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 8708,
+    "mean_abs_diff_k": 0.150251,
+    "max_abs_diff_k": 0.439359,
+    "bias_k": -0.140094
+   },
+   "design_conditions": {
+    "tdb_mean_c": 18.693608,
+    "twb_mean_c": 14.28235,
+    "tdb_p99_6_c": 35.6,
+    "twb_p99_6_c": 25.816031,
+    "twb_max_c": 26.789691
+   },
+   "bin_vs_hourly_pue_abs_diff": 3e-05
+  },
+  "USW00013874_2025": {
+   "label": "Douglas County, Georgia",
+   "ghcnh_id": "USW00013874",
+   "year": 2025,
+   "qc": {
+    "records": 13149,
+    "t_rejected_qc": 15,
+    "td_rejected_qc": 16,
+    "p_rejected_qc": 0,
+    "elevation_m": 308.2
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8746,
+    "interpolated": 14,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 6604,
+    "mean_abs_diff_k": 0.141596,
+    "max_abs_diff_k": 1.357615,
+    "bias_k": -0.125947
+   },
+   "design_conditions": {
+    "tdb_mean_c": 18.164783,
+    "twb_mean_c": 13.839207,
+    "tdb_p99_6_c": 34.4,
+    "twb_p99_6_c": 25.084157,
+    "twb_max_c": 26.11681
+   },
+   "bin_vs_hourly_pue_abs_diff": 5.2e-05
+  },
+  "USW00053127_2024": {
+   "label": "Henderson, Nevada",
+   "ghcnh_id": "USW00053127",
+   "year": 2024,
+   "qc": {
+    "records": 9046,
+    "t_rejected_qc": 1,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 749.2
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8643,
+    "interpolated": 36,
+    "climatological_fill": 105
+   },
+   "wetbulb_check": {
+    "n": 8244,
+    "mean_abs_diff_k": 0.140745,
+    "max_abs_diff_k": 0.766333,
+    "bias_k": -0.103179
+   },
+   "design_conditions": {
+    "tdb_mean_c": 21.148862,
+    "twb_mean_c": 10.024068,
+    "tdb_p99_6_c": 43.9,
+    "twb_p99_6_c": 22.571346,
+    "twb_max_c": 23.900952
+   },
+   "bin_vs_hourly_pue_abs_diff": 1e-05
+  },
+  "USW00053127_2025": {
+   "label": "Henderson, Nevada",
+   "ghcnh_id": "USW00053127",
+   "year": 2025,
+   "qc": {
+    "records": 8881,
+    "t_rejected_qc": 1,
+    "td_rejected_qc": 1,
+    "p_rejected_qc": 0,
+    "elevation_m": 749.2
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8679,
+    "interpolated": 24,
+    "climatological_fill": 57
+   },
+   "wetbulb_check": {
+    "n": 5528,
+    "mean_abs_diff_k": 0.143213,
+    "max_abs_diff_k": 0.43827,
+    "bias_k": -0.069398
+   },
+   "design_conditions": {
+    "tdb_mean_c": 21.043322,
+    "twb_mean_c": 10.144748,
+    "tdb_p99_6_c": 42.2,
+    "twb_p99_6_c": 20.779247,
+    "twb_max_c": 22.271507
+   },
+   "bin_vs_hourly_pue_abs_diff": 2.2e-05
+  },
+  "EII0000EIDW_2024": {
+   "label": "Dublin, Ireland",
+   "ghcnh_id": "EII0000EIDW",
+   "year": 2024,
+   "qc": {
+    "records": 17433,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 73.8
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8746,
+    "interpolated": 32,
+    "climatological_fill": 6
+   },
+   "wetbulb_check": {
+    "n": 8705,
+    "mean_abs_diff_k": 0.127657,
+    "max_abs_diff_k": 0.681167,
+    "bias_k": -0.086958
+   },
+   "design_conditions": {
+    "tdb_mean_c": 10.401601,
+    "twb_mean_c": 8.748386,
+    "tdb_p99_6_c": 21.5,
+    "twb_p99_6_c": 17.493669,
+    "twb_max_c": 19.671979
+   },
+   "bin_vs_hourly_pue_abs_diff": 7e-06
+  },
+  "EII0000EIDW_2025": {
+   "label": "Dublin, Ireland",
+   "ghcnh_id": "EII0000EIDW",
+   "year": 2025,
+   "qc": {
+    "records": 17397,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 3,
+    "p_rejected_qc": 0,
+    "elevation_m": 73.8
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8727,
+    "interpolated": 26,
+    "climatological_fill": 7
+   },
+   "wetbulb_check": {
+    "n": 8597,
+    "mean_abs_diff_k": 0.127688,
+    "max_abs_diff_k": 0.635971,
+    "bias_k": -0.088289
+   },
+   "design_conditions": {
+    "tdb_mean_c": 10.672127,
+    "twb_mean_c": 8.898761,
+    "tdb_p99_6_c": 23.5,
+    "twb_p99_6_c": 18.435848,
+    "twb_max_c": 19.371509
+   },
+   "bin_vs_hourly_pue_abs_diff": 6e-06
+  },
+  "SNI0000WSSS_2024": {
+   "label": "Singapore",
+   "ghcnh_id": "SNI0000WSSS",
+   "year": 2024,
+   "qc": {
+    "records": 17856,
+    "t_rejected_qc": 5,
+    "td_rejected_qc": 5,
+    "p_rejected_qc": 0,
+    "elevation_m": 6.7
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8742,
+    "interpolated": 42,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 8644,
+    "mean_abs_diff_k": 0.133949,
+    "max_abs_diff_k": 1.059695,
+    "bias_k": -0.102202
+   },
+   "design_conditions": {
+    "tdb_mean_c": 28.438251,
+    "twb_mean_c": 25.294258,
+    "tdb_p99_6_c": 33.7,
+    "twb_p99_6_c": 27.28896,
+    "twb_max_c": 27.55425
+   },
+   "bin_vs_hourly_pue_abs_diff": 1e-06
+  },
+  "SNI0000WSSS_2025": {
+   "label": "Singapore",
+   "ghcnh_id": "SNI0000WSSS",
+   "year": 2025,
+   "qc": {
+    "records": 17832,
+    "t_rejected_qc": 9,
+    "td_rejected_qc": 9,
+    "p_rejected_qc": 0,
+    "elevation_m": 6.7
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8725,
+    "interpolated": 28,
+    "climatological_fill": 7
+   },
+   "wetbulb_check": {
+    "n": 8518,
+    "mean_abs_diff_k": 0.130275,
+    "max_abs_diff_k": 1.457251,
+    "bias_k": -0.094483
+   },
+   "design_conditions": {
+    "tdb_mean_c": 28.092737,
+    "twb_mean_c": 25.407784,
+    "tdb_p99_6_c": 33.3,
+    "twb_p99_6_c": 27.715302,
+    "twb_max_c": 28.239277
+   },
+   "bin_vs_hourly_pue_abs_diff": 1e-05
+  },
+  "CIN00330021_2024": {
+   "label": "Quilicura, Chile",
+   "ghcnh_id": "CIN00330021",
+   "year": 2024,
+   "qc": {
+    "records": 8727,
+    "t_rejected_qc": 2,
+    "td_rejected_qc": 2,
+    "p_rejected_qc": 14,
+    "elevation_m": 482.0
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8718,
+    "interpolated": 54,
+    "climatological_fill": 12
+   },
+   "wetbulb_check": {
+    "n": 5351,
+    "mean_abs_diff_k": 0.225214,
+    "max_abs_diff_k": 2.329845,
+    "bias_k": -0.158426
+   },
+   "design_conditions": {
+    "tdb_mean_c": 15.598199,
+    "twb_mean_c": 10.629889,
+    "tdb_p99_6_c": 33.7604,
+    "twb_p99_6_c": 19.511482,
+    "twb_max_c": 20.527598
+   },
+   "bin_vs_hourly_pue_abs_diff": 1.8e-05
+  },
+  "CIN00330021_2025": {
+   "label": "Quilicura, Chile",
+   "ghcnh_id": "CIN00330021",
+   "year": 2025,
+   "qc": {
+    "records": 8730,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 1,
+    "p_rejected_qc": 1,
+    "elevation_m": 482.0
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8724,
+    "interpolated": 36,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 7610,
+    "mean_abs_diff_k": 0.191488,
+    "max_abs_diff_k": 0.553107,
+    "bias_k": -0.17105
+   },
+   "design_conditions": {
+    "tdb_mean_c": 15.835788,
+    "twb_mean_c": 10.998026,
+    "tdb_p99_6_c": 33.0,
+    "twb_p99_6_c": 18.866422,
+    "twb_max_c": 20.63317
+   },
+   "bin_vs_hourly_pue_abs_diff": 2e-05
+  },
+  "USW00053966_2024": {
+   "label": "Midlothian, Texas",
+   "ghcnh_id": "USW00053966",
+   "year": 2024,
+   "qc": {
+    "records": 23680,
+    "t_rejected_qc": 2,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 228.3
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 7942,
+    "interpolated": 39,
+    "climatological_fill": 803
+   },
+   "wetbulb_check": {
+    "n": 7477,
+    "mean_abs_diff_k": 0.162862,
+    "max_abs_diff_k": 0.97556,
+    "bias_k": -0.131699
+   },
+   "design_conditions": {
+    "tdb_mean_c": 19.677038,
+    "twb_mean_c": 15.868333,
+    "tdb_p99_6_c": 37.4,
+    "twb_p99_6_c": 26.581272,
+    "twb_max_c": 27.581913
+   },
+   "bin_vs_hourly_pue_abs_diff": 1.1e-05
+  },
+  "USW00053966_2025": {
+   "label": "Midlothian, Texas",
+   "ghcnh_id": "USW00053966",
+   "year": 2025,
+   "qc": {
+    "records": 23146,
+    "t_rejected_qc": 1,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 228.3
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 7908,
+    "interpolated": 66,
+    "climatological_fill": 786
+   },
+   "wetbulb_check": {
+    "n": 5171,
+    "mean_abs_diff_k": 0.153622,
+    "max_abs_diff_k": 1.216348,
+    "bias_k": -0.105011
+   },
+   "design_conditions": {
+    "tdb_mean_c": 19.471752,
+    "twb_mean_c": 15.755208,
+    "tdb_p99_6_c": 35.7964,
+    "twb_p99_6_c": 26.308543,
+    "twb_max_c": 27.531923
+   },
+   "bin_vs_hourly_pue_abs_diff": 2e-06
+  },
+  "TWI0000RCMQ_2024": {
+   "label": "Changhua County, Taiwan",
+   "ghcnh_id": "TWI0000RCMQ",
+   "year": 2024,
+   "qc": {
+    "records": 17034,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 202.1
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8682,
+    "interpolated": 95,
+    "climatological_fill": 7
+   },
+   "wetbulb_check": {
+    "n": 0
+   },
+   "design_conditions": {
+    "tdb_mean_c": 23.455349,
+    "twb_mean_c": 21.139599,
+    "tdb_p99_6_c": 35.0,
+    "twb_p99_6_c": 29.355309,
+    "twb_max_c": 30.305319
+   },
+   "bin_vs_hourly_pue_abs_diff": 0.000154
+  },
+  "TWI0000RCMQ_2025": {
+   "label": "Changhua County, Taiwan",
+   "ghcnh_id": "TWI0000RCMQ",
+   "year": 2025,
+   "qc": {
+    "records": 16670,
+    "t_rejected_qc": 3,
+    "td_rejected_qc": 4,
+    "p_rejected_qc": 0,
+    "elevation_m": 202.1
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8587,
+    "interpolated": 109,
+    "climatological_fill": 64
+   },
+   "wetbulb_check": {
+    "n": 0
+   },
+   "design_conditions": {
+    "tdb_mean_c": 23.259791,
+    "twb_mean_c": 20.895394,
+    "tdb_p99_6_c": 34.0,
+    "twb_p99_6_c": 28.459524,
+    "twb_max_c": 29.355309
+   },
+   "bin_vs_hourly_pue_abs_diff": 0.000181
+  },
+  "USW00013968_2024": {
+   "label": "Mayes County, Oklahoma",
+   "ghcnh_id": "USW00013968",
+   "year": 2024,
+   "qc": {
+    "records": 12968,
+    "t_rejected_qc": 2,
+    "td_rejected_qc": 2,
+    "p_rejected_qc": 0,
+    "elevation_m": 194.8
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8783,
+    "interpolated": 1,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 8718,
+    "mean_abs_diff_k": 0.142916,
+    "max_abs_diff_k": 1.6,
+    "bias_k": -0.132195
+   },
+   "design_conditions": {
+    "tdb_mean_c": 17.737574,
+    "twb_mean_c": 13.329125,
+    "tdb_p99_6_c": 36.7,
+    "twb_p99_6_c": 27.148502,
+    "twb_max_c": 28.732581
+   },
+   "bin_vs_hourly_pue_abs_diff": 5e-05
+  },
+  "USW00013968_2025": {
+   "label": "Mayes County, Oklahoma",
+   "ghcnh_id": "USW00013968",
+   "year": 2025,
+   "qc": {
+    "records": 12828,
+    "t_rejected_qc": 17,
+    "td_rejected_qc": 22,
+    "p_rejected_qc": 0,
+    "elevation_m": 194.8
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8730,
+    "interpolated": 30,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 6557,
+    "mean_abs_diff_k": 0.130285,
+    "max_abs_diff_k": 1.800874,
+    "bias_k": -0.113441
+   },
+   "design_conditions": {
+    "tdb_mean_c": 16.907158,
+    "twb_mean_c": 12.841083,
+    "tdb_p99_6_c": 36.1,
+    "twb_p99_6_c": 26.315545,
+    "twb_max_c": 27.216749
+   },
+   "bin_vs_hourly_pue_abs_diff": 3.8e-05
+  },
+  "USW00023185_2024": {
+   "label": "Storey County, Nevada",
+   "ghcnh_id": "USW00023185",
+   "year": 2024,
+   "qc": {
+    "records": 12181,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 1342.6
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8784,
+    "interpolated": 0,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 8710,
+    "mean_abs_diff_k": 0.157871,
+    "max_abs_diff_k": 0.469265,
+    "bias_k": -0.14484
+   },
+   "design_conditions": {
+    "tdb_mean_c": 13.64712,
+    "twb_mean_c": 6.263272,
+    "tdb_p99_6_c": 38.3,
+    "twb_p99_6_c": 19.746873,
+    "twb_max_c": 21.796562
+   },
+   "bin_vs_hourly_pue_abs_diff": 0.0
+  },
+  "USW00023185_2025": {
+   "label": "Storey County, Nevada",
+   "ghcnh_id": "USW00023185",
+   "year": 2025,
+   "qc": {
+    "records": 11950,
+    "t_rejected_qc": 8,
+    "td_rejected_qc": 8,
+    "p_rejected_qc": 0,
+    "elevation_m": 1342.6
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8738,
+    "interpolated": 22,
+    "climatological_fill": 0
+   },
+   "wetbulb_check": {
+    "n": 6616,
+    "mean_abs_diff_k": 0.159439,
+    "max_abs_diff_k": 0.648675,
+    "bias_k": -0.131557
+   },
+   "design_conditions": {
+    "tdb_mean_c": 13.531564,
+    "twb_mean_c": 6.319095,
+    "tdb_p99_6_c": 36.1,
+    "twb_p99_6_c": 16.81047,
+    "twb_max_c": 18.740918
+   },
+   "bin_vs_hourly_pue_abs_diff": 8e-06
+  },
+  "BEI0000EBCI_2024": {
+   "label": "St. Ghislain, Belgium",
+   "ghcnh_id": "BEI0000EBCI",
+   "year": 2024,
+   "qc": {
+    "records": 26083,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 187.1
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8742,
+    "interpolated": 34,
+    "climatological_fill": 8
+   },
+   "wetbulb_check": {
+    "n": 8703,
+    "mean_abs_diff_k": 0.131955,
+    "max_abs_diff_k": 0.551388,
+    "bias_k": -0.091126
+   },
+   "design_conditions": {
+    "tdb_mean_c": 11.160418,
+    "twb_mean_c": 9.244109,
+    "tdb_p99_6_c": 29.0,
+    "twb_p99_6_c": 21.463654,
+    "twb_max_c": 24.072601
+   },
+   "bin_vs_hourly_pue_abs_diff": 2e-05
+  },
+  "BEI0000EBCI_2025": {
+   "label": "St. Ghislain, Belgium",
+   "ghcnh_id": "BEI0000EBCI",
+   "year": 2025,
+   "qc": {
+    "records": 25808,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 187.1
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8735,
+    "interpolated": 17,
+    "climatological_fill": 8
+   },
+   "wetbulb_check": {
+    "n": 8437,
+    "mean_abs_diff_k": 0.146486,
+    "max_abs_diff_k": 0.576151,
+    "bias_k": -0.109155
+   },
+   "design_conditions": {
+    "tdb_mean_c": 11.522722,
+    "twb_mean_c": 8.87534,
+    "tdb_p99_6_c": 30.8964,
+    "twb_p99_6_c": 21.480571,
+    "twb_max_c": 23.777002
+   },
+   "bin_vs_hourly_pue_abs_diff": 1.5e-05
+  },
+  "USW00003810_2024": {
+   "label": "Lenoir, North Carolina",
+   "ghcnh_id": "USW00003810",
+   "year": 2024,
+   "qc": {
+    "records": 12271,
+    "t_rejected_qc": 57,
+    "td_rejected_qc": 58,
+    "p_rejected_qc": 0,
+    "elevation_m": 356.6
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8659,
+    "interpolated": 67,
+    "climatological_fill": 58
+   },
+   "wetbulb_check": {
+    "n": 8627,
+    "mean_abs_diff_k": 0.122285,
+    "max_abs_diff_k": 6.941782,
+    "bias_k": -0.103251
+   },
+   "design_conditions": {
+    "tdb_mean_c": 16.111986,
+    "twb_mean_c": 12.569862,
+    "tdb_p99_6_c": 33.9,
+    "twb_p99_6_c": 24.794679,
+    "twb_max_c": 69.041782
+   },
+   "bin_vs_hourly_pue_abs_diff": 5.4e-05
+  },
+  "USW00003810_2025": {
+   "label": "Lenoir, North Carolina",
+   "ghcnh_id": "USW00003810",
+   "year": 2025,
+   "qc": {
+    "records": 11840,
+    "t_rejected_qc": 1,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 356.6
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8656,
+    "interpolated": 55,
+    "climatological_fill": 49
+   },
+   "wetbulb_check": {
+    "n": 5557,
+    "mean_abs_diff_k": 0.119314,
+    "max_abs_diff_k": 2.244089,
+    "bias_k": -0.092059
+   },
+   "design_conditions": {
+    "tdb_mean_c": 15.529245,
+    "twb_mean_c": 11.811593,
+    "tdb_p99_6_c": 33.9,
+    "twb_p99_6_c": 25.20191,
+    "twb_max_c": 26.059784
+   },
+   "bin_vs_hourly_pue_abs_diff": 6.8e-05
+  },
+  "FIM00002976_2024": {
+   "label": "Hamina, Finland",
+   "ghcnh_id": "FIM00002976",
+   "year": 2024,
+   "qc": {
+    "records": 8694,
+    "t_rejected_qc": 7,
+    "td_rejected_qc": 7,
+    "p_rejected_qc": 0,
+    "elevation_m": 13.1
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8237,
+    "interpolated": 511,
+    "climatological_fill": 36
+   },
+   "wetbulb_check": {
+    "n": 8237,
+    "mean_abs_diff_k": 0.120164,
+    "max_abs_diff_k": 0.514431,
+    "bias_k": -0.064043
+   },
+   "design_conditions": {
+    "tdb_mean_c": 7.355915,
+    "twb_mean_c": 6.081841,
+    "tdb_p99_6_c": 24.2,
+    "twb_p99_6_c": 20.194278,
+    "twb_max_c": 22.610503
+   },
+   "bin_vs_hourly_pue_abs_diff": 2e-06
+  },
+  "FIM00002976_2025": {
+   "label": "Hamina, Finland",
+   "ghcnh_id": "FIM00002976",
+   "year": 2025,
+   "qc": {
+    "records": 8586,
+    "t_rejected_qc": 0,
+    "td_rejected_qc": 0,
+    "p_rejected_qc": 0,
+    "elevation_m": 13.1
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8583,
+    "interpolated": 78,
+    "climatological_fill": 99
+   },
+   "wetbulb_check": {
+    "n": 8583,
+    "mean_abs_diff_k": 0.116389,
+    "max_abs_diff_k": 0.548093,
+    "bias_k": -0.057082
+   },
+   "design_conditions": {
+    "tdb_mean_c": 7.753721,
+    "twb_mean_c": 6.441172,
+    "tdb_p99_6_c": 27.1,
+    "twb_p99_6_c": 22.225724,
+    "twb_max_c": 23.800415
+   },
+   "bin_vs_hourly_pue_abs_diff": 7e-06
+  },
+  "JAI0000RJAA_2024": {
+   "label": "Inzai, Japan",
+   "ghcnh_id": "JAI0000RJAA",
+   "year": 2024,
+   "qc": {
+    "records": 19926,
+    "t_rejected_qc": 126,
+    "td_rejected_qc": 9,
+    "p_rejected_qc": 0,
+    "elevation_m": 43.0
+   },
+   "coverage": {
+    "hours": 8784,
+    "observed": 8688,
+    "interpolated": 70,
+    "climatological_fill": 26
+   },
+   "wetbulb_check": {
+    "n": 0
+   },
+   "design_conditions": {
+    "tdb_mean_c": 16.563579,
+    "twb_mean_c": 14.086587,
+    "tdb_p99_6_c": 34.0,
+    "twb_p99_6_c": 28.426939,
+    "twb_max_c": 29.597108
+   },
+   "bin_vs_hourly_pue_abs_diff": 0.000208
+  },
+  "JAI0000RJAA_2025": {
+   "label": "Inzai, Japan",
+   "ghcnh_id": "JAI0000RJAA",
+   "year": 2025,
+   "qc": {
+    "records": 20111,
+    "t_rejected_qc": 29,
+    "td_rejected_qc": 4,
+    "p_rejected_qc": 0,
+    "elevation_m": 43.0
+   },
+   "coverage": {
+    "hours": 8760,
+    "observed": 8725,
+    "interpolated": 28,
+    "climatological_fill": 7
+   },
+   "wetbulb_check": {
+    "n": 0
+   },
+   "design_conditions": {
+    "tdb_mean_c": 16.2246,
+    "twb_mean_c": 13.462087,
+    "tdb_p99_6_c": 34.0,
+    "twb_p99_6_c": 27.719875,
+    "twb_max_c": 29.597108
+   },
+   "bin_vs_hourly_pue_abs_diff": 0.000184
+  }
+ },
+ "bin_step_k": 0.5,
+ "wetbulb_check_all": {
+  "n": 214397,
+  "mean_abs_diff_k": 0.146565,
+  "max_abs_diff_k": 6.941782
+ },
+ "bin_vs_hourly_pue_max_abs_diff": 0.000208,
+ "coverage_all": {
+  "hours": 350880,
+  "observed": 320479,
+  "interpolated": 25935,
+  "climatological_fill": 4466
+ }
+}

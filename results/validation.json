@@ -1,0 +1,1288 @@
+{
+ "design": {
+  "period": "2024Q1-2025Q4",
+  "quarters": "UTC calendar quarters",
+  "calibration": "calibration campuses x 2024",
+  "temporal_holdout": "calibration campuses x 2025",
+  "spatial_holdout": "holdout campuses x 2024-2025",
+  "grid": {
+   "approach_offset_k": [
+    -12.0,
+    6.0,
+    0.25
+   ],
+   "chiller_carnot_eff": [
+    0.3,
+    0.8,
+    0.025
+   ]
+  },
+  "published_pue_resolution": 0.01,
+  "campuses": {
+   "The Dalles, Oregon": "calibration",
+   "Council Bluffs, Iowa": "calibration",
+   "Douglas County, Georgia": "calibration",
+   "Henderson, Nevada": "calibration",
+   "Dublin, Ireland": "calibration",
+   "Singapore": "calibration",
+   "Quilicura, Chile": "calibration",
+   "Midlothian, Texas": "calibration",
+   "Changhua County, Taiwan": "holdout",
+   "Mayes County, Oklahoma": "holdout",
+   "Storey County, Nevada": "holdout",
+   "St. Ghislain, Belgium": "holdout",
+   "Lenoir, North Carolina": "holdout",
+   "Hamina, Finland": "holdout",
+   "Inzai, Japan": "holdout"
+  }
+ },
+ "calibrated": {
+  "approach_offset_k": -8.25,
+  "chiller_carnot_eff": 0.575,
+  "prop_overhead_frac": 0.017048
+ },
+ "calibration_rmse": 0.014138,
+ "on_grid_bound": {
+  "approach_offset_k": false,
+  "chiller_carnot_eff": false
+ },
+ "near_optimal_range": {
+  "approach_offset_k": [
+   -9.5,
+   -7.0
+  ],
+  "chiller_carnot_eff": [
+   0.375,
+   0.8
+  ],
+  "criterion": "RMSE within 5 % of the optimum"
+ },
+ "apriori_parameters": {
+  "approach_offset_k": 0.0,
+  "chiller_carnot_eff": 0.55,
+  "prop_overhead_frac": 0.03
+ },
+ "constant_baseline_pue": 1.100313,
+ "splits": {
+  "calibration": {
+   "model": {
+    "n": 32,
+    "mae": 0.012064,
+    "rmse": 0.014138,
+    "bias": 0.0,
+    "max_abs": 0.029639,
+    "max_abs_point": "Council Bluffs, Iowa 2024Q3",
+    "share_within_0_01": 0.375,
+    "share_within_0_02": 0.84375
+   },
+   "apriori_model": {
+    "n": 32,
+    "mae": 0.043833,
+    "rmse": 0.053369,
+    "bias": 0.042898,
+    "max_abs": 0.107877,
+    "max_abs_point": "Singapore 2024Q2",
+    "share_within_0_01": 0.0625,
+    "share_within_0_02": 0.21875
+   },
+   "constant_baseline": {
+    "n": 32,
+    "mae": 0.017246,
+    "rmse": 0.019919,
+    "bias": 0.0,
+    "max_abs": 0.030312,
+    "max_abs_point": "Douglas County, Georgia 2024Q1",
+    "share_within_0_01": 0.25,
+    "share_within_0_02": 0.53125
+   }
+  },
+  "temporal_holdout": {
+   "model": {
+    "n": 32,
+    "mae": 0.012646,
+    "rmse": 0.014713,
+    "bias": 0.002961,
+    "max_abs": 0.030798,
+    "max_abs_point": "Council Bluffs, Iowa 2025Q3",
+    "share_within_0_01": 0.3125,
+    "share_within_0_02": 0.8125
+   },
+   "apriori_model": {
+    "n": 32,
+    "mae": 0.046039,
+    "rmse": 0.056412,
+    "bias": 0.046039,
+    "max_abs": 0.119287,
+    "max_abs_point": "Singapore 2025Q3",
+    "share_within_0_01": 0.09375,
+    "share_within_0_02": 0.125
+   },
+   "constant_baseline": {
+    "n": 32,
+    "mae": 0.01666,
+    "rmse": 0.019322,
+    "bias": 0.0025,
+    "max_abs": 0.039687,
+    "max_abs_point": "Council Bluffs, Iowa 2025Q3",
+    "share_within_0_01": 0.25,
+    "share_within_0_02": 0.53125
+   },
+   "persistence_baseline": {
+    "n": 32,
+    "mae": 0.005625,
+    "rmse": 0.008292,
+    "bias": 0.0025,
+    "max_abs": 0.02,
+    "max_abs_point": "Council Bluffs, Iowa 2025Q1",
+    "share_within_0_01": 0.9375,
+    "share_within_0_02": 1.0
+   }
+  },
+  "spatial_holdout": {
+   "model": {
+    "n": 53,
+    "mae": 0.023559,
+    "rmse": 0.038879,
+    "bias": -0.01478,
+    "max_abs": 0.138283,
+    "max_abs_point": "Lenoir, North Carolina 2024Q3",
+    "share_within_0_01": 0.358491,
+    "share_within_0_02": 0.698113
+   },
+   "apriori_model": {
+    "n": 53,
+    "mae": 0.041257,
+    "rmse": 0.048539,
+    "bias": 0.025601,
+    "max_abs": 0.106188,
+    "max_abs_point": "Storey County, Nevada 2025Q3",
+    "share_within_0_01": 0.056604,
+    "share_within_0_02": 0.264151
+   },
+   "constant_baseline": {
+    "n": 53,
+    "mae": 0.028709,
+    "rmse": 0.040833,
+    "bias": -0.012895,
+    "max_abs": 0.139687,
+    "max_abs_point": "Lenoir, North Carolina 2024Q3",
+    "share_within_0_01": 0.169811,
+    "share_within_0_02": 0.45283
+   }
+  }
+ },
+ "per_campus": {
+  "The Dalles, Oregon": {
+   "set": "calibration",
+   "n": 8,
+   "mae": 0.010402,
+   "bias": -0.010402,
+   "max_abs": 0.017784,
+   "seasonal_amplitude_actual": 0.01,
+   "seasonal_amplitude_model": 0.000197
+  },
+  "Council Bluffs, Iowa": {
+   "set": "calibration",
+   "n": 8,
+   "mae": 0.015902,
+   "bias": -0.014877,
+   "max_abs": 0.030798,
+   "seasonal_amplitude_actual": 0.045,
+   "seasonal_amplitude_model": 0.012733
+  },
+  "Douglas County, Georgia": {
+   "set": "calibration",
+   "n": 8,
+   "mae": 0.012846,
+   "bias": 0.004234,
+   "max_abs": 0.022107,
+   "seasonal_amplitude_actual": 0.05,
+   "seasonal_amplitude_model": 0.014357
+  },
+  "Henderson, Nevada": {
+   "set": "calibration",
+   "n": 8,
+   "mae": 0.014631,
+   "bias": 0.003483,
+   "max_abs": 0.027871,
+   "seasonal_amplitude_actual": 0.045,
+   "seasonal_amplitude_model": 0.000655
+  },
+  "Dublin, Ireland": {
+   "set": "calibration",
+   "n": 8,
+   "mae": 0.013298,
+   "bias": 0.013298,
+   "max_abs": 0.022048,
+   "seasonal_amplitude_actual": 0.005,
+   "seasonal_amplitude_model": 0.0
+  },
+  "Singapore": {
+   "set": "calibration",
+   "n": 8,
+   "mae": 0.01471,
+   "bias": 0.01471,
+   "max_abs": 0.02731,
+   "seasonal_amplitude_actual": 0.005,
+   "seasonal_amplitude_model": 0.012397
+  },
+  "Quilicura, Chile": {
+   "set": "calibration",
+   "n": 8,
+   "mae": 0.007786,
+   "bias": 0.003298,
+   "max_abs": 0.017952,
+   "seasonal_amplitude_actual": 0.015,
+   "seasonal_amplitude_model": 0.0
+  },
+  "Midlothian, Texas": {
+   "set": "calibration",
+   "n": 8,
+   "mae": 0.009266,
+   "bias": -0.0019,
+   "max_abs": 0.015908,
+   "seasonal_amplitude_actual": 0.05,
+   "seasonal_amplitude_model": 0.022811
+  },
+  "Changhua County, Taiwan": {
+   "set": "spatial_holdout",
+   "n": 8,
+   "mae": 0.009979,
+   "bias": -0.008871,
+   "max_abs": 0.017324,
+   "seasonal_amplitude_actual": 0.055,
+   "seasonal_amplitude_model": 0.057622
+  },
+  "Mayes County, Oklahoma": {
+   "set": "spatial_holdout",
+   "n": 8,
+   "mae": 0.021036,
+   "bias": -0.016451,
+   "max_abs": 0.061903,
+   "seasonal_amplitude_actual": 0.065,
+   "seasonal_amplitude_model": 0.018675
+  },
+  "Storey County, Nevada": {
+   "set": "spatial_holdout",
+   "n": 8,
+   "mae": 0.057207,
+   "bias": -0.056695,
+   "max_abs": 0.127952,
+   "seasonal_amplitude_actual": 0.12,
+   "seasonal_amplitude_model": 2.2e-05
+  },
+  "St. Ghislain, Belgium": {
+   "set": "spatial_holdout",
+   "n": 8,
+   "mae": 0.01588,
+   "bias": 0.01588,
+   "max_abs": 0.022048,
+   "seasonal_amplitude_actual": 0.01,
+   "seasonal_amplitude_model": 0.000263
+  },
+  "Lenoir, North Carolina": {
+   "set": "spatial_holdout",
+   "n": 8,
+   "mae": 0.027947,
+   "bias": -0.015892,
+   "max_abs": 0.138283,
+   "seasonal_amplitude_actual": 0.1,
+   "seasonal_amplitude_model": 0.009916
+  },
+  "Hamina, Finland": {
+   "set": "spatial_holdout",
+   "n": 8,
+   "mae": 0.004167,
+   "bias": -0.001607,
+   "max_abs": 0.007952,
+   "seasonal_amplitude_actual": 0.01,
+   "seasonal_amplitude_model": 0.000379
+  },
+  "Inzai, Japan": {
+   "set": "spatial_holdout",
+   "n": 5,
+   "mae": 0.031782,
+   "bias": -0.022852,
+   "max_abs": 0.056388,
+   "seasonal_amplitude_actual": 0.035,
+   "seasonal_amplitude_model": 0.019051
+  }
+ },
+ "seasonal_mean_error_by_quarter": {
+  "calibration": {
+   "Q1": 0.001191,
+   "Q2": -0.000858,
+   "Q3": -0.007179,
+   "Q4": 0.006847
+  },
+  "temporal_holdout": {
+   "Q1": 0.007078,
+   "Q2": 0.001914,
+   "Q3": -0.006663,
+   "Q4": 0.009516
+  },
+  "spatial_holdout": {
+   "Q1": 0.000746,
+   "Q2": -0.022151,
+   "Q3": -0.037573,
+   "Q4": -0.001188
+  }
+ },
+ "worst_holdout_campus": {
+  "campus": "Storey County, Nevada",
+  "set": "spatial_holdout",
+  "n": 8,
+  "mae": 0.057207,
+  "bias": -0.056695,
+  "max_abs": 0.127952,
+  "seasonal_amplitude_actual": 0.12,
+  "seasonal_amplitude_model": 2.2e-05
+ },
+ "failures": [
+  "Inzai, Japan",
+  "Lenoir, North Carolina",
+  "Mayes County, Oklahoma",
+  "St. Ghislain, Belgium",
+  "Storey County, Nevada"
+ ],
+ "seasonal_amplitude_mean_actual": 0.041333,
+ "seasonal_amplitude_mean_model": 0.011272,
+ "points": [
+  {
+   "campus": "The Dalles, Oregon",
+   "year": 2024,
+   "quarter": 1,
+   "split": "calibration",
+   "actual": 1.1,
+   "model": 1.092048
+  },
+  {
+   "campus": "The Dalles, Oregon",
+   "year": 2024,
+   "quarter": 2,
+   "split": "calibration",
+   "actual": 1.1,
+   "model": 1.092048
+  },
+  {
+   "campus": "The Dalles, Oregon",
+   "year": 2024,
+   "quarter": 3,
+   "split": "calibration",
+   "actual": 1.11,
+   "model": 1.092275
+  },
+  {
+   "campus": "The Dalles, Oregon",
+   "year": 2024,
+   "quarter": 4,
+   "split": "calibration",
+   "actual": 1.1,
+   "model": 1.092048
+  },
+  {
+   "campus": "The Dalles, Oregon",
+   "year": 2025,
+   "quarter": 1,
+   "split": "temporal_holdout",
+   "actual": 1.1,
+   "model": 1.092048
+  },
+  {
+   "campus": "The Dalles, Oregon",
+   "year": 2025,
+   "quarter": 2,
+   "split": "temporal_holdout",
+   "actual": 1.1,
+   "model": 1.092055
+  },
+  {
+   "campus": "The Dalles, Oregon",
+   "year": 2025,
+   "quarter": 3,
+   "split": "temporal_holdout",
+   "actual": 1.11,
+   "model": 1.092216
+  },
+  {
+   "campus": "The Dalles, Oregon",
+   "year": 2025,
+   "quarter": 4,
+   "split": "temporal_holdout",
+   "actual": 1.1,
+   "model": 1.092048
+  },
+  {
+   "campus": "Council Bluffs, Iowa",
+   "year": 2024,
+   "quarter": 1,
+   "split": "calibration",
+   "actual": 1.12,
+   "model": 1.092048
+  },
+  {
+   "campus": "Council Bluffs, Iowa",
+   "year": 2024,
+   "quarter": 2,
+   "split": "calibration",
+   "actual": 1.11,
+   "model": 1.096831
+  },
+  {
+   "campus": "Council Bluffs, Iowa",
+   "year": 2024,
+   "quarter": 3,
+   "split": "calibration",
+   "actual": 1.13,
+   "model": 1.100361
+  },
+  {
+   "campus": "Council Bluffs, Iowa",
+   "year": 2024,
+   "quarter": 4,
+   "split": "calibration",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Council Bluffs, Iowa",
+   "year": 2025,
+   "quarter": 1,
+   "split": "temporal_holdout",
+   "actual": 1.1,
+   "model": 1.092048
+  },
+  {
+   "campus": "Council Bluffs, Iowa",
+   "year": 2025,
+   "quarter": 2,
+   "split": "temporal_holdout",
+   "actual": 1.11,
+   "model": 1.096394
+  },
+  {
+   "campus": "Council Bluffs, Iowa",
+   "year": 2025,
+   "quarter": 3,
+   "split": "temporal_holdout",
+   "actual": 1.14,
+   "model": 1.109202
+  },
+  {
+   "campus": "Council Bluffs, Iowa",
+   "year": 2025,
+   "quarter": 4,
+   "split": "temporal_holdout",
+   "actual": 1.09,
+   "model": 1.092052
+  },
+  {
+   "campus": "Douglas County, Georgia",
+   "year": 2024,
+   "quarter": 1,
+   "split": "calibration",
+   "actual": 1.07,
+   "model": 1.092048
+  },
+  {
+   "campus": "Douglas County, Georgia",
+   "year": 2024,
+   "quarter": 2,
+   "split": "calibration",
+   "actual": 1.1,
+   "model": 1.095793
+  },
+  {
+   "campus": "Douglas County, Georgia",
+   "year": 2024,
+   "quarter": 3,
+   "split": "calibration",
+   "actual": 1.12,
+   "model": 1.1068
+  },
+  {
+   "campus": "Douglas County, Georgia",
+   "year": 2024,
+   "quarter": 4,
+   "split": "calibration",
+   "actual": 1.08,
+   "model": 1.092113
+  },
+  {
+   "campus": "Douglas County, Georgia",
+   "year": 2025,
+   "quarter": 1,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Douglas County, Georgia",
+   "year": 2025,
+   "quarter": 2,
+   "split": "temporal_holdout",
+   "actual": 1.1,
+   "model": 1.096946
+  },
+  {
+   "campus": "Douglas County, Georgia",
+   "year": 2025,
+   "quarter": 3,
+   "split": "temporal_holdout",
+   "actual": 1.12,
+   "model": 1.106012
+  },
+  {
+   "campus": "Douglas County, Georgia",
+   "year": 2025,
+   "quarter": 4,
+   "split": "temporal_holdout",
+   "actual": 1.07,
+   "model": 1.092107
+  },
+  {
+   "campus": "Henderson, Nevada",
+   "year": 2024,
+   "quarter": 1,
+   "split": "calibration",
+   "actual": 1.07,
+   "model": 1.092048
+  },
+  {
+   "campus": "Henderson, Nevada",
+   "year": 2024,
+   "quarter": 2,
+   "split": "calibration",
+   "actual": 1.09,
+   "model": 1.092211
+  },
+  {
+   "campus": "Henderson, Nevada",
+   "year": 2024,
+   "quarter": 3,
+   "split": "calibration",
+   "actual": 1.11,
+   "model": 1.093278
+  },
+  {
+   "campus": "Henderson, Nevada",
+   "year": 2024,
+   "quarter": 4,
+   "split": "calibration",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Henderson, Nevada",
+   "year": 2025,
+   "quarter": 1,
+   "split": "temporal_holdout",
+   "actual": 1.07,
+   "model": 1.092048
+  },
+  {
+   "campus": "Henderson, Nevada",
+   "year": 2025,
+   "quarter": 2,
+   "split": "temporal_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Henderson, Nevada",
+   "year": 2025,
+   "quarter": 3,
+   "split": "temporal_holdout",
+   "actual": 1.12,
+   "model": 1.092129
+  },
+  {
+   "campus": "Henderson, Nevada",
+   "year": 2025,
+   "quarter": 4,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Dublin, Ireland",
+   "year": 2024,
+   "quarter": 1,
+   "split": "calibration",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Dublin, Ireland",
+   "year": 2024,
+   "quarter": 2,
+   "split": "calibration",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Dublin, Ireland",
+   "year": 2024,
+   "quarter": 3,
+   "split": "calibration",
+   "actual": 1.07,
+   "model": 1.092048
+  },
+  {
+   "campus": "Dublin, Ireland",
+   "year": 2024,
+   "quarter": 4,
+   "split": "calibration",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Dublin, Ireland",
+   "year": 2025,
+   "quarter": 1,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Dublin, Ireland",
+   "year": 2025,
+   "quarter": 2,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Dublin, Ireland",
+   "year": 2025,
+   "quarter": 3,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Dublin, Ireland",
+   "year": 2025,
+   "quarter": 4,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Singapore",
+   "year": 2024,
+   "quarter": 1,
+   "split": "calibration",
+   "actual": 1.13,
+   "model": 1.135155
+  },
+  {
+   "campus": "Singapore",
+   "year": 2024,
+   "quarter": 2,
+   "split": "calibration",
+   "actual": 1.13,
+   "model": 1.14485
+  },
+  {
+   "campus": "Singapore",
+   "year": 2024,
+   "quarter": 3,
+   "split": "calibration",
+   "actual": 1.13,
+   "model": 1.141663
+  },
+  {
+   "campus": "Singapore",
+   "year": 2024,
+   "quarter": 4,
+   "split": "calibration",
+   "actual": 1.13,
+   "model": 1.139682
+  },
+  {
+   "campus": "Singapore",
+   "year": 2025,
+   "quarter": 1,
+   "split": "temporal_holdout",
+   "actual": 1.12,
+   "model": 1.132212
+  },
+  {
+   "campus": "Singapore",
+   "year": 2025,
+   "quarter": 2,
+   "split": "temporal_holdout",
+   "actual": 1.13,
+   "model": 1.145562
+  },
+  {
+   "campus": "Singapore",
+   "year": 2025,
+   "quarter": 3,
+   "split": "temporal_holdout",
+   "actual": 1.12,
+   "model": 1.14731
+  },
+  {
+   "campus": "Singapore",
+   "year": 2025,
+   "quarter": 4,
+   "split": "temporal_holdout",
+   "actual": 1.12,
+   "model": 1.141249
+  },
+  {
+   "campus": "Quilicura, Chile",
+   "year": 2024,
+   "quarter": 1,
+   "split": "calibration",
+   "actual": 1.11,
+   "model": 1.092048
+  },
+  {
+   "campus": "Quilicura, Chile",
+   "year": 2024,
+   "quarter": 2,
+   "split": "calibration",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Quilicura, Chile",
+   "year": 2024,
+   "quarter": 3,
+   "split": "calibration",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Quilicura, Chile",
+   "year": 2024,
+   "quarter": 4,
+   "split": "calibration",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Quilicura, Chile",
+   "year": 2025,
+   "quarter": 1,
+   "split": "temporal_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Quilicura, Chile",
+   "year": 2025,
+   "quarter": 2,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Quilicura, Chile",
+   "year": 2025,
+   "quarter": 3,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Quilicura, Chile",
+   "year": 2025,
+   "quarter": 4,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Midlothian, Texas",
+   "year": 2024,
+   "quarter": 1,
+   "split": "calibration",
+   "actual": 1.09,
+   "model": 1.09208
+  },
+  {
+   "campus": "Midlothian, Texas",
+   "year": 2024,
+   "quarter": 2,
+   "split": "calibration",
+   "actual": 1.12,
+   "model": 1.107303
+  },
+  {
+   "campus": "Midlothian, Texas",
+   "year": 2024,
+   "quarter": 3,
+   "split": "calibration",
+   "actual": 1.13,
+   "model": 1.114092
+  },
+  {
+   "campus": "Midlothian, Texas",
+   "year": 2024,
+   "quarter": 4,
+   "split": "calibration",
+   "actual": 1.08,
+   "model": 1.092737
+  },
+  {
+   "campus": "Midlothian, Texas",
+   "year": 2025,
+   "quarter": 1,
+   "split": "temporal_holdout",
+   "actual": 1.08,
+   "model": 1.092122
+  },
+  {
+   "campus": "Midlothian, Texas",
+   "year": 2025,
+   "quarter": 2,
+   "split": "temporal_holdout",
+   "actual": 1.11,
+   "model": 1.108211
+  },
+  {
+   "campus": "Midlothian, Texas",
+   "year": 2025,
+   "quarter": 3,
+   "split": "temporal_holdout",
+   "actual": 1.13,
+   "model": 1.115731
+  },
+  {
+   "campus": "Midlothian, Texas",
+   "year": 2025,
+   "quarter": 4,
+   "split": "temporal_holdout",
+   "actual": 1.09,
+   "model": 1.092522
+  },
+  {
+   "campus": "Changhua County, Taiwan",
+   "year": 2024,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.1,
+   "model": 1.093645
+  },
+  {
+   "campus": "Changhua County, Taiwan",
+   "year": 2024,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.13,
+   "model": 1.120007
+  },
+  {
+   "campus": "Changhua County, Taiwan",
+   "year": 2024,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.15,
+   "model": 1.154434
+  },
+  {
+   "campus": "Changhua County, Taiwan",
+   "year": 2024,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.12,
+   "model": 1.110885
+  },
+  {
+   "campus": "Changhua County, Taiwan",
+   "year": 2025,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.1,
+   "model": 1.09352
+  },
+  {
+   "campus": "Changhua County, Taiwan",
+   "year": 2025,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.14,
+   "model": 1.122676
+  },
+  {
+   "campus": "Changhua County, Taiwan",
+   "year": 2025,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.16,
+   "model": 1.147975
+  },
+  {
+   "campus": "Changhua County, Taiwan",
+   "year": 2025,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.12,
+   "model": 1.105892
+  },
+  {
+   "campus": "Mayes County, Oklahoma",
+   "year": 2024,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.09205
+  },
+  {
+   "campus": "Mayes County, Oklahoma",
+   "year": 2024,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.12,
+   "model": 1.100507
+  },
+  {
+   "campus": "Mayes County, Oklahoma",
+   "year": 2024,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.14,
+   "model": 1.110406
+  },
+  {
+   "campus": "Mayes County, Oklahoma",
+   "year": 2024,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.092135
+  },
+  {
+   "campus": "Mayes County, Oklahoma",
+   "year": 2025,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Mayes County, Oklahoma",
+   "year": 2025,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.16,
+   "model": 1.098097
+  },
+  {
+   "campus": "Mayes County, Oklahoma",
+   "year": 2025,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.15,
+   "model": 1.111043
+  },
+  {
+   "campus": "Mayes County, Oklahoma",
+   "year": 2025,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.09211
+  },
+  {
+   "campus": "Storey County, Nevada",
+   "year": 2024,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.12,
+   "model": 1.092048
+  },
+  {
+   "campus": "Storey County, Nevada",
+   "year": 2024,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.16,
+   "model": 1.092057
+  },
+  {
+   "campus": "Storey County, Nevada",
+   "year": 2024,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.22,
+   "model": 1.092092
+  },
+  {
+   "campus": "Storey County, Nevada",
+   "year": 2024,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.11,
+   "model": 1.092048
+  },
+  {
+   "campus": "Storey County, Nevada",
+   "year": 2025,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Storey County, Nevada",
+   "year": 2025,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.16,
+   "model": 1.092048
+  },
+  {
+   "campus": "Storey County, Nevada",
+   "year": 2025,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.22,
+   "model": 1.092048
+  },
+  {
+   "campus": "Storey County, Nevada",
+   "year": 2025,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.11,
+   "model": 1.092048
+  },
+  {
+   "campus": "St. Ghislain, Belgium",
+   "year": 2024,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "St. Ghislain, Belgium",
+   "year": 2024,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.09205
+  },
+  {
+   "campus": "St. Ghislain, Belgium",
+   "year": 2024,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.092395
+  },
+  {
+   "campus": "St. Ghislain, Belgium",
+   "year": 2024,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.07,
+   "model": 1.092048
+  },
+  {
+   "campus": "St. Ghislain, Belgium",
+   "year": 2025,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.07,
+   "model": 1.092048
+  },
+  {
+   "campus": "St. Ghislain, Belgium",
+   "year": 2025,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.092176
+  },
+  {
+   "campus": "St. Ghislain, Belgium",
+   "year": 2025,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.092229
+  },
+  {
+   "campus": "St. Ghislain, Belgium",
+   "year": 2025,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.07,
+   "model": 1.092048
+  },
+  {
+   "campus": "Lenoir, North Carolina",
+   "year": 2024,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Lenoir, North Carolina",
+   "year": 2024,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.11,
+   "model": 1.094534
+  },
+  {
+   "campus": "Lenoir, North Carolina",
+   "year": 2024,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.24,
+   "model": 1.101717
+  },
+  {
+   "campus": "Lenoir, North Carolina",
+   "year": 2024,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.092074
+  },
+  {
+   "campus": "Lenoir, North Carolina",
+   "year": 2025,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Lenoir, North Carolina",
+   "year": 2025,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.1,
+   "model": 1.096182
+  },
+  {
+   "campus": "Lenoir, North Carolina",
+   "year": 2025,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.12,
+   "model": 1.102213
+  },
+  {
+   "campus": "Lenoir, North Carolina",
+   "year": 2025,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.08,
+   "model": 1.092048
+  },
+  {
+   "campus": "Hamina, Finland",
+   "year": 2024,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Hamina, Finland",
+   "year": 2024,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.1,
+   "model": 1.092048
+  },
+  {
+   "campus": "Hamina, Finland",
+   "year": 2024,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.1,
+   "model": 1.092082
+  },
+  {
+   "campus": "Hamina, Finland",
+   "year": 2024,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Hamina, Finland",
+   "year": 2025,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Hamina, Finland",
+   "year": 2025,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Hamina, Finland",
+   "year": 2025,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.1,
+   "model": 1.092773
+  },
+  {
+   "campus": "Hamina, Finland",
+   "year": 2025,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.09,
+   "model": 1.092048
+  },
+  {
+   "campus": "Inzai, Japan",
+   "year": 2024,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.15,
+   "model": 1.093612
+  },
+  {
+   "campus": "Inzai, Japan",
+   "year": 2025,
+   "quarter": 1,
+   "split": "spatial_holdout",
+   "actual": 1.12,
+   "model": 1.092048
+  },
+  {
+   "campus": "Inzai, Japan",
+   "year": 2025,
+   "quarter": 2,
+   "split": "spatial_holdout",
+   "actual": 1.14,
+   "model": 1.097605
+  },
+  {
+   "campus": "Inzai, Japan",
+   "year": 2025,
+   "quarter": 3,
+   "split": "spatial_holdout",
+   "actual": 1.14,
+   "model": 1.13015
+  },
+  {
+   "campus": "Inzai, Japan",
+   "year": 2025,
+   "quarter": 4,
+   "split": "spatial_holdout",
+   "actual": 1.07,
+   "model": 1.092326
+  }
+ ]
+}
