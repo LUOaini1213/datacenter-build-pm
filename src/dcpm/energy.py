@@ -38,6 +38,7 @@ class Cooling:
     liquid_pump_frac: float = 0.02  # CDU + facility-water pumps kW per kW liquid heat
     dry_fan_frac: float = 0.015
     wet_fan_frac: float = 0.02
+    economiser: bool = True         # False = no free cooling at all (used for a flawed design)
 
 
 @dataclass(frozen=True)
@@ -77,6 +78,10 @@ def plant_state(tdb, twb, cool: Cooling) -> dict:
     dry_ok = tdb + cool.dry_approach_k <= cool.fws_c
     trim = np.clip((twb + cool.wet_approach_k + cool.approach_offset_k - cool.fws_c)
                    / (cool.fwr_c - cool.fws_c), 0.0, 1.0)
+    if not cool.economiser:
+        free = np.zeros_like(free)
+        dry_ok = np.zeros_like(dry_ok)
+        trim = np.ones_like(trim)
     cop_trim = chiller_cop(cool.fws_c - cool.evap_drop_k, wet_side + cool.cond_rise_k, cool)
     return {"free": free, "cop": cop, "dry_ok": dry_ok, "trim": trim, "cop_trim": cop_trim}
 

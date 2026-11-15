@@ -1,0 +1,544 @@
+{
+ "city": "zhongwei",
+ "weather_year": 2024,
+ "policy": {
+  "limit": 1.2,
+  "source": "P2",
+  "band": 0.023559,
+  "utilisation_floor": 0.6
+ },
+ "design_point": {
+  "tdb_c": 34.6,
+  "twb_c": 21.969901
+ },
+ "base": {
+  "design": {
+   "it_design_kw": 20000,
+   "liquid_racks": 300,
+   "liquid_rack_kw": 40,
+   "air_racks": 1000,
+   "air_rack_kw": 8,
+   "liquid_capture": 0.8,
+   "ups_sides": 2,
+   "ups_rated_kw_per_side": 20000,
+   "ups_loss_a0": 0.004,
+   "ups_loss_a1": 0.02,
+   "ups_loss_a2": 0.01,
+   "ups_autonomy_min": 15,
+   "tx_count": 22,
+   "tx_rated_kva": 2500,
+   "tx_p0_kw": 3.0,
+   "tx_pk_kw": 19.0,
+   "power_factor": 0.95,
+   "dist_loss_frac": 0.01,
+   "aux_fixed_kw": 234,
+   "generator_kw": 2000,
+   "generator_count": 14,
+   "generator_start_s": 12,
+   "fuel_hours": 12,
+   "chiller_kw_th": 3000,
+   "chiller_count": 5,
+   "chiller_restart_s": 300,
+   "cdu_kw_th": 1200,
+   "cdu_count": 10,
+   "chw_storage_m3": 400,
+   "chw_storage_usable_dt_k": 6.0,
+   "chws_c": 18.0,
+   "chwr_c": 26.0,
+   "fws_c": 32.0,
+   "fwr_c": 40.0,
+   "air_rack_limit_kw": 25,
+   "residual_air_limit_kw": 10,
+   "utility_feeds": 2,
+   "ups_autonomy_required_min": 15,
+   "fuel_hours_required": 12,
+   "dry_cooler_count": 4,
+   "ride_through_margin": 1.2,
+   "power_topology": "2N",
+   "cooling_topology": "dual",
+   "economiser": true,
+   "steady_utilisation": 0.755,
+   "name": "base"
+  },
+  "context": {
+   "peak_facility_kw": 23687.498479,
+   "peak_air_heat_kw": 11494.0,
+   "liquid_heat_kw": 9600.0,
+   "design_pue": 1.131854,
+   "design_tdb_c": 34.6,
+   "design_twb_c": 21.969901
+  },
+  "records": [
+   {
+    "rule": "R01",
+    "title": "Utility supply",
+    "requirement": ">= 2 independent 10 kV feeders",
+    "finding": "2 feeder(s)",
+    "result": "pass",
+    "comment": "loss of one feeder must not need generator start",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R02",
+    "title": "UPS redundancy",
+    "requirement": "2N: two UPS systems, each >= IT design load",
+    "finding": "2 side(s) x 20000 kW vs IT 20000 kW",
+    "result": "pass",
+    "comment": "dual-corded IT on independent A/B UPS",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R03",
+    "title": "UPS autonomy",
+    "requirement": ">= 15 min and >= 2 x generator start",
+    "finding": "15 min vs 15.0 min required",
+    "result": "pass",
+    "comment": "battery bridges generator start",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R04",
+    "title": "Generator redundancy",
+    "requirement": "N+1: capacity with one set lost >= facility peak",
+    "finding": "(14 - 1) x 2000 kW = 26000 kW vs peak 23687 kW",
+    "result": "pass",
+    "comment": "peak at 100 % IT and the 0.4 % design weather point",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R05",
+    "title": "Fuel storage",
+    "requirement": ">= 12 h at peak",
+    "finding": "12 h",
+    "result": "pass",
+    "comment": "on-site fuel",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R06",
+    "title": "Chiller redundancy",
+    "requirement": "N+1: capacity with one chiller lost >= peak air-side heat",
+    "finding": "(5 - 1) x 3000 kW = 12000 kW vs 11494 kW",
+    "result": "pass",
+    "comment": "air-side heat incl. residual heat of liquid racks",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R07",
+    "title": "CDU redundancy",
+    "requirement": "N+1: capacity with one CDU lost >= liquid heat",
+    "finding": "(10 - 1) x 1200 kW = 10800 kW vs 9600 kW",
+    "result": "pass",
+    "comment": "coolant distribution units",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R08",
+    "title": "PUE vs policy",
+    "requirement": "design PUE + model error band (0.024) <= 1.2",
+    "finding": "design PUE 1.132 (+0.024 = 1.155)",
+    "result": "pass",
+    "comment": "limit from P2 (verified official text)",
+    "basis": "verified: P2"
+   },
+   {
+    "rule": "R09",
+    "title": "Air-cooled rack density",
+    "requirement": "<= 25 kW per air-cooled rack",
+    "finding": "8 kW",
+    "result": "pass",
+    "comment": "approvals C1-C5 show 6-10 kW air racks",
+    "basis": "assumption (limit); benchmark C1-C5 for typical densities"
+   },
+   {
+    "rule": "R10",
+    "title": "Liquid rack residual air heat",
+    "requirement": "<= 10 kW per liquid rack",
+    "finding": "(1 - 0.8) x 40 kW = 8.0 kW",
+    "result": "pass",
+    "comment": "air system per rack position",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R11",
+    "title": "Power path SPOF",
+    "requirement": "no single component whose loss drops IT load",
+    "finding": "SPOF: none",
+    "result": "pass",
+    "comment": "checked with utility available and in utility outage",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R12",
+    "title": "Cooling path SPOF",
+    "requirement": "no single component whose loss stops cooling of a hall",
+    "finding": "SPOF: none",
+    "result": "pass",
+    "comment": "headers, loops, CDUs",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R13",
+    "title": "Thermal ride-through",
+    "requirement": ">= 1.2 x (generator start + chiller restart)",
+    "finding": "875 s vs 374 s",
+    "result": "pass",
+    "comment": "chilled-water buffer tanks",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R14",
+    "title": "Planned utilisation",
+    "requirement": ">= national floor 60%",
+    "finding": "75.5%",
+    "result": "pass",
+    "comment": "planning check against the 2024 action plan",
+    "basis": "verified: P3"
+   }
+  ],
+  "failed": 0
+ },
+ "flawed": {
+  "design": {
+   "it_design_kw": 20000,
+   "liquid_racks": 300,
+   "liquid_rack_kw": 40,
+   "air_racks": 1000,
+   "air_rack_kw": 30,
+   "liquid_capture": 0.6,
+   "ups_sides": 1,
+   "ups_rated_kw_per_side": 20000,
+   "ups_loss_a0": 0.004,
+   "ups_loss_a1": 0.02,
+   "ups_loss_a2": 0.01,
+   "ups_autonomy_min": 5,
+   "tx_count": 22,
+   "tx_rated_kva": 2500,
+   "tx_p0_kw": 3.0,
+   "tx_pk_kw": 19.0,
+   "power_factor": 0.95,
+   "dist_loss_frac": 0.01,
+   "aux_fixed_kw": 234,
+   "generator_kw": 2000,
+   "generator_count": 11,
+   "generator_start_s": 12,
+   "fuel_hours": 6,
+   "chiller_kw_th": 3000,
+   "chiller_count": 4,
+   "chiller_restart_s": 300,
+   "cdu_kw_th": 1200,
+   "cdu_count": 6,
+   "chw_storage_m3": 50,
+   "chw_storage_usable_dt_k": 6.0,
+   "chws_c": 18.0,
+   "chwr_c": 26.0,
+   "fws_c": 32.0,
+   "fwr_c": 40.0,
+   "air_rack_limit_kw": 25,
+   "residual_air_limit_kw": 10,
+   "utility_feeds": 1,
+   "ups_autonomy_required_min": 15,
+   "fuel_hours_required": 12,
+   "dry_cooler_count": 4,
+   "ride_through_margin": 1.2,
+   "power_topology": "common_lv",
+   "cooling_topology": "single",
+   "economiser": false,
+   "steady_utilisation": 0.5,
+   "name": "flawed"
+  },
+  "context": {
+   "peak_facility_kw": 24651.983395,
+   "peak_air_heat_kw": 13914.0,
+   "liquid_heat_kw": 7200.0,
+   "design_pue": 1.219622,
+   "design_tdb_c": 34.6,
+   "design_twb_c": 21.969901
+  },
+  "records": [
+   {
+    "rule": "R01",
+    "title": "Utility supply",
+    "requirement": ">= 2 independent 10 kV feeders",
+    "finding": "1 feeder(s)",
+    "result": "fail",
+    "comment": "loss of one feeder must not need generator start",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R02",
+    "title": "UPS redundancy",
+    "requirement": "2N: two UPS systems, each >= IT design load",
+    "finding": "1 side(s) x 20000 kW vs IT 20000 kW",
+    "result": "fail",
+    "comment": "dual-corded IT on independent A/B UPS",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R03",
+    "title": "UPS autonomy",
+    "requirement": ">= 15 min and >= 2 x generator start",
+    "finding": "5 min vs 15.0 min required",
+    "result": "fail",
+    "comment": "battery bridges generator start",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R04",
+    "title": "Generator redundancy",
+    "requirement": "N+1: capacity with one set lost >= facility peak",
+    "finding": "(11 - 1) x 2000 kW = 20000 kW vs peak 24652 kW",
+    "result": "fail",
+    "comment": "peak at 100 % IT and the 0.4 % design weather point",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R05",
+    "title": "Fuel storage",
+    "requirement": ">= 12 h at peak",
+    "finding": "6 h",
+    "result": "fail",
+    "comment": "on-site fuel",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R06",
+    "title": "Chiller redundancy",
+    "requirement": "N+1: capacity with one chiller lost >= peak air-side heat",
+    "finding": "(4 - 1) x 3000 kW = 9000 kW vs 13914 kW",
+    "result": "fail",
+    "comment": "air-side heat incl. residual heat of liquid racks",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R07",
+    "title": "CDU redundancy",
+    "requirement": "N+1: capacity with one CDU lost >= liquid heat",
+    "finding": "(6 - 1) x 1200 kW = 6000 kW vs 7200 kW",
+    "result": "fail",
+    "comment": "coolant distribution units",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R08",
+    "title": "PUE vs policy",
+    "requirement": "design PUE + model error band (0.024) <= 1.2",
+    "finding": "design PUE 1.220 (+0.024 = 1.243)",
+    "result": "fail",
+    "comment": "limit from P2 (verified official text)",
+    "basis": "verified: P2"
+   },
+   {
+    "rule": "R09",
+    "title": "Air-cooled rack density",
+    "requirement": "<= 25 kW per air-cooled rack",
+    "finding": "30 kW",
+    "result": "fail",
+    "comment": "approvals C1-C5 show 6-10 kW air racks",
+    "basis": "assumption (limit); benchmark C1-C5 for typical densities"
+   },
+   {
+    "rule": "R10",
+    "title": "Liquid rack residual air heat",
+    "requirement": "<= 10 kW per liquid rack",
+    "finding": "(1 - 0.6) x 40 kW = 16.0 kW",
+    "result": "fail",
+    "comment": "air system per rack position",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R11",
+    "title": "Power path SPOF",
+    "requirement": "no single component whose loss drops IT load",
+    "finding": "SPOF: LV_COMMON",
+    "result": "fail",
+    "comment": "checked with utility available and in utility outage",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R12",
+    "title": "Cooling path SPOF",
+    "requirement": "no single component whose loss stops cooling of a hall",
+    "finding": "SPOF: CHW_HDR, FW, TCS",
+    "result": "fail",
+    "comment": "headers, loops, CDUs",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R13",
+    "title": "Thermal ride-through",
+    "requirement": ">= 1.2 x (generator start + chiller restart)",
+    "finding": "90 s vs 374 s",
+    "result": "fail",
+    "comment": "chilled-water buffer tanks",
+    "basis": "assumption (project design basis; GB 50174-2017 clause text not verified)"
+   },
+   {
+    "rule": "R14",
+    "title": "Planned utilisation",
+    "requirement": ">= national floor 60%",
+    "finding": "50.0%",
+    "result": "fail",
+    "comment": "planning check against the 2024 action plan",
+    "basis": "verified: P3"
+   }
+  ],
+  "failed": 14
+ },
+ "rules_total": 14,
+ "single_fault_variants": {
+  "R01": {
+   "change": {
+    "utility_feeds": 1
+   },
+   "failed_rules": [
+    "R01"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R02": {
+   "change": {
+    "ups_sides": 1
+   },
+   "failed_rules": [
+    "R02"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R03": {
+   "change": {
+    "ups_autonomy_min": 5
+   },
+   "failed_rules": [
+    "R03"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R04": {
+   "change": {
+    "generator_count": 11
+   },
+   "failed_rules": [
+    "R04"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R05": {
+   "change": {
+    "fuel_hours": 6
+   },
+   "failed_rules": [
+    "R05"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R06": {
+   "change": {
+    "chiller_count": 4
+   },
+   "failed_rules": [
+    "R06"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R07": {
+   "change": {
+    "cdu_count": 6
+   },
+   "failed_rules": [
+    "R07"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R08": {
+   "change": {
+    "economiser": false
+   },
+   "failed_rules": [
+    "R08"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R09": {
+   "change": {
+    "air_rack_kw": 30
+   },
+   "failed_rules": [
+    "R09"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R10": {
+   "change": {
+    "liquid_capture": 0.6
+   },
+   "failed_rules": [
+    "R06",
+    "R10"
+   ],
+   "target_failed": true,
+   "also_failed": [
+    "R06"
+   ]
+  },
+  "R11": {
+   "change": {
+    "power_topology": "common_lv"
+   },
+   "failed_rules": [
+    "R11"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R12": {
+   "change": {
+    "cooling_topology": "single"
+   },
+   "failed_rules": [
+    "R12"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R13": {
+   "change": {
+    "chw_storage_m3": 50
+   },
+   "failed_rules": [
+    "R13"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  },
+  "R14": {
+   "change": {
+    "steady_utilisation": 0.5
+   },
+   "failed_rules": [
+    "R14"
+   ],
+   "target_failed": true,
+   "also_failed": []
+  }
+ },
+ "every_rule_can_fail": true,
+ "coupled_failures": {
+  "R10": [
+   "R06"
+  ]
+ },
+ "rule_basis_counts": {
+  "verified": 2,
+  "assumption": 12
+ }
+}

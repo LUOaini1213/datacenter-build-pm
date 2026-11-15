@@ -36,8 +36,15 @@
   "chwr_c": {"value": 26.0, "status": "assumption"},
   "fws_c": {"value": 32.0, "status": "assumption"},
   "fwr_c": {"value": 40.0, "status": "assumption"},
-  "air_rack_max_kw_air_cooling": {"value": 25, "status": "assumption", "note": "rule of thumb, not verified"},
-  "liquid_required_above_kw": {"value": 40, "status": "assumption", "note": "rule of thumb, not verified"}
+  "air_rack_limit_kw": {"value": 25, "status": "assumption", "note": "review limit for air-cooled racks; rule of thumb, not verified"},
+  "residual_air_limit_kw": {"value": 10, "status": "assumption", "note": "air-side capacity per liquid rack position"},
+  "utility_feeds": {"value": 2, "status": "assumption"},
+  "ups_autonomy_required_min": {"value": 15, "status": "assumption"},
+  "fuel_hours_required": {"value": 12, "status": "assumption"},
+  "dry_cooler_count": {"value": 4, "status": "assumption"},
+  "ride_through_margin": {"value": 1.2, "status": "assumption"},
+  "power_topology": {"value": "2N", "status": "assumption"},
+  "cooling_topology": {"value": "dual", "status": "assumption"}
  },
  "finance": {
   "capex_per_mw_rmb_m": {"value": "median of V4, C8, G6", "status": "benchmark", "source": "V4,C8,G6"},

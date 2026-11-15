@@ -1,0 +1,213 @@
+{
+ "checklist": {
+  "L1": {
+   "name": "Factory acceptance (witness tests)",
+   "items": 6
+  },
+  "L2": {
+   "name": "Delivery and installation verification",
+   "items": 6
+  },
+  "L3": {
+   "name": "Start-up and component functional tests",
+   "items": 6
+  },
+  "L4": {
+   "name": "System functional performance tests",
+   "items": 6
+  },
+  "L5": {
+   "name": "Integrated systems test (IST)",
+   "items": 6
+  }
+ },
+ "checklist_items_total": 30,
+ "ist_base": [
+  {
+   "scenario": "IST-1",
+   "title": "Loss of both utility feeds at peak load",
+   "checks": [
+    {
+     "criterion": "UPS autonomy >= 2 x generator start time",
+     "value": "900 s vs 24 s",
+     "pass": true
+    },
+    {
+     "criterion": "all generator sets >= facility peak",
+     "value": "28000 kW vs 23687 kW",
+     "pass": true
+    },
+    {
+     "criterion": "chilled-water ride-through >= generator start + chiller restart",
+     "value": "875 s vs 312 s",
+     "pass": true
+    },
+    {
+     "criterion": "IT reachable from generators after any single component loss",
+     "value": "yes",
+     "pass": true
+    }
+   ],
+   "result": "pass"
+  },
+  {
+   "scenario": "IST-2",
+   "title": "Utility failure with one generator failing to start",
+   "checks": [
+    {
+     "criterion": "remaining generator sets >= facility peak",
+     "value": "26000 kW vs 23687 kW",
+     "pass": true
+    }
+   ],
+   "result": "pass"
+  },
+  {
+   "scenario": "IST-3",
+   "title": "Chiller trip at peak load",
+   "checks": [
+    {
+     "criterion": "remaining chillers >= peak air-side heat",
+     "value": "12000 kW vs 11494 kW",
+     "pass": true
+    },
+    {
+     "criterion": "ride-through >= standby chiller start",
+     "value": "875 s vs 300 s",
+     "pass": true
+    }
+   ],
+   "result": "pass"
+  },
+  {
+   "scenario": "IST-4",
+   "title": "UPS system A failure",
+   "checks": [
+    {
+     "criterion": "UPS B rated >= IT load",
+     "value": "2 side(s)",
+     "pass": true
+    },
+    {
+     "criterion": "IT still supplied without UPS_A",
+     "value": "yes",
+     "pass": true
+    }
+   ],
+   "result": "pass"
+  },
+  {
+   "scenario": "IST-5",
+   "title": "CDU failure on the liquid loop",
+   "checks": [
+    {
+     "criterion": "remaining CDUs >= liquid heat",
+     "value": "10800 kW vs 9600 kW",
+     "pass": true
+    },
+    {
+     "criterion": "liquid hall still cooled without CDU1",
+     "value": "yes",
+     "pass": true
+    }
+   ],
+   "result": "pass"
+  }
+ ],
+ "ist_flawed": [
+  {
+   "scenario": "IST-1",
+   "title": "Loss of both utility feeds at peak load",
+   "checks": [
+    {
+     "criterion": "UPS autonomy >= 2 x generator start time",
+     "value": "300 s vs 24 s",
+     "pass": true
+    },
+    {
+     "criterion": "all generator sets >= facility peak",
+     "value": "22000 kW vs 24652 kW",
+     "pass": false
+    },
+    {
+     "criterion": "chilled-water ride-through >= generator start + chiller restart",
+     "value": "90 s vs 312 s",
+     "pass": false
+    },
+    {
+     "criterion": "IT reachable from generators after any single component loss",
+     "value": "no",
+     "pass": false
+    }
+   ],
+   "result": "fail"
+  },
+  {
+   "scenario": "IST-2",
+   "title": "Utility failure with one generator failing to start",
+   "checks": [
+    {
+     "criterion": "remaining generator sets >= facility peak",
+     "value": "20000 kW vs 24652 kW",
+     "pass": false
+    }
+   ],
+   "result": "fail"
+  },
+  {
+   "scenario": "IST-3",
+   "title": "Chiller trip at peak load",
+   "checks": [
+    {
+     "criterion": "remaining chillers >= peak air-side heat",
+     "value": "9000 kW vs 13914 kW",
+     "pass": false
+    },
+    {
+     "criterion": "ride-through >= standby chiller start",
+     "value": "90 s vs 300 s",
+     "pass": false
+    }
+   ],
+   "result": "fail"
+  },
+  {
+   "scenario": "IST-4",
+   "title": "UPS system A failure",
+   "checks": [
+    {
+     "criterion": "UPS B rated >= IT load",
+     "value": "1 side(s)",
+     "pass": false
+    },
+    {
+     "criterion": "IT still supplied without UPS_A",
+     "value": "yes",
+     "pass": true
+    }
+   ],
+   "result": "fail"
+  },
+  {
+   "scenario": "IST-5",
+   "title": "CDU failure on the liquid loop",
+   "checks": [
+    {
+     "criterion": "remaining CDUs >= liquid heat",
+     "value": "6000 kW vs 7200 kW",
+     "pass": false
+    },
+    {
+     "criterion": "liquid hall still cooled without CDU1",
+     "value": "yes",
+     "pass": true
+    }
+   ],
+   "result": "fail"
+  }
+ ],
+ "ist_base_passed": 5,
+ "ist_flawed_passed": 0,
+ "ist_total": 5,
+ "note": "desk evaluation of the design against assumed pass criteria, not a test record"
+}

@@ -1,0 +1,45 @@
+{
+ "_note": "Level names follow common industry usage (L1 factory to L5 integrated test). The items and pass criteria are my own assumptions; no public standard text was verified for them.",
+ "levels": [
+  {"level": "L1", "name": "Factory acceptance (witness tests)", "items": [
+   {"id": "L1-01", "system": "Generator set", "test": "factory load test at 25/50/75/100/110 % and step load", "pass": "voltage and frequency recover within the manufacturer's stated limits", "evidence": "signed FAT report"},
+   {"id": "L1-02", "system": "UPS module", "test": "efficiency at 25/50/75/100 % load, battery-mode transfer", "pass": "no output interruption; efficiency within the bid data", "evidence": "FAT report with recorder traces"},
+   {"id": "L1-03", "system": "10 kV switchgear", "test": "routine tests incl. power-frequency withstand and interlocks", "pass": "all routine tests passed", "evidence": "routine test certificates"},
+   {"id": "L1-04", "system": "Transformer", "test": "ratio, no-load and load loss measurement", "pass": "measured losses <= guaranteed losses", "evidence": "routine test report"},
+   {"id": "L1-05", "system": "Chiller", "test": "capacity and COP at design and part load", "pass": "capacity >= rated; COP within bid tolerance", "evidence": "performance test report"},
+   {"id": "L1-06", "system": "CDU", "test": "flow, pressure drop, leak test", "pass": "rated flow at rated head; no leak at test pressure", "evidence": "FAT report"}
+  ]},
+  {"level": "L2", "name": "Delivery and installation verification", "items": [
+   {"id": "L2-01", "system": "All equipment", "test": "receipt inspection against packing list and approved submittal", "pass": "no damage; model numbers match submittals", "evidence": "receipt record"},
+   {"id": "L2-02", "system": "Power cabling", "test": "termination torque and insulation resistance", "pass": "torque marked; IR above contract threshold", "evidence": "test sheets"},
+   {"id": "L2-03", "system": "Chilled-water and facility-water piping", "test": "pressure test, flushing, water quality", "pass": "no pressure drop over hold period; water quality within spec", "evidence": "pressure test and flushing records"},
+   {"id": "L2-04", "system": "Liquid-cooling secondary loop", "test": "manifold leak test and filtration", "pass": "no leak; particle count within spec", "evidence": "test sheets"},
+   {"id": "L2-05", "system": "Fire suppression", "test": "room integrity (door fan) and pipe-work check", "pass": "hold time meets design", "evidence": "integrity test report"},
+   {"id": "L2-06", "system": "Labelling", "test": "equipment and cable labels against drawings", "pass": "100 % match on sampled items", "evidence": "punch list closed"}
+  ]},
+  {"level": "L3", "name": "Start-up and component functional tests", "items": [
+   {"id": "L3-01", "system": "10 kV / LV", "test": "energisation sequence and protection settings", "pass": "settings as per coordination study", "evidence": "energisation record"},
+   {"id": "L3-02", "system": "UPS", "test": "site start-up and battery discharge", "pass": "autonomy >= design minutes at rated load", "evidence": "discharge test record"},
+   {"id": "L3-03", "system": "Generator set", "test": "site load bank 4 h", "pass": "stable at 100 % rating, no alarms", "evidence": "load bank log"},
+   {"id": "L3-04", "system": "Chiller / cooling tower / pumps", "test": "start-up and rotation, VFD ramps", "pass": "each unit reaches setpoint without trips", "evidence": "start-up sheets"},
+   {"id": "L3-05", "system": "CDU", "test": "start-up, redundancy changeover", "pass": "flow maintained on pump changeover", "evidence": "start-up sheets"},
+   {"id": "L3-06", "system": "BMS / EPMS", "test": "point-to-point checks", "pass": "100 % of points verified", "evidence": "points list signed"}
+  ]},
+  {"level": "L4", "name": "System functional performance tests", "items": [
+   {"id": "L4-01", "system": "Power", "test": "utility to generator transfer and retransfer", "pass": "transfer completes without IT interruption", "evidence": "event log and power-quality traces"},
+   {"id": "L4-02", "system": "Power", "test": "generator paralleling and load sharing", "pass": "load shared within the stated band", "evidence": "paralleling test record"},
+   {"id": "L4-03", "system": "Chilled-water plant", "test": "economiser / partial / mechanical mode changes", "pass": "supply temperature within +/-1 K of setpoint during changes", "evidence": "trend logs"},
+   {"id": "L4-04", "system": "Liquid loop", "test": "dry / evaporative / trim-chiller mode changes", "pass": "facility water supply within +/-1 K of setpoint", "evidence": "trend logs"},
+   {"id": "L4-05", "system": "Fire and life safety", "test": "cause-and-effect matrix", "pass": "every row actuated as designed", "evidence": "signed matrix"},
+   {"id": "L4-06", "system": "Monitoring", "test": "alarm propagation to the operations centre", "pass": "all critical alarms received", "evidence": "alarm test log"}
+  ]},
+  {"level": "L5", "name": "Integrated systems test (IST)", "items": [
+   {"id": "L5-01", "system": "Whole facility", "test": "load banks at 100 % IT for 24 h", "pass": "inlet temperatures within the design envelope; no alarms", "evidence": "IST report"},
+   {"id": "L5-02", "system": "Whole facility", "test": "IST-1 loss of both utility feeds", "pass": "see results/commissioning.json IST-1", "evidence": "IST report"},
+   {"id": "L5-03", "system": "Whole facility", "test": "IST-2 generator fails to start", "pass": "see IST-2", "evidence": "IST report"},
+   {"id": "L5-04", "system": "Whole facility", "test": "IST-3 chiller trip", "pass": "see IST-3", "evidence": "IST report"},
+   {"id": "L5-05", "system": "Whole facility", "test": "IST-4 UPS system failure; IST-5 CDU failure", "pass": "see IST-4 and IST-5", "evidence": "IST report"},
+   {"id": "L5-06", "system": "Whole facility", "test": "PUE measured at load-bank load", "pass": "measured PUE <= design PUE + model error band", "evidence": "metering record"}
+  ]}
+ ]
+}
