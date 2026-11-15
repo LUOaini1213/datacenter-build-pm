@@ -1,0 +1,9 @@
+# local environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# downloaded raw data is never committed (fetch script + SHA-256 manifest instead)
+data/raw/
+# mutation-testing scratch copies
+.mutants/
