@@ -31,7 +31,16 @@ def clean(obj, ndigits: int = 6):
 def dump_json(path, obj) -> None:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(clean(obj), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(clean(obj), indent=1, ensure_ascii=False) + "\n")
+
+
+def write_text(path, text: str) -> None:
+    """Write text with LF line endings on every platform."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
 
 
 def load_json(path):
