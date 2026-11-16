@@ -31,7 +31,7 @@ The feasibility result is not flattering and is reported as computed: at the ben
 | Input | Status | Source |
 |---|---|---|
 | Hourly weather for the candidate cities and the validation campuses | **Real** - NOAA GHCNh station observations, 40 station-years, 91.3 % of hours observed, the rest gap-filled and flagged | `data/raw_manifest.json` (hash of every raw file), `scripts/fetch_weather.py` |
-| Per-campus quarterly PUE used for validation | **Real** - 117 campus-quarters published by Google | `data/derived/google_pue_quarterly.csv` (figures only) |
+| Per-campus quarterly PUE used for validation | **Real** - 117 campus-quarters of PUE published by Google | `data/derived/google_pue_quarterly.csv` (figures only) |
 | Policy PUE limits and utilisation floor | **Real** - quoted from the official text | benchmark rows P1 to P6 |
 | Capex per MW, rent, utilisation, move-in period, construction period | **Real or derived from real** - operator filings, government approvals, public tenders | `config/benchmarks.csv` (31 sourced rows, 4 derived rows) |
 | Plant behaviour of the validation archetype (approach offset, chiller efficiency, proportional overhead) | **Calibrated** to the published PUE of the calibration campuses | `results/validation.json` |
@@ -107,7 +107,7 @@ Selection rule (fixed in the script): hub-node cluster (P2), PUE verdict pass in
 
 Result: NPV -12.2 RMB million, IRR 6.7 %, static payback 11.0 years from the start of construction. NPV is zero at a steady utilisation of 76.8 % or a rent of 781 RMB per kW-month (1.2 % above the benchmark). Seeded Monte Carlo (10,000 trials, seed 20261115): P10 -91.4, P50 41.9, P90 186.6 RMB million, probability of a negative NPV 34.8 %. The median is above the base case because the capex benchmark set is skewed towards the low side.
 
-| Tornado input (low / high) | NPV low | NPV high | Swing |
+| Tornado input (first / second value) | NPV at first value | NPV at second value | Swing |
 |---|---|---|---|
 | Capex per MW (benchmarks V4 / G6) | 195.5 | -133.0 | 328.4 |
 | Rent (G7 x 0.85 / 1.15) | -166.3 | 141.9 | 308.2 |
@@ -216,7 +216,7 @@ python -m venv .venv
 
 To start from the raw data instead, run `scripts/fetch_weather.py` and `scripts/fetch_google_pue.py` first (network needed; hashes are checked against `data/raw_manifest.json`), then `scripts/run_all.py`. Raw files are kept in `data/raw/`, are never executed and are not committed.
 
-Tests: 107 offline tests in 10 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing has not been run yet (`scripts/mutation_test.py`).
+Tests: 107 offline tests in 10 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. The final run after adding tests for the survivors has not been recorded yet.
 
 ## Limitations
 

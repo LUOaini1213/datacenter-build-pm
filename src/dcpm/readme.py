@@ -124,7 +124,7 @@ def build(R: dict) -> str:
          f"**Real** - NOAA GHCNh station observations, {W['station_years']} station-years, "
          f"{pc(cov['observed_share'])} of hours observed, the rest gap-filled and flagged",
          "`data/raw_manifest.json` (hash of every raw file), `scripts/fetch_weather.py`"],
-        ["Per-campus quarterly PUE used for validation", f"**Real** - {V['points_total']} campus-quarters published by Google",
+        ["Per-campus quarterly PUE used for validation", f"**Real** - {V['points_total']} campus-quarters of PUE published by Google",
          "`data/derived/google_pue_quarterly.csv` (figures only)"],
         ["Policy PUE limits and utilisation floor", "**Real** - quoted from the official text", "benchmark rows P1 to P6"],
         ["Capex per MW, rent, utilisation, move-in period, construction period",
@@ -279,7 +279,7 @@ def build(R: dict) -> str:
       f"probability of a negative NPV {pc(mc['prob_npv_negative'])}. The median is above the base case because the "
       "capex benchmark set is skewed towards the low side.")
     a("")
-    a(table(["Tornado input (low / high)", "NPV low", "NPV high", "Swing"],
+    a(table(["Tornado input (first / second value)", "NPV at first value", "NPV at second value", "Swing"],
             [[r["label"], n(r["npv_low"], 1), n(r["npv_high"], 1), n(r["swing"], 1)] for r in sel["tornado"]]))
     a("")
     a("![Tornado](figures/tornado.png)")

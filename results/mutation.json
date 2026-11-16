@@ -1,0 +1,366 @@
+{
+ "control_mutant": {
+  "module": "finance",
+  "change": "project NPV sign flipped",
+  "killed": true
+ },
+ "modules": 14,
+ "per_module_sample": 14,
+ "seed": 20261117,
+ "operators": "arithmetic, comparison, boolean operators; numeric constants",
+ "first_run": {
+  "mutants": 190,
+  "killed": 133,
+  "survived": 57,
+  "survivors": [
+   {
+    "id": "energy:511:binop",
+    "desc": "L85 binop Add->Sub",
+    "equivalent_reason": null
+   },
+   {
+    "id": "energy:614:binop",
+    "desc": "L119 binop Mult->Div",
+    "equivalent_reason": null
+   },
+   {
+    "id": "energy:639:binop",
+    "desc": "L123 binop Add->Sub",
+    "equivalent_reason": null
+   },
+   {
+    "id": "finance:226:const",
+    "desc": "L57 const 1.0->1.6",
+    "equivalent_reason": null
+   },
+   {
+    "id": "finance:227:const",
+    "desc": "L57 const 100->101",
+    "equivalent_reason": null
+   },
+   {
+    "id": "finance:1287:const",
+    "desc": "L204 const 50->51",
+    "equivalent_reason": null
+   },
+   {
+    "id": "finance:1288:const",
+    "desc": "L204 const 90->91",
+    "equivalent_reason": null
+   },
+   {
+    "id": "cpm:396:const",
+    "desc": "L203 const 0.3->0.5499999999999999",
+    "equivalent_reason": null
+   },
+   {
+    "id": "cpm:397:const",
+    "desc": "L203 const 3.0->4.6",
+    "equivalent_reason": null
+   },
+   {
+    "id": "cpm:831:compare",
+    "desc": "L206 compare Gt->GtE",
+    "equivalent_reason": null
+   },
+   {
+    "id": "cpm:832:compare",
+    "desc": "L206 compare Lt->LtE",
+    "equivalent_reason": null
+   },
+   {
+    "id": "cpm:1872:const",
+    "desc": "L224 const 50->51",
+    "equivalent_reason": null
+   },
+   {
+    "id": "cpm:1884:const",
+    "desc": "L225 const 90->91",
+    "equivalent_reason": null
+   },
+   {
+    "id": "evm:306:const",
+    "desc": "L20 const 1.0->1.6",
+    "equivalent_reason": null
+   },
+   {
+    "id": "topology:97:const",
+    "desc": "L43 const 14->15",
+    "equivalent_reason": null
+   },
+   {
+    "id": "topology:268:const",
+    "desc": "L71 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "topology:445:const",
+    "desc": "L75 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "topology:446:binop",
+    "desc": "L75 binop Add->Sub",
+    "equivalent_reason": null
+   },
+   {
+    "id": "topology:623:const",
+    "desc": "L75 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "topology:818:const",
+    "desc": "L82 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "topology:844:const",
+    "desc": "L93 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "topology:845:binop",
+    "desc": "L93 binop Add->Sub",
+    "equivalent_reason": null
+   },
+   {
+    "id": "review:635:const",
+    "desc": "L76 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "review:668:compare",
+    "desc": "L82 compare LtE->Lt",
+    "equivalent_reason": null
+   },
+   {
+    "id": "review:1258:binop",
+    "desc": "L82 binop Add->Sub",
+    "equivalent_reason": null
+   },
+   {
+    "id": "review:1356:const",
+    "desc": "L62 const 60->61",
+    "equivalent_reason": null
+   },
+   {
+    "id": "commissioning:206:const",
+    "desc": "L22 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "commissioning:331:compare",
+    "desc": "L36 compare GtE->Gt",
+    "equivalent_reason": null
+   },
+   {
+    "id": "commissioning:337:compare",
+    "desc": "L38 compare GtE->Gt",
+    "equivalent_reason": null
+   },
+   {
+    "id": "commissioning:365:compare",
+    "desc": "L52 compare GtE->Gt",
+    "equivalent_reason": null
+   },
+   {
+    "id": "commissioning:552:const",
+    "desc": "L36 const 60->61",
+    "equivalent_reason": null
+   },
+   {
+    "id": "commissioning:553:const",
+    "desc": "L36 const 2->3",
+    "equivalent_reason": null
+   },
+   {
+    "id": "commissioning:623:const",
+    "desc": "L35 const 60->61",
+    "equivalent_reason": null
+   },
+   {
+    "id": "report:1441:compare",
+    "desc": "L35 compare Gt->GtE",
+    "equivalent_reason": null
+   },
+   {
+    "id": "report:1646:compare",
+    "desc": "L62 compare Eq->NotEq",
+    "equivalent_reason": null
+   },
+   {
+    "id": "weather:318:const",
+    "desc": "L54 const 0.0->0.1",
+    "equivalent_reason": null
+   },
+   {
+    "id": "weather:824:binop",
+    "desc": "L153 binop Mult->Div",
+    "equivalent_reason": null
+   },
+   {
+    "id": "weather:1072:const",
+    "desc": "L145 const 99->100",
+    "equivalent_reason": null
+   },
+   {
+    "id": "weather:1328:binop",
+    "desc": "L154 binop Div->Mult",
+    "equivalent_reason": null
+   },
+   {
+    "id": "weather:1407:binop",
+    "desc": "L98 binop Add->Sub",
+    "equivalent_reason": null
+   },
+   {
+    "id": "weather:1423:const",
+    "desc": "L103 const 24->25",
+    "equivalent_reason": null
+   },
+   {
+    "id": "posteval:174:const",
+    "desc": "L21 const 0->1",
+    "equivalent_reason": null
+   },
+   {
+    "id": "progress:180:const",
+    "desc": "L31 const 0.03->0.14500000000000002",
+    "equivalent_reason": null
+   },
+   {
+    "id": "progress:196:const",
+    "desc": "L35 const 0.05->0.17500000000000002",
+    "equivalent_reason": null
+   },
+   {
+    "id": "progress:228:const",
+    "desc": "L43 const 10->11",
+    "equivalent_reason": null
+   },
+   {
+    "id": "progress:229:const",
+    "desc": "L43 const 7->8",
+    "equivalent_reason": null
+   },
+   {
+    "id": "progress:667:compare",
+    "desc": "L74 compare Lt->LtE",
+    "equivalent_reason": null
+   },
+   {
+    "id": "progress:1011:binop",
+    "desc": "L93 binop Mult->Div",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:182:compare",
+    "desc": "L50 compare Gt->GtE",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:300:boolop",
+    "desc": "L27 boolop Or->And",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:434:compare",
+    "desc": "L27 compare Gt->GtE",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:608:const",
+    "desc": "L34 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:625:const",
+    "desc": "L39 const 3->4",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:685:const",
+    "desc": "L62 const 4->5",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:765:const",
+    "desc": "L36 const 1e-06->0.10000150000000001",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:814:compare",
+    "desc": "L57 compare Lt->LtE",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:902:compare",
+    "desc": "L43 compare LtE->Lt",
+    "equivalent_reason": null
+   }
+  ],
+  "survivors_judged_equivalent": 0,
+  "survivors_unexplained": 57,
+  "by_module": {
+   "energy": {
+    "mutants": 14,
+    "killed": 11
+   },
+   "psychro": {
+    "mutants": 14,
+    "killed": 14
+   },
+   "finance": {
+    "mutants": 14,
+    "killed": 10
+   },
+   "cpm": {
+    "mutants": 14,
+    "killed": 8
+   },
+   "evm": {
+    "mutants": 14,
+    "killed": 13
+   },
+   "topology": {
+    "mutants": 14,
+    "killed": 6
+   },
+   "review": {
+    "mutants": 14,
+    "killed": 10
+   },
+   "commissioning": {
+    "mutants": 14,
+    "killed": 7
+   },
+   "report": {
+    "mutants": 14,
+    "killed": 12
+   },
+   "weather": {
+    "mutants": 14,
+    "killed": 8
+   },
+   "posteval": {
+    "mutants": 8,
+    "killed": 7
+   },
+   "benchmarks": {
+    "mutants": 14,
+    "killed": 14
+   },
+   "progress": {
+    "mutants": 14,
+    "killed": 8
+   },
+   "ledger": {
+    "mutants": 14,
+    "killed": 5
+   }
+  },
+  "source_sha256": "bbd6d609395bdbb55d5c50797571c8defb2f275cb5d0b04712a2121591f4f556",
+  "tests_collected": 107,
+  "seconds": 2055
+ }
+}
