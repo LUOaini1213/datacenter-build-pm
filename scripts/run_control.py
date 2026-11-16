@@ -94,6 +94,7 @@ def main() -> int:
     m = evm.metrics(wk["pv"], wk["ev"], wk["ac"], bac)
     st = status_week - 1
     lots = g["lots"]
+    as_built = cpm.critical_path(net, g["actual"])
     control = {
         "synthetic": True, "seed": LEDGER_SEED, "start_date": START, "bac_rmb_m": bac,
         "status_week": status_week, "status_date": f_r["status_date"],
@@ -118,7 +119,10 @@ def main() -> int:
         "activity_actuals": [{"id": net.ids[j], "account": net.info[j]["account"],
                               "budget_rmb_m": float(budgets[j]), "actual_cost_rmb_m": float(g["actual_cost"][j]),
                               "baseline_ef": float(res["ef"][j]), "actual_ef": float(g["actual"]["ef"][j]),
-                              "baseline_critical": bool(res["tf"][j] <= 1e-6)} for j in range(len(net.ids))],
+                              "baseline_duration": float(base_d[j]), "actual_duration": float(g["actual_d"][j]),
+                              "baseline_critical": bool(res["tf"][j] <= 1e-6),
+                              "as_built_critical": net.ids[j] in as_built} for j in range(len(net.ids))],
+        "as_built_critical_path": as_built,
     }
     dump_json(ROOT / "results" / "control.json", control)
     print("scale", round(k, 4), "baseline", res["finish"], "P50", round(mc["p50"], 1), "P80", round(mc["p80"], 1))

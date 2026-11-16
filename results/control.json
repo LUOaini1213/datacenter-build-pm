@@ -419,7 +419,10 @@
    "actual_cost_rmb_m": 0.0,
    "baseline_ef": 0.0,
    "actual_ef": 0.0,
-   "baseline_critical": true
+   "baseline_duration": 0.0,
+   "actual_duration": 0.0,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "C01",
@@ -428,7 +431,10 @@
    "actual_cost_rmb_m": 2.772481,
    "baseline_ef": 20.211596,
    "actual_ef": 22.897005,
-   "baseline_critical": true
+   "baseline_duration": 20.211596,
+   "actual_duration": 22.897005,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "C02",
@@ -437,7 +443,10 @@
    "actual_cost_rmb_m": 5.306702,
    "baseline_ef": 50.528991,
    "actual_ef": 57.340147,
-   "baseline_critical": true
+   "baseline_duration": 30.317395,
+   "actual_duration": 34.443142,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "C03",
@@ -446,7 +455,10 @@
    "actual_cost_rmb_m": 11.540568,
    "baseline_ef": 96.005083,
    "actual_ef": 107.386015,
-   "baseline_critical": true
+   "baseline_duration": 45.476092,
+   "actual_duration": 50.045868,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "C04",
@@ -455,7 +467,10 @@
    "actual_cost_rmb_m": 10.476958,
    "baseline_ef": 136.428276,
    "actual_ef": 152.086147,
-   "baseline_critical": true
+   "baseline_duration": 40.423193,
+   "actual_duration": 44.700132,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "C05",
@@ -464,7 +479,10 @@
    "actual_cost_rmb_m": 6.685051,
    "baseline_ef": 166.74567,
    "actual_ef": 181.318244,
-   "baseline_critical": true
+   "baseline_duration": 30.317395,
+   "actual_duration": 29.232097,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "C06",
@@ -473,7 +491,10 @@
    "actual_cost_rmb_m": 6.637273,
    "baseline_ef": 100.899285,
    "actual_ef": 104.769655,
-   "baseline_critical": false
+   "baseline_duration": 35.370294,
+   "actual_duration": 32.429507,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "C07",
@@ -482,7 +503,10 @@
    "actual_cost_rmb_m": 13.519982,
    "baseline_ef": 161.534074,
    "actual_ef": 167.334568,
-   "baseline_critical": false
+   "baseline_duration": 60.634789,
+   "actual_duration": 62.564913,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "C08",
@@ -491,7 +515,10 @@
    "actual_cost_rmb_m": 4.29548,
    "baseline_ef": 126.16378,
    "actual_ef": 132.694269,
-   "baseline_critical": false
+   "baseline_duration": 25.264495,
+   "actual_duration": 27.924614,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "C09",
@@ -500,7 +527,10 @@
    "actual_cost_rmb_m": 2.726771,
    "baseline_ef": 121.110881,
    "actual_ef": 127.126362,
-   "baseline_critical": false
+   "baseline_duration": 20.211596,
+   "actual_duration": 22.356707,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "C10",
@@ -509,7 +539,10 @@
    "actual_cost_rmb_m": 5.262398,
    "baseline_ef": 186.851468,
    "actual_ef": 203.116029,
-   "baseline_critical": false
+   "baseline_duration": 40.423193,
+   "actual_duration": 41.029882,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "C11",
@@ -518,7 +551,10 @@
    "actual_cost_rmb_m": 7.284896,
    "baseline_ef": 267.168863,
    "actual_ef": 281.149313,
-   "baseline_critical": true
+   "baseline_duration": 40.423193,
+   "actual_duration": 39.831069,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "C12",
@@ -527,7 +563,10 @@
    "actual_cost_rmb_m": 6.892426,
    "baseline_ef": 292.433358,
    "actual_ef": 309.252758,
-   "baseline_critical": true
+   "baseline_duration": 25.264495,
+   "actual_duration": 28.103445,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "C13",
@@ -536,7 +575,10 @@
    "actual_cost_rmb_m": 4.306892,
    "baseline_ef": 232.32756,
    "actual_ef": 252.39224,
-   "baseline_critical": false
+   "baseline_duration": 45.476092,
+   "actual_duration": 49.276211,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "S01",
@@ -545,7 +587,10 @@
    "actual_cost_rmb_m": 1.242478,
    "baseline_ef": 20.211596,
    "actual_ef": 21.795688,
-   "baseline_critical": false
+   "baseline_duration": 20.211596,
+   "actual_duration": 21.795688,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "S02",
@@ -554,7 +599,10 @@
    "actual_cost_rmb_m": 8.030713,
    "baseline_ef": 70.740587,
    "actual_ef": 71.170573,
-   "baseline_critical": false
+   "baseline_duration": 50.528991,
+   "actual_duration": 49.374885,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "S03",
@@ -563,7 +611,10 @@
    "actual_cost_rmb_m": 14.144636,
    "baseline_ef": 217.274661,
    "actual_ef": 232.208463,
-   "baseline_critical": true
+   "baseline_duration": 50.528991,
+   "actual_duration": 50.890219,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "S04",
@@ -572,7 +623,10 @@
    "actual_cost_rmb_m": 6.966179,
    "baseline_ef": 222.063065,
    "actual_ef": 239.260453,
-   "baseline_critical": true
+   "baseline_duration": 30.317395,
+   "actual_duration": 32.942209,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "S05",
@@ -581,7 +635,10 @@
    "actual_cost_rmb_m": 8.284954,
    "baseline_ef": 252.221762,
    "actual_ef": 270.161652,
-   "baseline_critical": true
+   "baseline_duration": 45.476092,
+   "actual_duration": 48.843408,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "S06",
@@ -590,7 +647,10 @@
    "actual_cost_rmb_m": 4.574088,
    "baseline_ef": 242.539157,
    "actual_ef": 256.143529,
-   "baseline_critical": false
+   "baseline_duration": 25.264495,
+   "actual_duration": 23.935066,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E01",
@@ -599,7 +659,10 @@
    "actual_cost_rmb_m": 14.51603,
    "baseline_ef": 180.0,
    "actual_ef": 191.524708,
-   "baseline_critical": false
+   "baseline_duration": 180.0,
+   "actual_duration": 191.524708,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E02",
@@ -608,7 +671,10 @@
    "actual_cost_rmb_m": 17.2303,
    "baseline_ef": 111.16378,
    "actual_ef": 136.617154,
-   "baseline_critical": false
+   "baseline_duration": 111.16378,
+   "actual_duration": 136.617154,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E03",
@@ -617,7 +683,10 @@
    "actual_cost_rmb_m": 20.035645,
    "baseline_ef": 141.481175,
    "actual_ef": 176.372384,
-   "baseline_critical": false
+   "baseline_duration": 141.481175,
+   "actual_duration": 176.372384,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E04",
@@ -626,7 +695,10 @@
    "actual_cost_rmb_m": 34.051166,
    "baseline_ef": 171.798569,
    "actual_ef": 184.674986,
-   "baseline_critical": false
+   "baseline_duration": 171.798569,
+   "actual_duration": 184.674986,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E05",
@@ -635,7 +707,10 @@
    "actual_cost_rmb_m": 36.330359,
    "baseline_ef": 121.269578,
    "actual_ef": 121.915008,
-   "baseline_critical": false
+   "baseline_duration": 121.269578,
+   "actual_duration": 121.915008,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E06",
@@ -644,7 +719,10 @@
    "actual_cost_rmb_m": 23.598231,
    "baseline_ef": 101.057982,
    "actual_ef": 98.742473,
-   "baseline_critical": false
+   "baseline_duration": 101.057982,
+   "actual_duration": 98.742473,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E07",
@@ -653,7 +731,10 @@
    "actual_cost_rmb_m": 2.817152,
    "baseline_ef": 136.322477,
    "actual_ef": 151.203796,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 33.817781,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E08",
@@ -662,7 +743,10 @@
    "actual_cost_rmb_m": 7.844464,
    "baseline_ef": 277.274661,
    "actual_ef": 298.233826,
-   "baseline_critical": false
+   "baseline_duration": 50.528991,
+   "actual_duration": 56.915582,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E09",
@@ -671,7 +755,10 @@
    "actual_cost_rmb_m": 5.480425,
    "baseline_ef": 181.74567,
    "actual_ef": 188.115456,
-   "baseline_critical": false
+   "baseline_duration": 20.211596,
+   "actual_duration": 20.780887,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E10",
@@ -680,7 +767,10 @@
    "actual_cost_rmb_m": 5.686164,
    "baseline_ef": 207.010166,
    "actual_ef": 213.134943,
-   "baseline_critical": false
+   "baseline_duration": 25.264495,
+   "actual_duration": 25.019487,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E11",
@@ -689,7 +779,10 @@
    "actual_cost_rmb_m": 8.959585,
    "baseline_ef": 191.851468,
    "actual_ef": 198.576165,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 31.241597,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E12",
@@ -698,7 +791,10 @@
    "actual_cost_rmb_m": 8.174631,
    "baseline_ef": 222.168863,
    "actual_ef": 230.614632,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 32.038467,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E13",
@@ -707,7 +803,10 @@
    "actual_cost_rmb_m": 10.389986,
    "baseline_ef": 219.295821,
    "actual_ef": 229.723841,
-   "baseline_critical": false
+   "baseline_duration": 40.423193,
+   "actual_duration": 37.877036,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E14",
@@ -716,7 +815,10 @@
    "actual_cost_rmb_m": 13.813239,
    "baseline_ef": 337.90945,
    "actual_ef": 352.261824,
-   "baseline_critical": false
+   "baseline_duration": 45.476092,
+   "actual_duration": 43.009066,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E15",
@@ -725,7 +827,10 @@
    "actual_cost_rmb_m": 10.904721,
    "baseline_ef": 357.962349,
    "actual_ef": 377.139444,
-   "baseline_critical": false
+   "baseline_duration": 50.528991,
+   "actual_duration": 52.886686,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "E16",
@@ -734,7 +839,10 @@
    "actual_cost_rmb_m": 1.408726,
    "baseline_ef": 212.063065,
    "actual_ef": 218.063929,
-   "baseline_critical": false
+   "baseline_duration": 5.052899,
+   "actual_duration": 4.928987,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M01",
@@ -743,7 +851,10 @@
    "actual_cost_rmb_m": 18.365474,
    "baseline_ef": 141.481175,
    "actual_ef": 152.532283,
-   "baseline_critical": false
+   "baseline_duration": 141.481175,
+   "actual_duration": 152.532283,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M02",
@@ -752,7 +863,10 @@
    "actual_cost_rmb_m": 11.734668,
    "baseline_ef": 111.16378,
    "actual_ef": 116.000081,
-   "baseline_critical": false
+   "baseline_duration": 111.16378,
+   "actual_duration": 116.000081,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M03",
@@ -761,7 +875,10 @@
    "actual_cost_rmb_m": 18.827674,
    "baseline_ef": 131.375377,
    "actual_ef": 152.817923,
-   "baseline_critical": false
+   "baseline_duration": 131.375377,
+   "actual_duration": 152.817923,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M04",
@@ -770,7 +887,10 @@
    "actual_cost_rmb_m": 14.379086,
    "baseline_ef": 111.16378,
    "actual_ef": 143.373462,
-   "baseline_critical": false
+   "baseline_duration": 111.16378,
+   "actual_duration": 143.373462,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M05",
@@ -779,7 +899,10 @@
    "actual_cost_rmb_m": 10.020117,
    "baseline_ef": 90.952184,
    "actual_ef": 86.446288,
-   "baseline_critical": false
+   "baseline_duration": 90.952184,
+   "actual_duration": 86.446288,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M06",
@@ -788,7 +911,10 @@
    "actual_cost_rmb_m": 5.249737,
    "baseline_ef": 186.798569,
    "actual_ef": 190.089549,
-   "baseline_critical": false
+   "baseline_duration": 25.264495,
+   "actual_duration": 22.75498,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M07",
@@ -797,7 +923,10 @@
    "actual_cost_rmb_m": 4.387504,
    "baseline_ef": 146.375377,
    "actual_ef": 153.475548,
-   "baseline_critical": false
+   "baseline_duration": 25.264495,
+   "actual_duration": 26.349186,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M08",
@@ -806,7 +935,10 @@
    "actual_cost_rmb_m": 4.875135,
    "baseline_ef": 186.798569,
    "actual_ef": 193.09013,
-   "baseline_critical": false
+   "baseline_duration": 25.264495,
+   "actual_duration": 25.755562,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M09",
@@ -815,7 +947,10 @@
    "actual_cost_rmb_m": 14.813733,
    "baseline_ef": 227.168863,
    "actual_ef": 232.943613,
-   "baseline_critical": false
+   "baseline_duration": 60.634789,
+   "actual_duration": 60.609045,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M10",
@@ -824,7 +959,10 @@
    "actual_cost_rmb_m": 12.413582,
    "baseline_ef": 342.962349,
    "actual_ef": 356.532734,
-   "baseline_critical": false
+   "baseline_duration": 50.528991,
+   "actual_duration": 47.279976,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M11",
@@ -833,7 +971,10 @@
    "actual_cost_rmb_m": 6.77019,
    "baseline_ef": 322.750753,
    "actual_ef": 337.391648,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 28.13889,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "M12",
@@ -842,7 +983,10 @@
    "actual_cost_rmb_m": 4.836725,
    "baseline_ef": 317.697854,
    "actual_ef": 334.862893,
-   "baseline_critical": true
+   "baseline_duration": 25.264495,
+   "actual_duration": 25.610135,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "M13",
@@ -851,7 +995,10 @@
    "actual_cost_rmb_m": 9.630888,
    "baseline_ef": 358.121047,
    "actual_ef": 380.325843,
-   "baseline_critical": true
+   "baseline_duration": 40.423193,
+   "actual_duration": 45.46295,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "M14",
@@ -860,7 +1007,10 @@
    "actual_cost_rmb_m": 2.471522,
    "baseline_ef": 378.332643,
    "actual_ef": 404.799584,
-   "baseline_critical": true
+   "baseline_duration": 20.211596,
+   "actual_duration": 24.473741,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "M15",
@@ -869,7 +1019,10 @@
    "actual_cost_rmb_m": 4.569427,
    "baseline_ef": 403.597139,
    "actual_ef": 431.084527,
-   "baseline_critical": true
+   "baseline_duration": 25.264495,
+   "actual_duration": 26.284943,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "M16",
@@ -878,7 +1031,10 @@
    "actual_cost_rmb_m": 4.649001,
    "baseline_ef": 302.539157,
    "actual_ef": 320.599001,
-   "baseline_critical": false
+   "baseline_duration": 35.370294,
+   "actual_duration": 39.449688,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "F01",
@@ -887,7 +1043,10 @@
    "actual_cost_rmb_m": 6.359094,
    "baseline_ef": 302.539157,
    "actual_ef": 323.984158,
-   "baseline_critical": false
+   "baseline_duration": 35.370294,
+   "actual_duration": 42.834845,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "F02",
@@ -896,7 +1055,10 @@
    "actual_cost_rmb_m": 7.809823,
    "baseline_ef": 322.750753,
    "actual_ef": 338.894285,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 29.641526,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "F03",
@@ -905,7 +1067,10 @@
    "actual_cost_rmb_m": 5.675281,
    "baseline_ef": 307.592056,
    "actual_ef": 322.031701,
-   "baseline_critical": false
+   "baseline_duration": 40.423193,
+   "actual_duration": 40.882388,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "F04",
@@ -914,7 +1079,10 @@
    "actual_cost_rmb_m": 3.87737,
    "baseline_ef": 191.851468,
    "actual_ef": 199.645662,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 32.311094,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "F05",
@@ -923,7 +1091,10 @@
    "actual_cost_rmb_m": 1.789693,
    "baseline_ef": 337.90945,
    "actual_ef": 358.205853,
-   "baseline_critical": false
+   "baseline_duration": 15.158697,
+   "actual_duration": 19.311568,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "B01",
@@ -932,7 +1103,10 @@
    "actual_cost_rmb_m": 8.669436,
    "baseline_ef": 317.697854,
    "actual_ef": 344.155158,
-   "baseline_critical": false
+   "baseline_duration": 40.423193,
+   "actual_duration": 45.921332,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "B02",
@@ -941,7 +1115,10 @@
    "actual_cost_rmb_m": 11.840288,
    "baseline_ef": 322.750753,
    "actual_ef": 347.597498,
-   "baseline_critical": false
+   "baseline_duration": 45.476092,
+   "actual_duration": 49.363671,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "B03",
@@ -950,7 +1127,10 @@
    "actual_cost_rmb_m": 5.739111,
    "baseline_ef": 297.486258,
    "actual_ef": 313.797871,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 32.648558,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "B04",
@@ -959,7 +1139,10 @@
    "actual_cost_rmb_m": 5.897072,
    "baseline_ef": 428.861634,
    "actual_ef": 455.992891,
-   "baseline_critical": false
+   "baseline_duration": 25.264495,
+   "actual_duration": 24.908364,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "R01",
@@ -968,7 +1151,10 @@
    "actual_cost_rmb_m": 10.32909,
    "baseline_ef": 90.952184,
    "actual_ef": 110.850615,
-   "baseline_critical": false
+   "baseline_duration": 90.952184,
+   "actual_duration": 110.850615,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "R02",
@@ -977,7 +1163,10 @@
    "actual_cost_rmb_m": 8.158039,
    "baseline_ef": 322.750753,
    "actual_ef": 339.482041,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 30.229283,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "R03",
@@ -986,7 +1175,10 @@
    "actual_cost_rmb_m": 6.230468,
    "baseline_ef": 383.385542,
    "actual_ef": 406.31705,
-   "baseline_critical": false
+   "baseline_duration": 25.264495,
+   "actual_duration": 25.991207,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "R04",
@@ -995,7 +1187,10 @@
    "actual_cost_rmb_m": 5.817296,
    "baseline_ef": 388.279744,
    "actual_ef": 412.020615,
-   "baseline_critical": false
+   "baseline_duration": 30.317395,
+   "actual_duration": 34.881171,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X01",
@@ -1004,7 +1199,10 @@
    "actual_cost_rmb_m": 1.276396,
    "baseline_ef": 116.216679,
    "actual_ef": 142.092974,
-   "baseline_critical": false
+   "baseline_duration": 5.052899,
+   "actual_duration": 5.47582,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X02",
@@ -1013,7 +1211,10 @@
    "actual_cost_rmb_m": 1.313154,
    "baseline_ef": 146.534074,
    "actual_ef": 181.525224,
-   "baseline_critical": false
+   "baseline_duration": 5.052899,
+   "actual_duration": 5.152839,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X03",
@@ -1022,7 +1223,10 @@
    "actual_cost_rmb_m": 1.334185,
    "baseline_ef": 178.872628,
    "actual_ef": 191.846804,
-   "baseline_critical": false
+   "baseline_duration": 7.074059,
+   "actual_duration": 7.171818,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X04",
@@ -1031,7 +1235,10 @@
    "actual_cost_rmb_m": 1.436248,
    "baseline_ef": 126.322477,
    "actual_ef": 127.801624,
-   "baseline_critical": false
+   "baseline_duration": 5.052899,
+   "actual_duration": 5.886616,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X05",
@@ -1040,7 +1247,10 @@
    "actual_cost_rmb_m": 1.418097,
    "baseline_ef": 146.534074,
    "actual_ef": 157.708405,
-   "baseline_critical": false
+   "baseline_duration": 5.052899,
+   "actual_duration": 5.176122,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X06",
@@ -1049,7 +1259,10 @@
    "actual_cost_rmb_m": 1.32494,
    "baseline_ef": 136.428276,
    "actual_ef": 158.496923,
-   "baseline_critical": false
+   "baseline_duration": 5.052899,
+   "actual_duration": 5.679,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X10",
@@ -1058,7 +1271,10 @@
    "actual_cost_rmb_m": 1.465845,
    "baseline_ef": 368.068148,
    "actual_ef": 387.317047,
-   "baseline_critical": false
+   "baseline_duration": 10.105798,
+   "actual_duration": 10.177603,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X11",
@@ -1067,7 +1283,10 @@
    "actual_cost_rmb_m": 1.363295,
    "baseline_ef": 413.702937,
    "actual_ef": 442.578922,
-   "baseline_critical": true
+   "baseline_duration": 10.105798,
+   "actual_duration": 11.494395,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "X20",
@@ -1076,7 +1295,10 @@
    "actual_cost_rmb_m": 3.143131,
    "baseline_ef": 388.279744,
    "actual_ef": 407.461963,
-   "baseline_critical": false
+   "baseline_duration": 20.211596,
+   "actual_duration": 20.144917,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X21",
@@ -1085,7 +1307,10 @@
    "actual_cost_rmb_m": 2.808733,
    "baseline_ef": 433.914533,
    "actual_ef": 463.745525,
-   "baseline_critical": true
+   "baseline_duration": 20.211596,
+   "actual_duration": 21.166602,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "X30",
@@ -1094,7 +1319,10 @@
    "actual_cost_rmb_m": 2.861479,
    "baseline_ef": 403.438441,
    "actual_ef": 421.425108,
-   "baseline_critical": false
+   "baseline_duration": 15.158697,
+   "actual_duration": 13.963145,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X31",
@@ -1103,7 +1331,10 @@
    "actual_cost_rmb_m": 2.725862,
    "baseline_ef": 449.07323,
    "actual_ef": 480.370696,
-   "baseline_critical": true
+   "baseline_duration": 15.158697,
+   "actual_duration": 16.625172,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "X32",
@@ -1112,7 +1343,10 @@
    "actual_cost_rmb_m": 1.420404,
    "baseline_ef": 438.967432,
    "actual_ef": 466.715762,
-   "baseline_critical": false
+   "baseline_duration": 10.105798,
+   "actual_duration": 10.722871,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X40",
@@ -1121,7 +1355,10 @@
    "actual_cost_rmb_m": 4.089037,
    "baseline_ef": 464.231928,
    "actual_ef": 499.660719,
-   "baseline_critical": true
+   "baseline_duration": 15.158697,
+   "actual_duration": 19.290023,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "X50",
@@ -1130,7 +1367,10 @@
    "actual_cost_rmb_m": 0.74738,
    "baseline_ef": 453.967432,
    "actual_ef": 481.800671,
-   "baseline_critical": false
+   "baseline_duration": 15.0,
+   "actual_duration": 15.084908,
+   "baseline_critical": false,
+   "as_built_critical": false
   },
   {
    "id": "X51",
@@ -1139,7 +1379,10 @@
    "actual_cost_rmb_m": 1.404339,
    "baseline_ef": 479.390625,
    "actual_ef": 518.642849,
-   "baseline_critical": true
+   "baseline_duration": 15.158697,
+   "actual_duration": 18.98213,
+   "baseline_critical": true,
+   "as_built_critical": true
   },
   {
    "id": "M99",
@@ -1148,7 +1391,32 @@
    "actual_cost_rmb_m": 0.0,
    "baseline_ef": 479.390625,
    "actual_ef": 518.642849,
-   "baseline_critical": true
+   "baseline_duration": 0.0,
+   "actual_duration": 0.0,
+   "baseline_critical": true,
+   "as_built_critical": false
   }
+ ],
+ "as_built_critical_path": [
+  "M00",
+  "C01",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "S03",
+  "S04",
+  "S05",
+  "C11",
+  "C12",
+  "M12",
+  "M13",
+  "M14",
+  "M15",
+  "X11",
+  "X21",
+  "X31",
+  "X40",
+  "X51"
  ]
 }

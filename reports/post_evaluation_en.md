@@ -11,7 +11,7 @@ The site was selected inside a national hub-node cluster with a design PUE of 1.
 ## Three. Construction and acceptance
 - Cost: 618.5 RMB million vs 605.9 planned (2.1 %). Largest overrun: bms_low_voltage (6.1 %).
 - Schedule: ready for service after 519 days vs 479 planned (39 days, 8.2 %); the synthetic outcome is beyond the schedule-risk P80.
-- Largest slip on the baseline critical path: M99 Ready for service (39 days).
+- As-built critical-path activity with the largest duration growth: M13 Liquid-cooling secondary loop and manifolds (5 days longer).
 - Quality: first-pass rate 96.4 % over 194 inspection lots; 83 issues logged.
 
 ## Four. Operation
@@ -27,5 +27,5 @@ Design review: 14 of 14 rules passed. IST desk check: 5 of 5 scenarios passed, s
 
 ## Seven. Conclusions and recommendations
 - Cost: the overrun concentrates in bms_low_voltage; hold the contingency against that account in the next phase.
-- Schedule: the slip came from M99 Ready for service; start its predecessors' procurement earlier.
+- Schedule: M13 Liquid-cooling secondary loop and manifolds grew the most on the as-built critical path; allow float for this type of activity in the next phase.
 - Energy: the gap between design PUE and first-year PUE comes mainly from part load, not from the weather year; bring electrical and cooling plant into service in phases

@@ -4,7 +4,8 @@ forward pass   ES_j = max(0, ES_i + w_ij) over predecessors, where the
                start-to-start weight is w = d_i + lag (FS), lag (SS),
                d_i + lag - d_j (FF)
 backward pass  LS_i = min(D - d_i, LS_j - w_ij) over successors
-total float    TF = LS - ES; free float uses the same weights.
+total float    TF = LS - ES; free float = min(project finish - EF, slack on
+               every successor relation) with the same weights.
 `longest_path_bellman_ford` recomputes ES with a different algorithm
 (edge relaxation until no change) and `brute_force_es` enumerates every
 path; both are used to cross-check the pass on the real and on random
@@ -118,7 +119,8 @@ def passes(net: Network, durations=None) -> dict:
     for i in range(A):
         if succs[i]:
             vals = [es[..., j] - es[..., i] - weight(t, lag, d[..., i], d[..., j]) for j, t, lag in succs[i]]
-            ff[..., i] = np.minimum.reduce(vals)
+            # an SS-linked activity can also be limited by the project finish itself
+            ff[..., i] = np.minimum(ff[..., i], np.minimum.reduce(vals))
     return {"es": es, "ef": ef, "ls": ls, "lf": ls + d, "tf": tf, "ff": ff, "finish": finish, "order": order}
 
 

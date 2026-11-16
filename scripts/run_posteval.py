@@ -18,6 +18,8 @@ from dcpm.jsonio import dump_json, load_json, write_text  # noqa: E402
 ACTUAL_YEAR = 2025
 POSTEVAL_DOC = "发改评督规〔2024〕1103号"
 DAYS_PER_MONTH = 365.25 / 12.0
+ZH_ACCOUNTS = {"civil_structure": "土建结构", "power": "供配电", "cooling": "暖通制冷", "fire": "消防",
+               "bms_low_voltage": "弱电与BMS", "fit_out": "机柜与装修", "owner_and_contingency": "建设单位费用与预备费"}
 
 
 def main() -> int:
@@ -62,9 +64,9 @@ def main() -> int:
         actuals[r["account"]] = actuals.get(r["account"], 0.0) + r["actual_cost_rmb_m"]
     accv = posteval.account_variances(budgets, actuals)
     w_acc, w_pct = posteval.worst(accv)
-    slip_id, slip_d = posteval.largest_slip({r["id"]: r["baseline_ef"] for r in acts},
-                                            {r["id"]: r["actual_ef"] for r in acts},
-                                            {r["id"] for r in acts if r["baseline_critical"]})
+    slip_id, slip_d = posteval.largest_overrun({r["id"]: r["baseline_duration"] for r in acts},
+                                               {r["id"]: r["actual_duration"] for r in acts},
+                                               {r["id"] for r in acts if r["as_built_critical"]})
     names = {r["id"]: r["name"] for r in sched["activities_table"]}
     weather_delta = pue_full_act - c["design_pue"]
     load_delta = pue_y1_plan_load - c["design_pue"]
@@ -80,7 +82,9 @@ def main() -> int:
                      "actual_days": fin["actual_finish_days"], "variance_days": fin["schedule_variance_days"],
                      "variance_pct": posteval.pct(fin["actual_finish_days"], sched["baseline_finish_days"]),
                      "beyond_p80": fin["actual_finish_days"] > sched["monte_carlo"]["p80"],
-                     "largest_slip_activity": slip_id, "largest_slip_days": slip_d},
+                     "largest_overrun_activity": slip_id, "largest_overrun_days": slip_d,
+                     "as_built_critical_path": ctrl["as_built_critical_path"],
+                     "as_built_path_differs_from_baseline": ctrl["as_built_critical_path"] != sched["critical_path"]},
         "pue": {"design_plan_year": c["design_pue"], "full_load_actual_year": pue_full_act,
                 "weather_effect": weather_delta, "load_effect_year1_plan": load_delta,
                 "operating_plan": c["operating_pue"], "operating_actual_year1": pue_y1,
@@ -103,7 +107,7 @@ def main() -> int:
         "pue_design": f"{c['design_pue']:.3f}", "pue_limit": f"{c['policy_limit']}", "pue_src": c["policy_source"],
         "npv_plan": f"{ev_plan['npv']:.1f}", "irr_plan": f"{100 * ev_plan['irr']:.1f}",
         "cost_actual": f"{fin['final_cost_rmb_m']:.1f}", "cost_var_pct": f"{out['cost']['variance_pct']:.1f}",
-        "worst_account": w_acc, "worst_account_pct": f"{w_pct:.1f}",
+        "worst_account": w_acc, "worst_account_zh": ZH_ACCOUNTS[w_acc], "worst_account_pct": f"{w_pct:.1f}",
         "dur_actual": f"{fin['actual_finish_days']:.0f}", "dur_var_days": f"{fin['schedule_variance_days']:.0f}",
         "dur_var_pct": f"{out['schedule']['variance_pct']:.1f}",
         "p80_position": "beyond" if out["schedule"]["beyond_p80"] else "within",

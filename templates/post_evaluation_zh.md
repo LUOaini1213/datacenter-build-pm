@@ -9,9 +9,9 @@
 选址位于国家枢纽节点数据中心集群内；以 {wx_year_plan} 年气象计算的设计 PUE 为 {pue_design}，限值 {pue_limit}（{pue_src}）。计划净现值 {npv_plan} 百万元，内部收益率 {irr_plan}%。
 
 ## 三、项目建设准备和实施总结与评价
-- 投资：实际 {cost_actual} 百万元，计划 {capex_plan} 百万元（偏差 {cost_var_pct}%）；超支最大的科目：{worst_account}（{worst_account_pct}%）。
+- 投资：实际 {cost_actual} 百万元，计划 {capex_plan} 百万元（偏差 {cost_var_pct}%）；超支最大的科目：{worst_account_zh}（{worst_account_pct}%）。
 - 工期：实际 {dur_actual} 天，计划 {dur_plan} 天（偏差 {dur_var_days} 天，{dur_var_pct}%）；合成结果{p80_position_zh}进度风险分析的 {p80_label}。
-- 基线关键路径上拖期最大的作业：{slip_activity}（{slip_days} 天）。
+- 实际（竣工）关键路径上工期增加最多的作业：{slip_activity}（增加 {slip_days} 天）。
 - 质量：{lots_total} 个检验批一次合格率 {lots_fpr}%；共记录问题 {issues_total} 项。
 
 ## 四、项目运行总结与评价
@@ -26,6 +26,6 @@
 设计审查 {rules_total} 条规则通过 {rules_passed} 条；联调（IST）桌面校核 {ist_total} 个场景通过 {ist_passed} 个，按图纸可交付全部 {it_mw} MW。压力情景上架率{util_vs_floor_zh}全国上架率下限 {util_floor}%。
 
 ## 七、项目后评价结论及意见建议
-（一）投资：超支集中在 {worst_account}，下一期应针对该科目预留预备费。
-（二）工期：拖期来自 {slip_activity}，应提前其紧前工作的采购。
+（一）投资：超支集中在 {worst_account_zh}，下一期应针对该科目预留预备费。
+（二）工期：实际关键路径上 {slip_activity} 工期增加最多，下一期应为该类作业预留时差。
 （三）能效：{energy_conclusion_zh}

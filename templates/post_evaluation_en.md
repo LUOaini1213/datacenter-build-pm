@@ -11,7 +11,7 @@ The site was selected inside a national hub-node cluster with a design PUE of {p
 ## Three. Construction and acceptance
 - Cost: {cost_actual} RMB million vs {capex_plan} planned ({cost_var_pct} %). Largest overrun: {worst_account} ({worst_account_pct} %).
 - Schedule: ready for service after {dur_actual} days vs {dur_plan} planned ({dur_var_days} days, {dur_var_pct} %); the synthetic outcome is {p80_position} the schedule-risk {p80_label}.
-- Largest slip on the baseline critical path: {slip_activity} ({slip_days} days).
+- As-built critical-path activity with the largest duration growth: {slip_activity} ({slip_days} days longer).
 - Quality: first-pass rate {lots_fpr} % over {lots_total} inspection lots; {issues_total} issues logged.
 
 ## Four. Operation
@@ -27,5 +27,5 @@ Design review: {rules_passed} of {rules_total} rules passed. IST desk check: {is
 
 ## Seven. Conclusions and recommendations
 - Cost: the overrun concentrates in {worst_account}; hold the contingency against that account in the next phase.
-- Schedule: the slip came from {slip_activity}; start its predecessors' procurement earlier.
+- Schedule: {slip_activity} grew the most on the as-built critical path; allow float for this type of activity in the next phase.
 - Energy: {energy_conclusion_en}

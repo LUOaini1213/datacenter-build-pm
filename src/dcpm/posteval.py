@@ -26,10 +26,11 @@ def worst(variances: dict) -> tuple[str, float]:
     return k, variances[k]["var_pct"]
 
 
-def largest_slip(baseline_ef: dict, actual_ef: dict, critical: set) -> tuple[str, float]:
-    slips = {a: actual_ef[a] - baseline_ef[a] for a in critical}
-    k = max(slips, key=lambda a: slips[a])
-    return k, slips[k]
+def largest_overrun(baseline_d: dict, actual_d: dict, critical: set) -> tuple[str, float]:
+    """Baseline-critical activity whose duration grew the most (days)."""
+    grow = {a: actual_d[a] - baseline_d[a] for a in sorted(critical)}
+    k = max(grow, key=lambda a: grow[a])
+    return k, grow[k]
 
 
 def verdict(value: float, limit: float) -> str:
