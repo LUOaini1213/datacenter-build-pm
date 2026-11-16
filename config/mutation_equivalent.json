@@ -1,0 +1,10 @@
+{
+ "energy:614:binop": "0.0 * cooling -> 0.0 / cooling: cooling power is strictly positive, both give zeros of the same shape",
+ "energy:639:binop": "dist + 0.0 * cooling -> dist - 0.0 * cooling: the term is zero and only broadcasts the shape",
+ "finance:227:const": "bisection iterations 100 -> 101: the bracket is already narrower than double precision after about 60 halvings",
+ "evm:306:const": "placeholder denominator used only where the quotient is masked to NaN",
+ "report:1441:compare": "accounts with zero actual cost get a NaN or infinite CPI, which sort_values puts last, so the first row is unchanged whenever any account has cost",
+ "weather:1407:binop": "neighbour offsets idx + 24k for k in -7..7 are symmetric, so idx - 24k is the same set",
+ "progress:667:compare": "rng.random() < p versus <= p differs only when a uniform draw equals p exactly",
+ "ledger:434:compare": "inside a redundant clause: started = A and (B or A) equals A whatever B is"
+}

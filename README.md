@@ -216,7 +216,7 @@ python -m venv .venv
 
 To start from the raw data instead, run `scripts/fetch_weather.py` and `scripts/fetch_google_pue.py` first (network needed; hashes are checked against `data/raw_manifest.json`), then `scripts/run_all.py`. Raw files are kept in `data/raw/`, are never executed and are not committed.
 
-Tests: 107 offline tests in 10 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. The final run after adding tests for the survivors has not been recorded yet.
+Tests: 125 offline tests in 11 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. The final run after adding tests for the survivors has not been recorded yet.
 
 ## Limitations
 
@@ -240,7 +240,7 @@ Tests: 107 offline tests in 10 files (network access is blocked by a fixture), i
 - **方案审查**：14 条规则（含供电与制冷拓扑单点故障搜索），基准方案全部通过，缺陷方案 14 条不通过，每条规则均被证明可以判不合格。
 - **进度与投资**：82 项作业的 WBS 与 CPM，工期按公开工期中位数标定为 479 天，蒙特卡洛 P80 为 507 天；台账为**合成数据**，第 42 周 SPI 0.95、CPI 0.98；中英文周报中的每个数字都由代码对照台账核验。
 - **验收与后评价**：30 项调试清单与 5 个联调场景桌面校核；后评价报告章节结构依据发改评督规〔2024〕1103号第十四条。
-- **工程质量**：107 个离线测试；变异测试结果见正文。各项假设逐条登记在 `config/assumptions.json`。
+- **工程质量**：125 个离线测试；变异测试结果见正文。各项假设逐条登记在 `config/assumptions.json`。
 
 ## Sources and licence
 

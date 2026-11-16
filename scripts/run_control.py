@@ -13,7 +13,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from dcpm import cpm, evm, ledger, progress, report  # noqa: E402
+from dcpm import cpm, evm, ledger, progress, project, report  # noqa: E402
 from dcpm.jsonio import dump_json, load_json, write_text  # noqa: E402
 
 START = "2027-03-01"          # hypothetical notice-to-proceed date (assumption)
@@ -31,7 +31,7 @@ def main() -> int:
     net = cpm.load_wbs(ROOT / "config" / "wbs.csv")
     raw = cpm.passes(net)
     target = bm["construction_period_target_days"]
-    k = cpm.calibrate_scale(net, target)
+    k = round(cpm.calibrate_scale(net, target), 6)   # rounded so results/schedule.json reproduces it exactly
     base_d = cpm.scaled(net, k)
     res = cpm.passes(net, base_d)
     bf = cpm.longest_path_bellman_ford(net, base_d)
@@ -64,12 +64,7 @@ def main() -> int:
     dump_json(ROOT / "results" / "schedule.json", sched)
 
     # cost-loaded baseline: capex by system (feasibility base) spread by activity weight
-    cbs = feas["selected"]["capex_by_system"]
-    weights = np.array([x["weight"] for x in net.info])
-    budgets = np.zeros(len(net.ids))
-    for acc, val in cbs.items():
-        mask = np.array([x["account"] == acc for x in net.info])
-        budgets[mask] = val["base"] * weights[mask] / weights[mask].sum()
+    budgets = project.activity_budgets(net, feas["selected"]["capex_by_system"])
     g = progress.generate(net, base_d, budgets, LEDGER_SEED)
     # report week: the baseline week with the most workers on site (busiest point of the job)
     status_week = int(np.argmax(hist)) // 7 + 1

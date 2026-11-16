@@ -52,14 +52,14 @@
   "worst_account_pct": 6.115332
  },
  "schedule": {
-  "plan_days": 479.390625,
-  "p80_days": 507.208662,
-  "actual_days": 518.642849,
-  "variance_days": 39.252224,
+  "plan_days": 479.3907,
+  "p80_days": 507.208739,
+  "actual_days": 518.642931,
+  "variance_days": 39.252231,
   "variance_pct": 8.187942,
   "beyond_p80": true,
   "largest_overrun_activity": "M13",
-  "largest_overrun_days": 5.039757,
+  "largest_overrun_days": 5.039758,
   "as_built_critical_path": [
    "M00",
    "C01",
@@ -135,7 +135,7 @@
  },
  "npv": {
   "plan_rmb_m": -12.175347,
-  "actual_rmb_m": -102.054364,
+  "actual_rmb_m": -102.054366,
   "plan_irr": 0.066891,
   "actual_irr": 0.044057
  },

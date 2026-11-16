@@ -1,7 +1,7 @@
 activity_id,name,discipline,account,baseline_start,baseline_finish,actual_start,actual_finish,planned_pct,actual_pct,baseline_total_float_days,baseline_critical,budget_rmb_m,ev_rmb_m,ac_rmb_m
-M00,Notice to proceed and construction permit,milestone,owner_and_contingency,2027-03-01,2027-03-01,2027-03-01,2027-03-01,100.0,100.0,0.0,1,0.0,0.0,0.0
-C01,Site mobilisation and temporary works,civil,civil_structure,2027-03-01,2027-03-21,2027-03-01,2027-03-23,100.0,100.0,0.0,1,2.693,2.693,2.772
-C02,Earthworks and site levelling,civil,civil_structure,2027-03-21,2027-04-20,2027-03-23,2027-04-27,100.0,100.0,0.0,1,5.385,5.385,5.307
+M00,Notice to proceed and construction permit,milestone,owner_and_contingency,2027-03-01,2027-03-01,2027-03-01,2027-03-01,100.0,100.0,-0.0,1,0.0,0.0,0.0
+C01,Site mobilisation and temporary works,civil,civil_structure,2027-03-01,2027-03-21,2027-03-01,2027-03-23,100.0,100.0,-0.0,1,2.693,2.693,2.772
+C02,Earthworks and site levelling,civil,civil_structure,2027-03-21,2027-04-20,2027-03-23,2027-04-27,100.0,100.0,-0.0,1,5.385,5.385,5.307
 C03,Piling,civil,civil_structure,2027-04-20,2027-06-05,2027-04-27,2027-06-16,100.0,100.0,0.0,1,10.771,10.771,11.541
 C04,Pile caps and foundations - data hall,civil,civil_structure,2027-06-05,2027-07-15,2027-06-16,2027-07-31,100.0,100.0,0.0,1,10.771,10.771,10.477
 C05,Ground slab and trenches - data hall,civil,civil_structure,2027-07-15,2027-08-14,2027-07-31,2027-08-29,100.0,100.0,0.0,1,6.732,6.732,6.685

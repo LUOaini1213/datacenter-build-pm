@@ -55,3 +55,13 @@ def finance_inputs(a: dict, bm: dict, tariff: float, pue_values) -> finance.Inpu
         operating_years=v(f, "operating_years"), staff_rmb_m=v(f, "staff_rmb_m_per_year"),
         maintenance_frac=v(f, "maintenance_frac_of_capex"), insurance_frac=v(f, "insurance_frac_of_capex"),
         battery_year=v(f, "battery_replacement_year"), battery_frac=v(f, "battery_replacement_frac_of_capex"))
+
+
+def activity_budgets(net, capex_by_system: dict) -> np.ndarray:
+    """Cost-loaded baseline: each system's base capex spread over its activities by weight."""
+    weights = np.array([x["weight"] for x in net.info])
+    budgets = np.zeros(len(net.ids))
+    for acc, val in capex_by_system.items():
+        mask = np.array([x["account"] == acc for x in net.info])
+        budgets[mask] = val["base"] * weights[mask] / weights[mask].sum()
+    return budgets
