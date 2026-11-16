@@ -62,7 +62,9 @@ def main() -> int:
     }
     result["bin_vs_hourly_pue_max_abs_diff"] = worst_bin_err
     obs = [v["coverage"] for v in result["stations"].values()]
-    result["coverage_all"] = {k: int(np.sum([o[k] for o in obs])) for k in obs[0]}
+    result["coverage_all"] = {k: int(np.sum([o[k] for o in obs])) for k in obs[0] if k != "observed_share"}
+    result["coverage_all"]["observed_share"] = result["coverage_all"]["observed"] / result["coverage_all"]["hours"]
+    result["station_years"] = len(result["stations"])
     dump_json(ROOT / "results" / "weather.json", result)
     return 0
 

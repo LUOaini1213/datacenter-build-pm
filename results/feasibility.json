@@ -902,6 +902,16 @@
     "high": 36.020875,
     "share": 0.05
    }
-  }
- }
+  },
+  "design_pue_eta_range": {
+   "eta_low": 0.375,
+   "eta_high": 0.8,
+   "pue_at_eta_low": 1.135656,
+   "pue_at_eta_high": 1.131521
+  },
+  "npv_margin_note": "base NPV uses the benchmark medians; Monte Carlo inputs are skewed triangulars",
+  "rent_gap_pct": 1.185005
+ },
+ "cities_compared": 5,
+ "hub_cities": 4
 }

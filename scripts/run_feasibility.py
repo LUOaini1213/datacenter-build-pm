@@ -148,7 +148,23 @@ def main() -> int:
             "capex_by_system": capex_by_system,
         },
     }
+    # how much the weakly identified chiller efficiency matters for the selected city
+    eta_lo, eta_hi = val["near_optimal_range"]["chiller_carnot_eff"]
+    sel_bins = annual_bins(sel["ghcnh_id"], FEAS_YEAR)
+    out["selected"]["design_pue_eta_range"] = {
+        "eta_low": eta_lo, "eta_high": eta_hi,
+        "pue_at_eta_low": energy.pue_from_bins(design, replace(cool, chiller_carnot_eff=eta_lo), sel_bins)["pue"],
+        "pue_at_eta_high": energy.pue_from_bins(design, replace(cool, chiller_carnot_eff=eta_hi), sel_bins)["pue"]}
+    out["cities_compared"] = len(cities)
+    out["hub_cities"] = sum(1 for c in cities.values() if c["hub_node"])
+    out["selected"]["npv_margin_note"] = "base NPV uses the benchmark medians; Monte Carlo inputs are skewed triangulars"
+    out["selected"]["rent_gap_pct"] = 100.0 * (be_rent / inp.rent_rmb_kw_month - 1.0)
     dump_json(ROOT / "results" / "feasibility.json", out)
+    rows = benchmarks.load(ROOT / "config" / "benchmarks.csv")
+    dump_json(ROOT / "results" / "benchmarks.json", {"rows": list(rows.values()), "derived": bm,
+                                                      "rows_total": len(rows),
+                                                      "rows_with_source": sum(1 for r in rows.values() if r["url"]),
+                                                      "rows_derived": sum(1 for r in rows.values() if not r["url"])})
     for k, c in cities.items():
         print(k, round(c["design_pue"], 3), round(c["operating_pue"], 3), round(c["archetype_pue_calibrated"], 3),
               c["policy_limit"], c["policy_verdict"], round(c["npv_rmb_m"], 1), c["irr"],

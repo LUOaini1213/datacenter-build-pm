@@ -151,12 +151,19 @@ def main() -> int:
     worst = max(hold, key=lambda k: hold[k]["mae"])
     out["worst_holdout_campus"] = {"campus": worst, **hold[worst]}
     allc = out["per_campus"]
-    out["failures"] = sorted([k for k, v in allc.items() if v["mae"] > 0.02 or abs(v["bias"]) > 0.015])
+    out["failure_rule"] = {"mae_above": 0.02, "abs_bias_above": 0.015}
+    out["failures"] = sorted([k for k, v in allc.items()
+                              if v["mae"] > out["failure_rule"]["mae_above"]
+                              or abs(v["bias"]) > out["failure_rule"]["abs_bias_above"]])
     amp = [(v["seasonal_amplitude_actual"], v["seasonal_amplitude_model"]) for v in allc.values()]
     out["seasonal_amplitude_mean_actual"] = float(np.mean([x[0] for x in amp]))
     out["seasonal_amplitude_mean_model"] = float(np.mean([x[1] for x in amp]))
     out["points"] = [{"campus": r.campus, "year": int(r.year), "quarter": int(r.quarter), "split": r.split,
                       "actual": float(r.actual), "model": float(r.model)} for r in pts.itertuples()]
+    sets = [c["set"] for c in cfg["google_campuses"]]
+    out["campus_counts"] = {"calibration": sets.count("calibration"), "holdout": sets.count("holdout"),
+                            "total": len(sets)}
+    out["points_total"] = int(len(pts))
     dump_json(ROOT / "results" / "validation.json", out)
     s = out["splits"]
     print("calibrated", calib, "rmse", round(best["rmse"], 4), "bound", on_bound)

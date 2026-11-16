@@ -338,6 +338,10 @@
   "seasonal_amplitude_actual": 0.12,
   "seasonal_amplitude_model": 2.2e-05
  },
+ "failure_rule": {
+  "mae_above": 0.02,
+  "abs_bias_above": 0.015
+ },
  "failures": [
   "Inzai, Japan",
   "Lenoir, North Carolina",
@@ -1284,5 +1288,11 @@
    "actual": 1.07,
    "model": 1.092326
   }
- ]
+ ],
+ "campus_counts": {
+  "calibration": 8,
+  "holdout": 7,
+  "total": 15
+ },
+ "points_total": 117
 }

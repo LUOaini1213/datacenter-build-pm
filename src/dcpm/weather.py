@@ -131,7 +131,8 @@ def hourly_series(records: pd.DataFrame, year: int, elevation_m: float) -> pd.Da
 def coverage(hourly: pd.DataFrame) -> dict:
     f = hourly["flag"].to_numpy()
     return {"hours": int(len(f)), "observed": int((f == 0).sum()),
-            "interpolated": int((f == 1).sum()), "climatological_fill": int((f == 2).sum())}
+            "interpolated": int((f == 1).sum()), "climatological_fill": int((f == 2).sum()),
+            "observed_share": float((f == 0).mean())}
 
 
 def wetbulb_check(hourly: pd.DataFrame) -> dict:
