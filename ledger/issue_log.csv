@@ -1,0 +1,48 @@
+issue_id,type,severity,ref,raised_date,raised_day,due_day,closed_day,status,overdue
+ISS-0001,RFI,medium,,2027-04-03,33.0,43.0,44.8,closed,0
+ISS-0002,safety observation,low,,2027-04-28,58.8,72.8,64.2,closed,0
+ISS-0003,RFI,high,,2027-05-20,80.2,87.2,93.7,closed,0
+ISS-0004,NCR,medium,QL-C06-01,2027-05-20,80.4,90.4,88.4,closed,0
+ISS-0005,safety observation,low,,2027-05-25,85.0,99.0,88.8,closed,0
+ISS-0006,supply delay,medium,,2027-05-25,85.5,95.5,121.8,closed,0
+ISS-0007,RFI,medium,,2027-05-28,88.2,98.2,101.2,closed,0
+ISS-0008,RFI,low,,2027-06-01,92.9,106.9,111.6,closed,0
+ISS-0009,RFI,low,,2027-06-05,96.5,110.5,109.7,closed,0
+ISS-0010,supply delay,low,,2027-06-09,100.7,114.7,119.4,closed,0
+ISS-0011,design change,low,,2027-06-15,106.8,120.8,111.6,closed,0
+ISS-0012,design change,high,,2027-06-22,113.8,120.8,128.8,closed,0
+ISS-0013,safety observation,low,,2027-07-01,122.9,136.9,132.1,closed,0
+ISS-0014,design change,low,,2027-07-02,123.8,137.8,137.3,closed,0
+ISS-0015,RFI,low,,2027-07-06,127.1,141.1,132.0,closed,0
+ISS-0016,supply delay,low,,2027-07-16,137.8,151.8,150.3,closed,0
+ISS-0017,RFI,low,,2027-07-20,141.6,155.6,145.5,closed,0
+ISS-0018,RFI,low,,2027-07-27,148.1,162.1,154.6,closed,0
+ISS-0019,RFI,high,,2027-07-28,149.1,156.1,175.4,closed,0
+ISS-0020,NCR,medium,QL-C07-06,2027-08-06,158.4,168.4,163.4,closed,0
+ISS-0021,RFI,high,,2027-08-14,166.8,173.8,185.1,closed,0
+ISS-0022,RFI,low,,2027-08-19,171.6,185.6,183.3,closed,0
+ISS-0023,RFI,low,,2027-08-20,172.4,186.4,177.6,closed,0
+ISS-0024,safety observation,low,,2027-08-24,176.9,190.9,179.9,closed,0
+ISS-0025,RFI,low,,2027-08-25,177.0,191.0,179.7,closed,0
+ISS-0026,NCR,medium,QL-M09-01,2027-08-29,181.0,191.0,188.0,closed,0
+ISS-0027,supply delay,low,,2027-09-03,186.5,200.5,191.6,closed,0
+ISS-0028,RFI,high,,2027-09-08,191.2,198.2,227.8,closed,0
+ISS-0029,RFI,medium,,2027-09-18,201.0,211.0,244.0,closed,0
+ISS-0030,safety observation,high,,2027-09-20,203.6,210.6,226.1,closed,0
+ISS-0031,safety observation,low,,2027-09-25,208.9,222.9,214.5,closed,0
+ISS-0032,RFI,low,,2027-09-26,209.6,223.6,211.9,closed,0
+ISS-0033,NCR,medium,QL-E13-03,2027-10-01,214.6,224.6,219.6,closed,0
+ISS-0034,NCR,medium,QL-S03-04,2027-10-02,215.2,225.2,223.2,closed,0
+ISS-0035,supply delay,low,,2027-10-11,224.6,238.6,232.3,closed,0
+ISS-0036,RFI,medium,,2027-10-13,226.9,236.9,236.4,closed,0
+ISS-0037,RFI,low,,2027-10-15,228.3,242.3,235.3,closed,0
+ISS-0038,RFI,high,,2027-10-16,229.7,236.7,248.3,closed,0
+ISS-0039,RFI,medium,,2027-10-26,239.6,249.6,243.0,closed,0
+ISS-0040,design change,medium,,2027-11-02,246.1,256.1,255.3,closed,0
+ISS-0041,RFI,low,,2027-11-02,246.3,260.3,258.1,closed,0
+ISS-0042,design change,low,,2027-11-06,250.0,264.0,255.2,closed,0
+ISS-0043,safety observation,high,,2027-11-17,261.0,268.0,291.2,closed,0
+ISS-0044,RFI,medium,,2027-11-23,267.6,277.6,272.7,closed,0
+ISS-0045,supply delay,low,,2027-11-29,273.7,287.7,280.1,closed,0
+ISS-0046,supply delay,medium,,2027-12-09,283.4,293.4,292.7,closed,0
+ISS-0047,NCR,medium,QL-B03-01,2027-12-15,289.3,299.3,293.3,closed,0

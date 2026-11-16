@@ -43,6 +43,7 @@ class Inputs:
     battery_frac: float = 0.03
     pue_delta: float = 0.0
     opex_factor: float = 1.0
+    start_delay_months: float = 0.0   # months of zero utilisation before move-in starts
 
 
 def npv(rate, cash_flows):
@@ -98,12 +99,14 @@ def project_npv(rate, net):
     return npv(rate, net) / (1.0 + np.asarray(rate, dtype=float))
 
 
-def ramp(steady, move_in_months, years: int):
-    """Average utilisation per operating year for a linear move-in ramp."""
+def ramp(steady, move_in_months, years: int, delay_months=0.0):
+    """Average utilisation per operating year for a linear move-in ramp that
+    starts after `delay_months` (e.g. late completion)."""
     s = np.asarray(steady, dtype=float)[..., None]
     m_in = np.maximum(np.asarray(move_in_months, dtype=float), 1e-9)[..., None, None]
+    delay = np.asarray(delay_months, dtype=float)[..., None, None]
     months = np.arange(12 * years, dtype=float) + 0.5
-    frac = np.minimum(months / m_in, 1.0)            # (..., 1, 12*years)
+    frac = np.clip((months - delay) / m_in, 0.0, 1.0)  # (..., 1, 12*years)
     yearly = frac.reshape(frac.shape[:-1] + (years, 12)).mean(axis=-1)
     return s * yearly[..., 0, :]
 
@@ -121,7 +124,8 @@ def cash_flow_table(inp: Inputs) -> dict:
     capex_line = zeros.copy()
     for i, share in enumerate(inp.phasing):
         capex_line[..., i] = np.broadcast_to(capex, shape) * share
-    util = np.broadcast_to(ramp(inp.steady_utilisation, inp.move_in_months, n), shape + (n,))
+    util = np.broadcast_to(ramp(inp.steady_utilisation, inp.move_in_months, n, inp.start_delay_months),
+                           shape + (n,))
     load = util * np.asarray(inp.draw_factor, dtype=float)[..., None]
     pue = np.interp(load, np.asarray(inp.pue_loads), np.asarray(inp.pue_values)) \
         + np.asarray(inp.pue_delta, dtype=float)[..., None]

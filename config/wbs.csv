@@ -1,0 +1,83 @@
+id,name,discipline,duration,predecessors,crew,weight,account,risk,fixed
+M00,Notice to proceed and construction permit,milestone,0,,0,0,owner_and_contingency,none,1
+C01,Site mobilisation and temporary works,civil,20,M00,30,2,civil_structure,civil,0
+C02,Earthworks and site levelling,civil,30,C01,40,4,civil_structure,civil,0
+C03,Piling,civil,45,C02,50,8,civil_structure,civil,0
+C04,Pile caps and foundations - data hall,civil,40,C03,80,8,civil_structure,civil,0
+C05,Ground slab and trenches - data hall,civil,30,C04,60,5,civil_structure,civil,0
+C06,Foundations - utility and electrical building,civil,35,C03:SS+15,50,5,civil_structure,civil,0
+C07,RC frame - utility and electrical building,civil,60,C06,70,10,civil_structure,civil,0
+C08,Generator yard and fuel tank foundations,civil,25,C06,30,3,civil_structure,civil,0
+C09,Cooling plant plinths and yard,civil,20,C06,25,2,civil_structure,civil,0
+C10,Underground drainage and duct banks,civil,40,C05:SS+10,40,4,civil_structure,civil,0
+C11,Internal walls and fire compartments,civil,40,S05:SS+20,60,5,civil_structure,civil,0
+C12,Floor finishes and containment bases,civil,25,C11,40,3,fit_out,civil,0
+C13,Roads fencing and landscaping,civil,45,C10,40,3,civil_structure,civil,0
+S01,Steel shop drawings and procurement,steel,20,M00,0,1,civil_structure,procurement,0
+S02,Steel fabrication and delivery,steel,50,S01,0,6,civil_structure,procurement,0
+S03,Steel erection - data hall frame,steel,50,C05 S02,45,10,civil_structure,steel,0
+S04,Roof steel and metal deck,steel,30,S03:SS+25,30,5,civil_structure,steel,0
+S05,Roofing and envelope cladding,steel,45,S04:SS+15,40,6,civil_structure,steel,0
+S06,Pipe racks and mechanical platforms,steel,25,S03,25,3,civil_structure,steel,0
+E01,10 kV grid connection by the utility,electrical,180,M00,0,5,power,external,1
+E02,10 kV switchgear manufacture,electrical,110,M00,0,6,power,procurement,0
+E03,Transformer manufacture,electrical,140,M00,0,8,power,procurement,0
+E04,Generator set manufacture,electrical,170,M00,0,12,power,procurement,0
+E05,UPS and battery manufacture,electrical,120,M00,0,14,power,procurement,0
+E06,LV switchboard manufacture,electrical,100,M00,0,8,power,procurement,0
+E07,Earthing and lightning protection,electrical,30,C04:SS+10,15,1,power,mep,0
+E08,Cable trays and containment,electrical,50,C07 S05:SS+20,40,3,power,mep,0
+E09,10 kV switchgear installation,electrical,20,X01 C07,15,2,power,mep,0
+E10,Transformer installation,electrical,25,X02 E09,15,2,power,mep,0
+E11,LV switchboard installation,electrical,30,E06 C07,20,3,power,mep,0
+E12,UPS and battery installation,electrical,30,X04 E11,20,3,power,mep,0
+E13,Generator sets and fuel system installation,electrical,40,X03 C08,25,4,power,mep,0
+E14,Busway and power distribution to data halls,electrical,45,E11 C12,40,5,power,mep,0
+E15,Cable pulling and terminations,electrical,50,E14:SS+15,60,4,power,mep,0
+E16,Utility energisation 10 kV,electrical,5,E01 E09 E10,10,0.5,power,mep,0
+M01,Chiller manufacture,mechanical,140,M00,0,8,cooling,procurement,0
+M02,Cooling tower and dry cooler manufacture,mechanical,110,M00,0,5,cooling,procurement,0
+M03,CDU and liquid-cooling equipment manufacture,mechanical,130,M00,0,8,cooling,procurement,0
+M04,CRAH and fan-wall manufacture,mechanical,110,M00,0,6,cooling,procurement,0
+M05,Pumps heat exchangers and valves,mechanical,90,M00,0,4,cooling,procurement,0
+M06,Chiller installation,mechanical,25,X05 C07,20,2,cooling,mep,0
+M07,Cooling tower and dry cooler installation,mechanical,25,M02 C09,20,2,cooling,mep,0
+M08,Pump and heat-exchanger installation,mechanical,25,M05 C07,20,2,cooling,mep,0
+M09,Chilled- and condenser-water piping - plant,mechanical,60,M06:SS+5,50,6,cooling,mep,0
+M10,Primary piping to data halls,mechanical,50,S06 C12,45,5,cooling,mep,0
+M11,CRAH and fan-wall installation,mechanical,30,M04 C12,30,3,cooling,mep,0
+M12,CDU installation,mechanical,25,X06 C12,20,2,cooling,mep,0
+M13,Liquid-cooling secondary loop and manifolds,mechanical,40,M12,40,4,cooling,mep,0
+M14,Flushing pressure testing and water treatment,mechanical,20,M09 M10 M13,20,1,cooling,mep,0
+M15,Insulation and labelling,mechanical,25,M14,30,2,cooling,mep,0
+M16,Ventilation and smoke exhaust - support areas,mechanical,35,C11,25,2,cooling,mep,0
+F01,Fire alarm and aspirating smoke detection,fire,35,C11,20,3,fire,mep,0
+F02,Gas suppression system,fire,30,C12,20,4,fire,mep,0
+F03,Sprinklers and hydrants - support areas,fire,40,C11,25,3,fire,mep,0
+F04,Fire pump room and water tank,fire,30,C07,15,2,fire,mep,0
+F05,Fire system testing and third-party inspection,fire,15,F01 F02 F03 F04,8,1,fire,commissioning,0
+B01,Structured cabling and backbone,lv_bms,40,E08,25,3,bms_low_voltage,mep,0
+B02,BMS EPMS and DCIM installation,lv_bms,45,E08,20,4,bms_low_voltage,mep,0
+B03,Security - CCTV and access control,lv_bms,30,C11,12,2,bms_low_voltage,mep,0
+B04,BMS point-to-point checks and integration,lv_bms,25,B02 E15 M15,10,2,bms_low_voltage,commissioning,0
+R01,Racks and containment manufacture,it_racks,90,M00,0,5,fit_out,procurement,0
+R02,Rack and containment installation - air halls,it_racks,30,R01 C12,30,4,fit_out,fitout,0
+R03,Liquid-cooled rack positions and manifold hook-up,it_racks,25,R02 M13,25,3,fit_out,fitout,0
+R04,Rack PDUs power whips and labelling,it_racks,30,R02 E15,25,3,fit_out,fitout,0
+X01,L1 factory acceptance - 10 kV switchgear,commissioning_L1,5,E02,3,1,owner_and_contingency,commissioning,0
+X02,L1 factory acceptance - transformers,commissioning_L1,5,E03,3,1,owner_and_contingency,commissioning,0
+X03,L1 factory acceptance - generator sets,commissioning_L1,7,E04,3,1,owner_and_contingency,commissioning,0
+X04,L1 factory acceptance - UPS,commissioning_L1,5,E05,3,1,owner_and_contingency,commissioning,0
+X05,L1 factory acceptance - chillers,commissioning_L1,5,M01,3,1,owner_and_contingency,commissioning,0
+X06,L1 factory acceptance - CDUs,commissioning_L1,5,M03,3,1,owner_and_contingency,commissioning,0
+X10,L2 installation verification - electrical,commissioning_L2,10,E10 E12 E13 E15,8,1,owner_and_contingency,commissioning,0
+X11,L2 installation verification - mechanical,commissioning_L2,10,M07 M08 M11 M15,8,1,owner_and_contingency,commissioning,0
+X20,L3 start-up - electrical,commissioning_L3,20,X10 E16,12,2,owner_and_contingency,commissioning,0
+X21,L3 start-up - mechanical,commissioning_L3,20,X11 X20,12,2,owner_and_contingency,commissioning,0
+X30,L4 functional tests - power transfers and paralleling,commissioning_L4,15,X20,10,2,owner_and_contingency,commissioning,0
+X31,L4 functional tests - cooling modes and liquid loop,commissioning_L4,15,X21 B04,10,2,owner_and_contingency,commissioning,0
+X32,L4 functional tests - fire and BMS integration,commissioning_L4,10,F05 B04,8,1,owner_and_contingency,commissioning,0
+X40,L5 integrated systems test with load banks,commissioning_L5,15,X30 X31 X32 R03 R04,15,3,owner_and_contingency,commissioning,0
+X50,Fire acceptance by the authority,acceptance,15,F05 X32,4,0.5,owner_and_contingency,external,1
+X51,Completion acceptance and handover,acceptance,15,X40 X50 C13,6,1,owner_and_contingency,commissioning,0
+M99,Ready for service,milestone,0,X51,0,0,owner_and_contingency,none,1

@@ -1,0 +1,204 @@
+{
+ "city": "zhongwei",
+ "plan_weather_year": 2024,
+ "actual_weather_year": 2025,
+ "stand_ins": {
+  "cost_and_schedule": "synthetic ledger",
+  "weather": "real GHCNh",
+  "utilisation": "stress case from real benchmarks V2 and G2"
+ },
+ "cost": {
+  "plan_rmb_m": 605.867347,
+  "actual_rmb_m": 618.510793,
+  "variance_pct": 2.086834,
+  "by_account": {
+   "owner_and_contingency": {
+    "budget": 30.29337,
+    "actual": 30.132525,
+    "var_pct": -0.530958
+   },
+   "civil_structure": {
+    "budget": 121.17347,
+    "actual": 124.0585,
+    "var_pct": 2.380909
+   },
+   "fit_out": {
+    "budget": 36.352042,
+    "actual": 37.427319,
+    "var_pct": 2.957955
+   },
+   "power": {
+    "budget": 218.112246,
+    "actual": 221.240824,
+    "var_pct": 1.434389
+   },
+   "cooling": {
+    "budget": 145.408166,
+    "actual": 147.994463,
+    "var_pct": 1.778646
+   },
+   "fire": {
+    "budget": 24.234694,
+    "actual": 25.511261,
+    "var_pct": 5.267519
+   },
+   "bms_low_voltage": {
+    "budget": 30.293367,
+    "actual": 32.145907,
+    "var_pct": 6.115332
+   }
+  },
+  "worst_account": "bms_low_voltage",
+  "worst_account_pct": 6.115332
+ },
+ "schedule": {
+  "plan_days": 479.390625,
+  "p80_days": 507.208662,
+  "actual_days": 518.642849,
+  "variance_days": 39.252224,
+  "variance_pct": 8.187942,
+  "beyond_p80": true,
+  "largest_slip_activity": "M99",
+  "largest_slip_days": 39.252224
+ },
+ "pue": {
+  "design_plan_year": 1.131854,
+  "full_load_actual_year": 1.131081,
+  "weather_effect": -0.000773,
+  "load_effect_year1_plan": 0.091235,
+  "operating_plan": 1.144493,
+  "operating_actual_year1": 1.326813,
+  "operating_actual_steady": 1.146509,
+  "limit": 1.2,
+  "steady_meets_limit": true
+ },
+ "utilisation": {
+  "plan_ramp": [
+   0.251667,
+   0.692083,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755,
+   0.755
+  ],
+  "actual_ramp": [
+   0.139505,
+   0.488083,
+   0.699078,
+   0.701,
+   0.701,
+   0.701,
+   0.701,
+   0.701,
+   0.701,
+   0.701,
+   0.701,
+   0.701,
+   0.701,
+   0.701,
+   0.701
+  ],
+  "start_delay_months": 1.289601,
+  "move_in_months_actual": 24.0
+ },
+ "npv": {
+  "plan_rmb_m": -12.175347,
+  "actual_rmb_m": -102.054364,
+  "plan_irr": 0.066891,
+  "actual_irr": 0.044057
+ },
+ "capability": {
+  "it_mw": 20.0,
+  "rules_passed": 14,
+  "rules_total": 14,
+  "ist_passed": 5,
+  "ist_total": 5
+ },
+ "energy_gap_mainly_from_load": true,
+ "facts": {
+  "city_en": "Zhongwei (Ningxia)",
+  "city_zh": "中卫",
+  "station": "ZHONGNING",
+  "wx_year_actual": "2025",
+  "wx_year_plan": "2024",
+  "util_low_src": "V2",
+  "movein_src": "G2",
+  "posteval_doc": "发改评督规〔2024〕1103号",
+  "p80_label": "P80",
+  "it_mw": "20",
+  "capex_plan": "605.9",
+  "dur_plan": "479",
+  "dur_p80": "507",
+  "pue_design": "1.132",
+  "pue_limit": "1.2",
+  "pue_src": "P2",
+  "npv_plan": "-12.2",
+  "irr_plan": "6.7",
+  "cost_actual": "618.5",
+  "cost_var_pct": "2.1",
+  "worst_account": "bms_low_voltage",
+  "worst_account_pct": "6.1",
+  "dur_actual": "519",
+  "dur_var_days": "39",
+  "dur_var_pct": "8.2",
+  "p80_position": "beyond",
+  "p80_position_zh": "超出",
+  "slip_activity": "M99 Ready for service",
+  "slip_days": "39",
+  "lots_fpr": "96.4",
+  "lots_total": "194",
+  "issues_total": "83",
+  "pue_full_actual": "1.131",
+  "pue_weather_delta": "-0.001",
+  "pue_op_plan": "1.144",
+  "load_plan": "60.4",
+  "pue_op_y1": "1.327",
+  "load_y1": "11.2",
+  "pue_op_steady": "1.147",
+  "load_steady": "56.1",
+  "util_plan_y1": "25.2",
+  "util_plan_steady": "75.5",
+  "util_act_y1": "14.0",
+  "util_act_steady": "70.1",
+  "movein_act": "24",
+  "delay_months": "1.3",
+  "npv_actual": "-102.1",
+  "irr_actual": "4.4",
+  "pue_verdict": "meets",
+  "pue_verdict_zh": "满足",
+  "rules_passed": "14",
+  "rules_total": "14",
+  "ist_passed": "5",
+  "ist_total": "5",
+  "util_floor": "60",
+  "util_vs_floor": "above",
+  "util_vs_floor_zh": "高于",
+  "energy_conclusion_en": "the gap between design PUE and first-year PUE comes mainly from part load, not from the weather year; bring electrical and cooling plant into service in phases",
+  "energy_conclusion_zh": "设计 PUE 与运营首年 PUE 的差距主要来自低负载而非气象年份，供配电与制冷设备宜分期投运"
+ },
+ "report_checks": {
+  "en": {
+   "ok": true,
+   "mismatched_facts": [],
+   "facts_not_in_text": [],
+   "stray_numbers": [],
+   "facts_checked": 54
+  },
+  "zh": {
+   "ok": true,
+   "mismatched_facts": [],
+   "facts_not_in_text": [],
+   "stray_numbers": [],
+   "facts_checked": 54
+  }
+ }
+}

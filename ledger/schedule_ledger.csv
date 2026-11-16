@@ -1,0 +1,83 @@
+activity_id,name,discipline,account,baseline_start,baseline_finish,actual_start,actual_finish,planned_pct,actual_pct,baseline_total_float_days,baseline_critical,budget_rmb_m,ev_rmb_m,ac_rmb_m
+M00,Notice to proceed and construction permit,milestone,owner_and_contingency,2027-03-01,2027-03-01,2027-03-01,2027-03-01,100.0,100.0,0.0,1,0.0,0.0,0.0
+C01,Site mobilisation and temporary works,civil,civil_structure,2027-03-01,2027-03-21,2027-03-01,2027-03-23,100.0,100.0,0.0,1,2.693,2.693,2.772
+C02,Earthworks and site levelling,civil,civil_structure,2027-03-21,2027-04-20,2027-03-23,2027-04-27,100.0,100.0,0.0,1,5.385,5.385,5.307
+C03,Piling,civil,civil_structure,2027-04-20,2027-06-05,2027-04-27,2027-06-16,100.0,100.0,0.0,1,10.771,10.771,11.541
+C04,Pile caps and foundations - data hall,civil,civil_structure,2027-06-05,2027-07-15,2027-06-16,2027-07-31,100.0,100.0,0.0,1,10.771,10.771,10.477
+C05,Ground slab and trenches - data hall,civil,civil_structure,2027-07-15,2027-08-14,2027-07-31,2027-08-29,100.0,100.0,0.0,1,6.732,6.732,6.685
+C06,Foundations - utility and electrical building,civil,civil_structure,2027-05-05,2027-06-09,2027-05-12,2027-06-13,100.0,100.0,126.0,0,6.732,6.732,6.637
+C07,RC frame - utility and electrical building,civil,civil_structure,2027-06-09,2027-08-09,2027-06-13,2027-08-15,100.0,100.0,126.0,0,13.464,13.464,13.52
+C08,Generator yard and fuel tank foundations,civil,civil_structure,2027-06-09,2027-07-05,2027-06-13,2027-07-11,100.0,100.0,216.8,0,4.039,4.039,4.295
+C09,Cooling plant plinths and yard,civil,civil_structure,2027-06-09,2027-06-30,2027-06-13,2027-07-06,100.0,100.0,257.2,0,2.693,2.693,2.727
+C10,Underground drainage and duct banks,civil,civil_structure,2027-07-25,2027-09-03,2027-08-10,2027-09-20,100.0,100.0,231.9,0,5.385,5.385,5.262
+C11,Internal walls and fire compartments,civil,civil_structure,2027-10-13,2027-11-23,2027-10-28,2027-12-07,100.0,100.0,0.0,1,6.732,6.732,7.285
+C12,Floor finishes and containment bases,civil,fit_out,2027-11-23,2027-12-18,2027-12-07,,100.0,45.7,0.0,1,6.059,2.77,3.152
+C13,Roads fencing and landscaping,civil,civil_structure,2027-09-03,2027-10-19,2027-09-20,2027-11-08,100.0,100.0,231.9,0,4.039,4.039,4.307
+S01,Steel shop drawings and procurement,steel,civil_structure,2027-03-01,2027-03-21,2027-03-01,2027-03-22,100.0,100.0,96.0,0,1.346,1.346,1.242
+S02,Steel fabrication and delivery,steel,civil_structure,2027-03-21,2027-05-10,2027-03-22,2027-05-11,100.0,100.0,96.0,0,8.078,8.078,8.031
+S03,Steel erection - data hall frame,steel,civil_structure,2027-08-14,2027-10-04,2027-08-29,2027-10-19,100.0,100.0,0.0,1,13.464,13.464,14.145
+S04,Roof steel and metal deck,steel,civil_structure,2027-09-08,2027-10-09,2027-09-23,2027-10-26,100.0,100.0,0.0,1,6.732,6.732,6.966
+S05,Roofing and envelope cladding,steel,civil_structure,2027-09-23,2027-11-08,2027-10-08,2027-11-26,100.0,100.0,0.0,1,8.078,8.078,8.285
+S06,Pipe racks and mechanical platforms,steel,civil_structure,2027-10-04,2027-10-29,2027-10-19,2027-11-12,100.0,100.0,65.1,0,4.039,4.039,4.574
+E01,10 kV grid connection by the utility,electrical,power,2027-03-01,2027-08-28,2027-03-01,2027-09-08,100.0,100.0,208.4,0,13.547,13.547,14.516
+E02,10 kV switchgear manufacture,electrical,power,2027-03-01,2027-06-20,2027-03-01,2027-07-15,100.0,100.0,221.7,0,16.257,16.257,17.23
+E03,Transformer manufacture,electrical,power,2027-03-01,2027-07-20,2027-03-01,2027-08-24,100.0,100.0,211.6,0,21.676,21.676,20.036
+E04,Generator set manufacture,electrical,power,2027-03-01,2027-08-19,2027-03-01,2027-09-01,100.0,100.0,164.1,0,32.514,32.514,34.051
+E05,UPS and battery manufacture,electrical,power,2027-03-01,2027-06-30,2027-03-01,2027-06-30,100.0,100.0,226.7,0,37.933,37.933,36.33
+E06,LV switchboard manufacture,electrical,power,2027-03-01,2027-06-10,2027-03-01,2027-06-07,100.0,100.0,186.5,0,21.676,21.676,23.598
+E07,Earthing and lightning protection,electrical,power,2027-06-15,2027-07-15,2027-06-26,2027-07-30,100.0,100.0,343.1,0,2.709,2.709,2.817
+E08,Cable trays and containment,electrical,power,2027-10-13,2027-12-03,2027-10-28,,100.0,92.6,85.9,0,8.128,7.524,7.261
+E09,10 kV switchgear installation,electrical,power,2027-08-09,2027-08-29,2027-08-15,2027-09-05,100.0,100.0,176.4,0,5.419,5.419,5.48
+E10,Transformer installation,electrical,power,2027-08-29,2027-09-24,2027-09-05,2027-09-30,100.0,100.0,176.4,0,5.419,5.419,5.686
+E11,LV switchboard installation,electrical,power,2027-08-09,2027-09-08,2027-08-15,2027-09-15,100.0,100.0,126.0,0,8.128,8.128,8.96
+E12,UPS and battery installation,electrical,power,2027-09-08,2027-10-09,2027-09-15,2027-10-17,100.0,100.0,161.2,0,8.128,8.128,8.175
+E13,Generator sets and fuel system installation,electrical,power,2027-08-26,2027-10-06,2027-09-08,2027-10-16,100.0,100.0,164.1,0,10.838,10.838,10.39
+E14,Busway and power distribution to data halls,electrical,power,2027-12-18,2028-02-01,,,3.4,0.0,25.4,0,13.547,0.0,0.0
+E15,Cable pulling and terminations,electrical,power,2028-01-02,2028-02-21,,,0.0,0.0,25.4,0,10.838,0.0,0.0
+E16,Utility energisation 10 kV,electrical,power,2027-09-24,2027-09-29,2027-09-30,2027-10-05,100.0,100.0,181.4,0,1.355,1.355,1.409
+M01,Chiller manufacture,mechanical,cooling,2027-03-01,2027-07-20,2027-03-01,2027-07-31,100.0,100.0,146.0,0,18.762,18.762,18.365
+M02,Cooling tower and dry cooler manufacture,mechanical,cooling,2027-03-01,2027-06-20,2027-03-01,2027-06-25,100.0,100.0,267.2,0,11.726,11.726,11.735
+M03,CDU and liquid-cooling equipment manufacture,mechanical,cooling,2027-03-01,2027-07-10,2027-03-01,2027-07-31,100.0,100.0,156.0,0,18.762,18.762,18.828
+M04,CRAH and fan-wall manufacture,mechanical,cooling,2027-03-01,2027-06-20,2027-03-01,2027-07-22,100.0,100.0,262.1,0,14.072,14.072,14.379
+M05,Pumps heat exchangers and valves,mechanical,cooling,2027-03-01,2027-05-30,2027-03-01,2027-05-26,100.0,100.0,287.4,0,9.381,9.381,10.02
+M06,Chiller installation,mechanical,cooling,2027-08-09,2027-09-03,2027-08-15,2027-09-07,100.0,100.0,131.0,0,4.691,4.691,5.25
+M07,Cooling tower and dry cooler installation,mechanical,cooling,2027-06-30,2027-07-25,2027-07-06,2027-08-01,100.0,100.0,257.2,0,4.691,4.691,4.388
+M08,Pump and heat-exchanger installation,mechanical,cooling,2027-08-09,2027-09-03,2027-08-15,2027-09-10,100.0,100.0,216.8,0,4.691,4.691,4.875
+M09,Chilled- and condenser-water piping - plant,mechanical,cooling,2027-08-14,2027-10-14,2027-08-20,2027-10-19,100.0,100.0,131.0,0,14.072,14.072,14.814
+M10,Primary piping to data halls,mechanical,cooling,2027-12-18,2028-02-06,,,3.1,0.0,15.2,0,11.726,0.0,0.0
+M11,CRAH and fan-wall installation,mechanical,cooling,2027-12-18,2028-01-17,,,5.2,0.0,80.8,0,7.036,0.0,0.0
+M12,CDU installation,mechanical,cooling,2027-12-18,2028-01-12,,,6.2,0.0,0.0,1,4.691,0.0,0.0
+M13,Liquid-cooling secondary loop and manifolds,mechanical,cooling,2028-01-12,2028-02-22,,,0.0,0.0,0.0,1,9.381,0.0,0.0
+M14,Flushing pressure testing and water treatment,mechanical,cooling,2028-02-22,2028-03-13,,,0.0,0.0,0.0,1,2.345,0.0,0.0
+M15,Insulation and labelling,mechanical,cooling,2028-03-13,2028-04-07,,,0.0,0.0,0.0,1,4.691,0.0,0.0
+M16,Ventilation and smoke exhaust - support areas,mechanical,cooling,2027-11-23,2027-12-28,2027-12-07,,75.9,32.6,176.9,0,4.691,1.528,1.514
+F01,Fire alarm and aspirating smoke detection,fire,fire,2027-11-23,2027-12-28,2027-12-07,,75.9,30.0,121.3,0,5.593,1.678,1.908
+F02,Gas suppression system,fire,fire,2027-12-18,2028-01-17,,,5.2,0.0,101.1,0,7.457,0.0,0.0
+F03,Sprinklers and hydrants - support areas,fire,fire,2027-11-23,2028-01-02,2027-12-07,,66.4,31.4,116.2,0,5.593,1.758,1.784
+F04,Fire pump room and water tank,fire,fire,2027-08-09,2027-09-08,2027-08-15,2027-09-16,100.0,100.0,232.0,0,3.728,3.728,3.877
+F05,Fire system testing and third-party inspection,fire,fire,2028-01-17,2028-02-01,,,0.0,0.0,101.1,0,1.864,0.0,0.0
+B01,Structured cabling and backbone,lv_bms,bms_low_voltage,2027-12-03,2028-01-12,,,41.4,0.0,161.7,0,8.262,0.0,0.0
+B02,BMS EPMS and DCIM installation,lv_bms,bms_low_voltage,2027-12-03,2028-01-17,,,36.8,0.0,85.9,0,11.016,0.0,0.0
+B03,Security - CCTV and access control,lv_bms,bms_low_voltage,2027-11-23,2027-12-23,2027-12-07,,88.5,39.4,181.9,0,5.508,2.168,2.259
+B04,BMS point-to-point checks and integration,lv_bms,bms_low_voltage,2028-04-07,2028-05-02,,,0.0,0.0,5.1,0,5.508,0.0,0.0
+R01,Racks and containment manufacture,it_racks,fit_out,2027-03-01,2027-05-30,2027-03-01,2027-06-19,100.0,100.0,297.5,0,10.098,10.098,10.329
+R02,Rack and containment installation - air halls,it_racks,fit_out,2027-12-18,2028-01-17,,,5.2,0.0,96.0,0,8.078,0.0,0.0
+R03,Liquid-cooled rack positions and manifold hook-up,it_racks,fit_out,2028-02-22,2028-03-18,,,0.0,0.0,65.7,0,6.059,0.0,0.0
+R04,Rack PDUs power whips and labelling,it_racks,fit_out,2028-02-21,2028-03-23,,,0.0,0.0,60.8,0,6.059,0.0,0.0
+X01,L1 factory acceptance - 10 kV switchgear,commissioning_L1,owner_and_contingency,2027-06-20,2027-06-25,2027-07-15,2027-07-21,100.0,100.0,221.7,0,1.409,1.409,1.276
+X02,L1 factory acceptance - transformers,commissioning_L1,owner_and_contingency,2027-07-20,2027-07-25,2027-08-24,2027-08-29,100.0,100.0,211.6,0,1.409,1.409,1.313
+X03,L1 factory acceptance - generator sets,commissioning_L1,owner_and_contingency,2027-08-19,2027-08-26,2027-09-01,2027-09-08,100.0,100.0,164.1,0,1.409,1.409,1.334
+X04,L1 factory acceptance - UPS,commissioning_L1,owner_and_contingency,2027-06-30,2027-07-05,2027-06-30,2027-07-06,100.0,100.0,226.7,0,1.409,1.409,1.436
+X05,L1 factory acceptance - chillers,commissioning_L1,owner_and_contingency,2027-07-20,2027-07-25,2027-07-31,2027-08-05,100.0,100.0,146.0,0,1.409,1.409,1.418
+X06,L1 factory acceptance - CDUs,commissioning_L1,owner_and_contingency,2027-07-10,2027-07-15,2027-07-31,2027-08-06,100.0,100.0,156.0,0,1.409,1.409,1.325
+X10,L2 installation verification - electrical,commissioning_L2,owner_and_contingency,2028-02-21,2028-03-03,,,0.0,0.0,25.4,0,1.409,0.0,0.0
+X11,L2 installation verification - mechanical,commissioning_L2,owner_and_contingency,2028-04-07,2028-04-17,,,0.0,0.0,0.0,1,1.409,0.0,0.0
+X20,L3 start-up - electrical,commissioning_L3,owner_and_contingency,2028-03-03,2028-03-23,,,0.0,0.0,25.4,0,2.818,0.0,0.0
+X21,L3 start-up - mechanical,commissioning_L3,owner_and_contingency,2028-04-17,2028-05-07,,,0.0,0.0,0.0,1,2.818,0.0,0.0
+X30,L4 functional tests - power transfers and paralleling,commissioning_L4,owner_and_contingency,2028-03-23,2028-04-07,,,0.0,0.0,45.6,0,2.818,0.0,0.0
+X31,L4 functional tests - cooling modes and liquid loop,commissioning_L4,owner_and_contingency,2028-05-07,2028-05-23,,,0.0,0.0,0.0,1,2.818,0.0,0.0
+X32,L4 functional tests - fire and BMS integration,commissioning_L4,owner_and_contingency,2028-05-02,2028-05-12,,,0.0,0.0,10.1,0,1.409,0.0,0.0
+X40,L5 integrated systems test with load banks,commissioning_L5,owner_and_contingency,2028-05-23,2028-06-07,,,0.0,0.0,0.0,1,4.227,0.0,0.0
+X50,Fire acceptance by the authority,acceptance,owner_and_contingency,2028-05-12,2028-05-27,,,0.0,0.0,10.3,0,0.704,0.0,0.0
+X51,Completion acceptance and handover,acceptance,owner_and_contingency,2028-06-07,2028-06-22,,,0.0,0.0,0.0,1,1.409,0.0,0.0
+M99,Ready for service,milestone,owner_and_contingency,2028-06-22,2028-06-22,,,0.0,0.0,0.0,1,0.0,0.0,0.0
