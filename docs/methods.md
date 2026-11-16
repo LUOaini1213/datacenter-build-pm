@@ -91,6 +91,8 @@ slowest benchmark move-in, start delayed by the synthetic schedule slip. NPV is 
 ## 8. Mutation testing (`scripts/mutation_test.py`)
 
 AST mutants (arithmetic, comparison, boolean operators, numeric constants) are generated for the listed modules
-and a seeded sample is run against the full test suite in a scratch copy of the repository. A control mutant
-(NPV sign flipped) must be killed first or the run aborts. Mutants that cannot change behaviour are listed with a
-reason in `config/mutation_equivalent.json` and excluded from both scores.
+and a seeded sample is run against the full test suite in scratch copies of the repository. The unmodified copy
+must pass and a control mutant (project NPV with its sign flipped) must be killed first, or the run aborts.
+The first run is recorded before any test is written against its survivors; the final run uses the same mutants.
+Survivors judged equivalent are listed with a reason in `config/mutation_equivalent.json`; they stay in the
+counts and are reported separately.

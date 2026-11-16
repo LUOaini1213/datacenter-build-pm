@@ -33,14 +33,22 @@ def table(header, rows):
 
 def _mutation(R):
     m = R.get("mutation")
-    if not m:
+    if not m or "first_run" not in m:
         return "Mutation testing has not been run yet (`scripts/mutation_test.py`)."
-    f, l = m["first_run"], m["final_run"]
-    return (f"Mutation testing (`scripts/mutation_test.py`, AST mutants in {m['modules']} modules, seed {m['seed']}): "
-            f"the control mutant was killed before scoring; first run {f['killed']} of {f['mutants']} killed, "
-            f"final run {l['killed']} of {l['mutants']} after adding tests for the survivors"
-            f"{'' if l['killed'] == l['mutants'] else '; the remaining survivors are listed in results/mutation.json'}"
-            f" ({m['equivalent_excluded']} mutants are documented as equivalent and excluded from both scores).")
+    f = m["first_run"]
+    text = (f"Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from {m['modules']} "
+            f"modules, scored only after a control mutant was killed. First run: {f['killed']} of {f['mutants']} "
+            f"killed with {f['tests_collected']} tests.")
+    l = m.get("final_run")
+    if not l:
+        return text + " The final run after adding tests for the survivors has not been recorded yet."
+    text += (f" Final run after adding tests aimed at the survivors: {l['killed']} of {l['mutants']} killed with "
+             f"{l['tests_collected']} tests")
+    if l["survived"]:
+        text += (f"; of the {l['survived']} remaining survivors, {l['survivors_judged_equivalent']} are judged "
+                 f"equivalent with a written reason and {l['survivors_unexplained']} are unexplained "
+                 "(all listed in `results/mutation.json`)")
+    return text + "."
 
 
 def build(R: dict) -> str:
