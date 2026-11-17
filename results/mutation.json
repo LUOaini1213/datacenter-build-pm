@@ -365,8 +365,8 @@
  },
  "final_run": {
   "mutants": 190,
-  "killed": 179,
-  "survived": 11,
+  "killed": 182,
+  "survived": 8,
   "survivors": [
    {
     "id": "energy:614:binop",
@@ -407,25 +407,10 @@
     "id": "ledger:434:compare",
     "desc": "L27 compare Gt->GtE",
     "equivalent_reason": "inside a redundant clause: started = A and (B or A) equals A whatever B is"
-   },
-   {
-    "id": "ledger:608:const",
-    "desc": "L34 const 1->2",
-    "equivalent_reason": null
-   },
-   {
-    "id": "ledger:625:const",
-    "desc": "L39 const 3->4",
-    "equivalent_reason": null
-   },
-   {
-    "id": "ledger:685:const",
-    "desc": "L62 const 4->5",
-    "equivalent_reason": null
    }
   ],
   "survivors_judged_equivalent": 8,
-  "survivors_unexplained": 3,
+  "survivors_unexplained": 0,
   "by_module": {
    "energy": {
     "mutants": 14,
@@ -481,11 +466,11 @@
    },
    "ledger": {
     "mutants": 14,
-    "killed": 10
+    "killed": 13
    }
   },
   "source_sha256": "bbd6d609395bdbb55d5c50797571c8defb2f275cb5d0b04712a2121591f4f556",
   "tests_collected": 125,
-  "seconds": 924
+  "seconds": 342
  }
 }

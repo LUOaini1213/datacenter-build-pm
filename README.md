@@ -216,7 +216,7 @@ python -m venv .venv
 
 To start from the raw data instead, run `scripts/fetch_weather.py` and `scripts/fetch_google_pue.py` first (network needed; hashes are checked against `data/raw_manifest.json`), then `scripts/run_all.py`. Raw files are kept in `data/raw/`, are never executed and are not committed.
 
-Tests: 125 offline tests in 11 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. Final run after adding tests aimed at the survivors: 179 of 190 killed with 125 tests; of the 11 remaining survivors, 8 are judged equivalent with a written reason and 3 are unexplained (all listed in `results/mutation.json`).
+Tests: 125 offline tests in 11 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. Final run after adding tests aimed at the survivors: 182 of 190 killed with 125 tests; of the 8 remaining survivors, 8 are judged equivalent with a written reason and 0 are unexplained (all listed in `results/mutation.json`).
 
 ## Limitations
 
