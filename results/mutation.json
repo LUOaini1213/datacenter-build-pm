@@ -362,5 +362,130 @@
   "source_sha256": "bbd6d609395bdbb55d5c50797571c8defb2f275cb5d0b04712a2121591f4f556",
   "tests_collected": 107,
   "seconds": 2055
+ },
+ "final_run": {
+  "mutants": 190,
+  "killed": 179,
+  "survived": 11,
+  "survivors": [
+   {
+    "id": "energy:614:binop",
+    "desc": "L119 binop Mult->Div",
+    "equivalent_reason": "0.0 * cooling -> 0.0 / cooling: cooling power is strictly positive, both give zeros of the same shape"
+   },
+   {
+    "id": "energy:639:binop",
+    "desc": "L123 binop Add->Sub",
+    "equivalent_reason": "dist + 0.0 * cooling -> dist - 0.0 * cooling: the term is zero and only broadcasts the shape"
+   },
+   {
+    "id": "finance:227:const",
+    "desc": "L57 const 100->101",
+    "equivalent_reason": "bisection iterations 100 -> 101: the bracket is already narrower than double precision after about 60 halvings"
+   },
+   {
+    "id": "evm:306:const",
+    "desc": "L20 const 1.0->1.6",
+    "equivalent_reason": "placeholder denominator used only where the quotient is masked to NaN"
+   },
+   {
+    "id": "report:1441:compare",
+    "desc": "L35 compare Gt->GtE",
+    "equivalent_reason": "accounts with zero actual cost get a NaN or infinite CPI, which sort_values puts last, so the first row is unchanged whenever any account has cost"
+   },
+   {
+    "id": "weather:1407:binop",
+    "desc": "L98 binop Add->Sub",
+    "equivalent_reason": "neighbour offsets idx + 24k for k in -7..7 are symmetric, so idx - 24k is the same set"
+   },
+   {
+    "id": "progress:667:compare",
+    "desc": "L74 compare Lt->LtE",
+    "equivalent_reason": "rng.random() < p versus <= p differs only when a uniform draw equals p exactly"
+   },
+   {
+    "id": "ledger:434:compare",
+    "desc": "L27 compare Gt->GtE",
+    "equivalent_reason": "inside a redundant clause: started = A and (B or A) equals A whatever B is"
+   },
+   {
+    "id": "ledger:608:const",
+    "desc": "L34 const 1->2",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:625:const",
+    "desc": "L39 const 3->4",
+    "equivalent_reason": null
+   },
+   {
+    "id": "ledger:685:const",
+    "desc": "L62 const 4->5",
+    "equivalent_reason": null
+   }
+  ],
+  "survivors_judged_equivalent": 8,
+  "survivors_unexplained": 3,
+  "by_module": {
+   "energy": {
+    "mutants": 14,
+    "killed": 12
+   },
+   "psychro": {
+    "mutants": 14,
+    "killed": 14
+   },
+   "finance": {
+    "mutants": 14,
+    "killed": 13
+   },
+   "cpm": {
+    "mutants": 14,
+    "killed": 14
+   },
+   "evm": {
+    "mutants": 14,
+    "killed": 13
+   },
+   "topology": {
+    "mutants": 14,
+    "killed": 14
+   },
+   "review": {
+    "mutants": 14,
+    "killed": 14
+   },
+   "commissioning": {
+    "mutants": 14,
+    "killed": 14
+   },
+   "report": {
+    "mutants": 14,
+    "killed": 13
+   },
+   "weather": {
+    "mutants": 14,
+    "killed": 13
+   },
+   "posteval": {
+    "mutants": 8,
+    "killed": 8
+   },
+   "benchmarks": {
+    "mutants": 14,
+    "killed": 14
+   },
+   "progress": {
+    "mutants": 14,
+    "killed": 13
+   },
+   "ledger": {
+    "mutants": 14,
+    "killed": 10
+   }
+  },
+  "source_sha256": "bbd6d609395bdbb55d5c50797571c8defb2f275cb5d0b04712a2121591f4f556",
+  "tests_collected": 125,
+  "seconds": 924
  }
 }

@@ -165,7 +165,7 @@ Every row was opened and the figure read from the source; derived rows give thei
 
 ## B. Design review record
 
-14 rules; 2 rest on verified official text, 12 on the project's own design basis and are labelled as assumptions (the clause text of the national design code could not be opened from an official source, see `docs/sources.md`). The base design passes all rules; the flawed design fails 14. Each rule is also failed on its own by a single-fault variant of the base design (`results/review.json`, tested in `tests/test_review_commissioning.py`).
+14 rules; 2 rest on verified official text, 12 on the project's own design basis and are labelled as assumptions (the clause text of the national design code could not be opened from an official source, see `docs/sources.md`). The base design passes all rules; the flawed design fails 14. Each rule is also failed on its own by a single-fault variant of the base design (`results/review.json`, tested in `tests/test_review_commissioning.py`). The utilisation floor in the last rule is a national aggregate target that I apply to one project as a planning check; the policy text does not set it per project.
 
 | Rule | Check | Requirement | Base design finding | Base | Flawed design finding | Flawed | Basis |
 |---|---|---|---|---|---|---|---|
@@ -188,7 +188,7 @@ Every row was opened and the figure read from the source; derived rows give thei
 
 - **WBS and CPM.** 82 activities and 124 logic links (finish-to-start, start-to-start, lags) across civil, steel, electrical, mechanical, fire, low-voltage, rack installation and five commissioning levels (`config/wbs.csv`). The forward and backward pass is cross-checked against exhaustive path enumeration on random small networks and against an edge-relaxation algorithm on the real network (the test caught a free-float error for start-to-start links, now fixed).
 - **Durations calibrated to public data.** My first-pass durations gave 475 days. The public construction periods are 365 and 691 days in two tenders, 411 days as the midpoint of an operator's stated range and 548 days implied by a municipal notice; their median is 479.4 days, reached with a scale factor of 1.011 on all non-fixed durations.
-- **Critical path** (21 activities with zero float): M00 > C01 > C02 > C03 > C04 > C05 > S03 > S04 > S05 > C11 > C12 > M12 > M13 > M14 > M15 > X11 > X21 > X31 > X40 > X51.
+- **Critical path** (21 activities have zero float; driving chain): M00 > C01 > C02 > C03 > C04 > C05 > S03 > S04 > S05 > C11 > C12 > M12 > M13 > M14 > M15 > X11 > X21 > X31 > X40 > X51.
 - **Schedule risk.** 5,000 seeded trials with three-point durations: P50 499 days, P80 507 days, 28 days of P80 contingency over the baseline. Peak labour 312 workers.
 
 ![Schedule](figures/schedule.png)
@@ -216,7 +216,7 @@ python -m venv .venv
 
 To start from the raw data instead, run `scripts/fetch_weather.py` and `scripts/fetch_google_pue.py` first (network needed; hashes are checked against `data/raw_manifest.json`), then `scripts/run_all.py`. Raw files are kept in `data/raw/`, are never executed and are not committed.
 
-Tests: 125 offline tests in 11 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. The final run after adding tests for the survivors has not been recorded yet.
+Tests: 125 offline tests in 11 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. Final run after adding tests aimed at the survivors: 179 of 190 killed with 125 tests; of the 11 remaining survivors, 8 are judged equivalent with a written reason and 3 are unexplained (all listed in `results/mutation.json`).
 
 ## Limitations
 

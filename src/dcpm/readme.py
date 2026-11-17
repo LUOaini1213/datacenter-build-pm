@@ -302,7 +302,9 @@ def build(R: dict) -> str:
       "project's own design basis and are labelled as assumptions (the clause text of the national design code "
       "could not be opened from an official source, see `docs/sources.md`). The base design passes all rules; the "
       f"flawed design fails {RV['flawed']['failed']}. Each rule is also failed on its own by a single-fault variant "
-      "of the base design (`results/review.json`, tested in `tests/test_review_commissioning.py`).")
+      "of the base design (`results/review.json`, tested in `tests/test_review_commissioning.py`). The utilisation "
+      "floor in the last rule is a national aggregate target that I apply to one project as a planning check; "
+      "the policy text does not set it per project.")
     a("")
     fl = {r["rule"]: r for r in RV["flawed"]["records"]}
     rows = [[r["rule"], r["title"], r["requirement"], r["finding"], r["result"], fl[r["rule"]]["finding"],
@@ -323,7 +325,7 @@ def build(R: dict) -> str:
       f"days as the midpoint of an operator's stated range and {n(ci['C6_operate_minus_start'])} days implied by a "
       f"municipal notice; their median is {n(S['calibration_target_days'], 1)} days, reached with a scale factor of "
       f"{n(S['duration_scale'], 3)} on all non-fixed durations.")
-    a(f"- **Critical path** ({S['critical_activities']} activities with zero float): "
+    a(f"- **Critical path** ({S['critical_activities']} activities have zero float; driving chain): "
       f"{' > '.join(S['critical_path'])}.")
     smc = S["monte_carlo"]
     a(f"- **Schedule risk.** {n(smc['n'])} seeded trials with three-point durations: P50 {n(smc['p50'])} days, P80 "
