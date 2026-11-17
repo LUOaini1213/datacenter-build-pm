@@ -218,6 +218,10 @@ def test_committed_ledger_regenerates_from_seed(root, results, tmp_path):
         new = pd.read_csv(tmp_path / name, dtype=str, keep_default_na=False)
         old = pd.read_csv(root / "ledger" / name, dtype=str, keep_default_na=False)
         assert list(new.columns) == list(old.columns) and len(new) == len(old), name
+        for col in new.columns:      # the regenerated file is rounded to the same number of decimals
+            dec_new = max((len(x.split(".")[1]) if "." in x else 0) for x in new[col])
+            dec_old = max((len(x.split(".")[1]) if "." in x else 0) for x in old[col])
+            assert dec_new == dec_old, (name, col)
         for col in new.columns:
             for a, b in zip(new[col], old[col]):
                 if a == b:
