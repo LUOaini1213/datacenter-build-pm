@@ -6,7 +6,7 @@ A reproducible walk through the owner-side lifecycle of a hypothetical 20 MW (IT
 
 | Lifecycle step | What the repo does | Where |
 |---|---|---|
-| Needs and feasibility | energy model validated on published PUE, city comparison on real weather, policy check, NPV / IRR / payback, tornado, Monte Carlo, breakevens | `scripts/validate_google.py`, `scripts/run_feasibility.py` |
+| Needs and feasibility | energy model tested against published PUE, city comparison on real weather, policy check, NPV / IRR / payback, tornado, Monte Carlo, breakevens | `scripts/validate_google.py`, `scripts/run_feasibility.py` |
 | Design review record | checklist encoded as rules, single-point-of-failure search on a one-line topology, base and deliberately flawed design | `scripts/run_review.py` |
 | Ledger, schedule, investment control | WBS, CPM, resource histogram, schedule risk, earned value, CSV ledger, bilingual weekly report | `scripts/run_control.py` |
 | Acceptance and post-evaluation | commissioning checklist, integrated-systems-test desk check, post-evaluation report | `scripts/run_review.py`, `scripts/run_posteval.py` |
@@ -26,7 +26,7 @@ A reproducible walk through the owner-side lifecycle of a hypothetical 20 MW (IT
 
 The feasibility result is not flattering and is reported as computed: at the benchmark rent and the median benchmark capex the project earns slightly less than the assumed discount rate.
 
-Main limits: the energy model beats a constant only narrowly. Electricity tariffs are assumed, one rent is used for every city, and with one tariff everywhere the same rule picks Horinger / Hohhot (Inner Mongolia) instead. 12 of the 14 review rules are my own assumptions, because the national design code could not be opened from an official source. The single-point-of-failure rules test connection only: losing a generator bus in a utility outage would leave too little capacity (section B). The construction ledger is synthetic.
+Main limits: the energy model beats a constant only narrowly. Electricity tariffs are assumed, one rent is used for every city, and with one tariff everywhere the same rule picks Horinger / Hohhot (Inner Mongolia) instead, by a very small margin (section A3). 12 of the 14 review rules are my own assumptions, because the national design code could not be opened from an official source. The single-point-of-failure rules test connection only: losing a generator bus in a utility outage would leave too little capacity (section B). The construction ledger is synthetic.
 
 ## What is real, what is calibrated, what is synthetic
 
@@ -245,6 +245,7 @@ Tests: 127 offline tests in 12 files (network access is blocked by a fixture), i
 - **方案审查**：14 条规则（含供电与制冷拓扑单点故障搜索），基准方案全部通过，缺陷方案 14 条不通过，每条规则均被证明可以判不合格。
 - **进度与投资**：82 项作业的 WBS 与 CPM，工期按公开工期中位数标定为 479 天，蒙特卡洛 P80 为 507 天；台账为**合成数据**，第 42 周 SPI 0.95、CPI 0.98；中英文周报中的每个数字都由代码对照台账核验。
 - **验收与后评价**：30 项调试清单与 5 个联调场景桌面校核；后评价报告章节结构依据发改评督规〔2024〕1103号第十四条。
+- **主要局限**：能耗模型仅略优于常数。电价为假设值，各城市共用同一租金；若各城市电价相同，同一规则会以极小差距改选和林格尔（呼和浩特）。14 条审查规则中 12 条是本人假设，国家标准条文未能从官方渠道取得。单点故障规则只检验连通性，不检验剩余容量：市电中断时若再失去一段发电机母线，剩余 14,000 kW，低于 20,000 kW 的 IT 负荷。运营首年 PUE 模型值为 1.223（计划入驻）和 1.327（入驻较慢的压力情景），均高于限值 1.2。
 - **工程质量**：127 个离线测试；变异测试结果见正文。各项假设逐条登记在 `config/assumptions.json`。
 
 ## Sources and licence

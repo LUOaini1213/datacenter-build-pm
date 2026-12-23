@@ -75,7 +75,7 @@ def build(R: dict) -> str:
     a("")
     a("| Lifecycle step | What the repo does | Where |")
     a("|---|---|---|")
-    a("| Needs and feasibility | energy model validated on published PUE, city comparison on real weather, "
+    a("| Needs and feasibility | energy model tested against published PUE, city comparison on real weather, "
       "policy check, NPV / IRR / payback, tornado, Monte Carlo, breakevens | `scripts/validate_google.py`, "
       "`scripts/run_feasibility.py` |")
     a("| Design review record | checklist encoded as rules, single-point-of-failure search on a one-line topology, "
@@ -124,7 +124,7 @@ def build(R: dict) -> str:
     bus = RV["generator_bus_loss_in_outage"]
     a("Main limits: the energy model beats a constant only narrowly. Electricity tariffs are assumed, one rent "
       f"is used for every city, and with one tariff everywhere the same rule picks {F['cities'][eq['selected_city']]['city_en']} "
-      f"instead. {RV['rule_basis_counts']['assumption']} of the {RV['rules_total']} review rules are my own assumptions, "
+      f"instead, by a very small margin (section A3). {RV['rule_basis_counts']['assumption']} of the {RV['rules_total']} review rules are my own assumptions, "
       "because the national design code could not be opened from an official source. The single-point-of-failure rules "
       "test connection only: losing a generator bus in a utility outage would leave too little capacity (section B). "
       "The construction ledger is synthetic.")
@@ -456,6 +456,10 @@ def build(R: dict) -> str:
       "中英文周报中的每个数字都由代码对照台账核验。")
     a(f"- **验收与后评价**：{CM['checklist_items_total']} 项调试清单与 {CM['ist_total']} 个联调场景桌面校核；后评价报告章节结构依据"
       f"{P['facts']['posteval_doc']}第十四条。")
+    a(f"- **主要局限**：能耗模型仅略优于常数。电价为假设值，各城市共用同一租金；若各城市电价相同，同一规则会以极小差距改选{F['cities'][eq['selected_city']]['city_zh']}。"
+      f"{RV['rules_total']} 条审查规则中 {RV['rule_basis_counts']['assumption']} 条是本人假设，国家标准条文未能从官方渠道取得。单点故障规则只检验连通性，不检验剩余容量："
+      f"市电中断时若再失去一段发电机母线，剩余 {n(bus['capacity_left_kw'])} kW，低于 {n(bus['it_design_kw'])} kW 的 IT 负荷。"
+      f"运营首年 PUE 模型值为 {n(P['pue']['operating_plan_year1'], 3)}（计划入驻）和 {n(P['pue']['operating_actual_year1'], 3)}（入驻较慢的压力情景），均高于限值 {P['pue']['limit']}。")
     a(f"- **工程质量**：{M['tests_collected']} 个离线测试；变异测试结果见正文。各项假设逐条登记在 `config/assumptions.json`。")
     a("")
     a("## Sources and licence")
