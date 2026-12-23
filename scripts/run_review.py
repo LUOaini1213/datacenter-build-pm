@@ -52,7 +52,14 @@ def main() -> int:
         failed = [r["rule"] for r in rec if r["result"] == "fail"]
         single[rid] = {"change": change, "failed_rules": failed, "target_failed": rid in failed,
                        "also_failed": [r for r in failed if r != rid]}
+    # R11 tests connection only. The one-line topology puts half of the generator sets on each
+    # bus, so in a utility outage the loss of one bus also removes half of the capacity.
+    left = base["generator_count"] - base["generator_count"] // 2
+    bus_loss = {"sets_left": left, "capacity_left_kw": left * base["generator_kw"],
+                "facility_peak_kw": ctx_b["peak_facility_kw"], "it_design_kw": base["it_design_kw"],
+                "covers_it_load": left * base["generator_kw"] >= base["it_design_kw"]}
     out = {"city": city, "weather_year": feas["weather_year"], "policy": policy,
+           "generator_bus_loss_in_outage": bus_loss,
            "design_point": {"tdb_c": dc["tdb_p99_6_c"], "twb_c": dc["twb_p99_6_c"]},
            "base": {"design": base, "context": ctx_b, "records": rec_b,
                     "failed": sum(r["result"] == "fail" for r in rec_b)},

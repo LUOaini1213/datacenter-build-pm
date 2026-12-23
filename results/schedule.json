@@ -1478,5 +1478,9 @@
    "tf": 0.0,
    "ff": 0.0
   }
- ]
+ ],
+ "calibration_leave_one_out_days": {
+  "min": 410.90625,
+  "max": 547.875
+ }
 }

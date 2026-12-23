@@ -20,3 +20,10 @@ jobs:
       - name: Run the offline test suite
         # tests block socket connections (tests/conftest.py) and use only committed files
         run: python -m pytest
+      - name: Rebuild every result from the committed inputs and compare
+        # the tests recompute some values only; this step covers calibration, Monte Carlo, tornado and breakevens
+        run: |
+          python scripts/run_all.py --from-derived
+          git diff --stat --exit-code -- README.md results ledger reports data config
+      - name: Mutation report is not older than the code
+        run: python scripts/mutation_test.py --check

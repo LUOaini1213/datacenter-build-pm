@@ -15,16 +15,18 @@ A reproducible walk through the owner-side lifecycle of a hypothetical 20 MW (IT
 
 | Result | Value | Source file |
 |---|---|---|
-| Energy model error on held-out Google campuses (mean absolute error of quarterly PUE) | 0.024 on 53 campus-quarters at campuses never used for fitting; 0.013 on 32 later quarters of the fitted campuses | `results/validation.json` |
+| Energy model error on held-out Google campuses (mean absolute error of quarterly PUE) | 0.024 on 53 campus-quarters at campuses never used for fitting; 0.013 on 32 later quarters of the fitted campuses. Predicting one constant gives 0.029 and 0.017 | `results/validation.json` |
 | Design PUE at the selected site (Zhongwei (Ningxia), 2024 weather) | 1.132 against the national hub-node limit of 1.2 | `results/feasibility.json` |
 | Chiller-free hours of the chilled-water loop at the selected site | 5,629 of 8,784 hours | `results/feasibility.json` |
 | Feasibility at benchmark inputs | NPV -12.2 RMB million, IRR 6.7 %, breakeven utilisation 76.8 %, probability of negative NPV 34.8 % | `results/feasibility.json` |
 | Schedule | 82 activities; baseline 479 days, P50 499, P80 507 | `results/schedule.json` |
 | Design review | 14 rules; base design fails 0, flawed design fails 14 | `results/review.json` |
 | Earned value at week 42 (synthetic ledger) | SPI 0.95, CPI 0.98, EAC 617.0 against BAC 605.9 RMB million | `results/control.json` |
-| Post-evaluation | cost 2.1 % and 39 days over plan (synthetic); first-year PUE 1.327 against design 1.132 | `results/posteval.json` |
+| Post-evaluation | cost 2.1 % and 39 days over plan (synthetic); modelled first-year PUE 1.223 at the planned move-in and 1.327 in a slow move-in stress case, both above the 1.2 limit that the full-load design value 1.132 meets | `results/posteval.json` |
 
 The feasibility result is not flattering and is reported as computed: at the benchmark rent and the median benchmark capex the project earns slightly less than the assumed discount rate.
+
+Main limits: the energy model beats a constant only narrowly. Electricity tariffs are assumed, one rent is used for every city, and with one tariff everywhere the same rule picks Horinger / Hohhot (Inner Mongolia) instead. 12 of the 14 review rules are my own assumptions, because the national design code could not be opened from an official source. The single-point-of-failure rules test connection only: losing a generator bus in a utility outage would leave too little capacity (section B). The construction ledger is synthetic.
 
 ## What is real, what is calibrated, what is synthetic
 
@@ -32,7 +34,7 @@ The feasibility result is not flattering and is reported as computed: at the ben
 |---|---|---|
 | Hourly weather for the candidate cities and the validation campuses | **Real** - NOAA GHCNh station observations, 40 station-years, 91.3 % of hours observed, the rest gap-filled and flagged | `data/raw_manifest.json` (hash of every raw file), `scripts/fetch_weather.py` |
 | Per-campus quarterly PUE used for validation | **Real** - 117 campus-quarters of PUE published by Google | `data/derived/google_pue_quarterly.csv` (figures only) |
-| Policy PUE limits and utilisation floor | **Real** - quoted from the official text | benchmark rows P1 to P6 |
+| Policy PUE limits and utilisation floor | **Real** - quoted from the official text | benchmark rows P1 to P3 (P4 to P6 are context from news reports on government sites) |
 | Capex per MW, rent, utilisation, move-in period, construction period | **Real or derived from real** - operator filings, government approvals, public tenders | `config/benchmarks.csv` (31 sourced rows, 4 derived rows) |
 | Plant behaviour of the validation archetype (approach offset, chiller efficiency, proportional overhead) | **Calibrated** to the published PUE of the calibration campuses | `results/validation.json` |
 | Activity durations | **Calibrated** - one scale factor so the CPM finish equals the median public construction period | `results/schedule.json` |
@@ -44,7 +46,7 @@ The feasibility result is not flattering and is reported as computed: at the ben
 
 ### A1. Does the energy model reproduce real PUE?
 
-Before using the model on Chinese cities it was run on 15 Google campuses with real hourly weather from the nearest GHCNh station, quarter by quarter for 2024Q1-2025Q4. Three plant parameters were fitted on 8 campuses using only their first year (32 points); the second year of those campuses and all quarters of 7 other campuses were held out. The split and the objective were written down in `scripts/validate_google.py` before the hold-out sets were scored.
+Before using the model on Chinese cities it was run on 15 Google campuses with real hourly weather from the nearest GHCNh station, quarter by quarter for 2024Q1-2025Q4. Three plant parameters were fitted on 8 campuses using only their first year (32 points); the second year of those campuses and all quarters of 7 other campuses were held out. The split and the objective were written down in `scripts/validate_google.py` before the hold-out sets were scored; the script and the scores entered the repository in the same commit, so its history cannot prove that order.
 
 | Split | Points | Model MAE | Mean error | Worst point | Uncalibrated model MAE | Constant baseline MAE | Same-quarter-last-year MAE |
 |---|---|---|---|---|---|---|---|
@@ -69,7 +71,7 @@ Supporting checks: the wet-bulb solver agrees with NOAA's own derived wet bulb t
 
 ### A2. Hypothetical design (all assumptions)
 
-300 direct-liquid-cooled racks at 40 kW and 1,000 air-cooled racks at 8 kW (12 MW and 8 MW, 8,000 standard racks at the conversion used in the public approvals). Power: two utility feeders, two independent UPS systems each sized for the IT load, generators and chillers with one spare unit. Chilled water 18.0 / 26.0 deg C for the air-cooled halls with tower free cooling; facility water 32.0 / 40.0 deg C for the liquid loop with dry coolers, evaporative assist and trim chillers. The air-rack density follows the public approvals (benchmark rows C1 to C7); the liquid-rack density is my assumption.
+300 direct-liquid-cooled racks at 40 kW and 1,000 air-cooled racks at 8 kW (12 MW and 8 MW, 8,000 standard racks at the conversion used in the public approvals). Power: two utility feeders, two independent UPS systems each sized for the IT load, generators and chillers with one spare unit. Chilled water 18.0 / 26.0 deg C for the air-cooled halls with tower free cooling; facility water 32.0 / 40.0 deg C for the liquid loop with dry coolers, evaporative assist and trim chillers. The air-rack density follows the public approvals (benchmark rows C1, C2, C4, C5 and C7); the liquid-rack density is my assumption.
 
 ### A3. Candidate cities on real weather
 
@@ -85,9 +87,9 @@ Economiser thresholds follow from the design temperatures: the chilled-water loo
 
 ![City comparison](figures/city_pue.png)
 
-Policy check. The limits are quoted from 《数据中心绿色低碳发展专项行动计划》 (发改环资〔2024〕970号, 国家发展改革委 工业和信息化部 国家能源局 国家数据局, dated 2024-07-03, [official attachment](https://www.gov.cn/zhengce/zhengceku/202407/P020240724272072479001.pdf), retrieved 2026-11-15): new large and hyperscale data centre PUE (by end-2025): 1.25; national hub-node data centre project PUE (not above): 1.2. Every candidate passes on paper including the error band. For context, approved design PUE ceilings in the benchmark table range from 1.147 to 1.248, and two operators report fleet operating PUE of 1.23 and 1.24; the modelled design values sit below the operator averages, as a new liquid-cooled design in a cool dry climate should, but they are model outputs, not measurements.
+Policy check. The limits are quoted from 《数据中心绿色低碳发展专项行动计划》 (发改环资〔2024〕970号, 国家发展改革委 工业和信息化部 国家能源局 国家数据局, dated 2024-07-03, [official attachment](https://www.gov.cn/zhengce/zhengceku/202407/P020240724272072479001.pdf), retrieved 2026-11-15): new large and hyperscale data centre PUE (by end-2025): 1.25; national hub-node data centre project PUE (not above): 1.2. Every candidate passes at its full-load design PUE including the error band; part load in the first years is worse (section D). For context, approved design PUE ceilings in the benchmark table range from 1.147 to 1.248, and two operators report fleet operating PUE of 1.23 and 1.24; the modelled design values sit below the operator averages, as a new liquid-cooled design in a cool dry climate should, but they are model outputs, not measurements.
 
-Selection rule (fixed in the script): hub-node cluster (P2), PUE verdict pass incl. hold-out MAE band, lowest breakeven rent. Result: **Zhongwei (Ningxia)**. The ranking is driven by the assumed tariffs and by one rent for all cities; neither is verified per city.
+Selection rule (fixed in the script): hub-node cluster (P2), PUE verdict pass incl. hold-out MAE band, lowest breakeven rent. Result: **Zhongwei (Ningxia)**. The ranking is driven by the assumed tariffs and by one rent for all cities; neither is verified per city. With the selected city's tariff of 0.36 RMB/kWh applied to every hub city, the breakeven rent is 780.9 here and 780.3 RMB per kW-month in Horinger / Hohhot (Inner Mongolia), so the rule would pick the latter.
 
 ### A4. Investment, returns and risk at the selected site
 
@@ -105,7 +107,7 @@ Selection rule (fixed in the script): hub-node cluster (P2), PUE verdict pass in
 | fit out | 6 % | 24.5 | 36.4 | 43.2 |
 | owner and contingency | 5 % | 20.4 | 30.3 | 36.0 |
 
-Result: NPV -12.2 RMB million, IRR 6.7 %, static payback 11.0 years from the start of construction. NPV is zero at a steady utilisation of 76.8 % or a rent of 781 RMB per kW-month (1.2 % above the benchmark). Seeded Monte Carlo (10,000 trials, seed 20261115): P10 -91.4, P50 41.9, P90 186.6 RMB million, probability of a negative NPV 34.8 %. The median is above the base case because the capex benchmark set is skewed towards the low side.
+Result: NPV -12.2 RMB million, IRR 6.7 %, static payback 11.0 years from the start of construction. NPV is zero at a steady utilisation of 76.8 % or a rent of 781 RMB per kW-month (1.2 % above the benchmark). Seeded Monte Carlo (10,000 trials, seed 20261115): P10 -91.4, P50 41.9, P90 186.6 RMB million, probability of a negative NPV 34.8 %. The median is above the base case because two benchmark ranges are skewed in the project's favour, capex towards low values and utilisation towards high ones (first and third rows of the tornado table).
 
 | Tornado input (first / second value) | NPV at first value | NPV at second value | Swing |
 |---|---|---|---|
@@ -132,7 +134,7 @@ Every row was opened and the figure read from the source; derived rows give thei
 | P3 | national target | overall rack utilisation (上架率) not below (by end-2025) | 60 % | [国家发展改革委 工业和信息化部 国家能源局 国家数据局](https://www.gov.cn/zhengce/zhengceku/202407/P020240724272072479001.pdf), 2024-07-03 | utilisation floor check |
 | P4 | hub clusters | 10 national data-centre clusters incl. 韶关/中卫/和林格尔/贵安 | 10 clusters | [中国政府网](https://www.gov.cn/zhengce/2022-02/17/content_5674406.htm), 2022-02-17 | hub-node status of candidate cities |
 | P5 | 韶关集群 (2022 reply) | cluster PUE within | 1.25 ratio | [国家发展改革委网站](https://www.ndrc.gov.cn/xwdt/ztzl/ygadwqjs1/202203/t20220319_1319604.html), 2022-03-19 | context (superseded by P2 for new projects) |
-| P6 | 韶关集群 (2022 reply) | average rack utilisation not below | 65 % | [国家发展改革委网站](https://www.ndrc.gov.cn/xwdt/ztzl/ygadwqjs1/202203/t20220319_1319604.html), 2022-03-19 | utilisation floor check |
+| P6 | 韶关集群 (2022 reply) | average rack utilisation not below | 65 % | [国家发展改革委网站](https://www.ndrc.gov.cn/xwdt/ztzl/ygadwqjs1/202203/t20220319_1319604.html), 2022-03-19 | context (not used in a check) |
 | G1 | GDS Holdings | utilisation of area in service 2023/2024/2025 | 73.9/73.8/75.5 % | [GDS Holdings](https://www.sec.gov/Archives/edgar/data/1526125/000110465926051006/gds-20251231x20f.htm), 2026-04-29 | steady-state utilisation (base 75.5 %) |
 | G2 | GDS Holdings | typical committed move-in period | 12-24 months | [GDS Holdings](https://www.sec.gov/Archives/edgar/data/1526125/000110465926051006/gds-20251231x20f.htm), 2026-04-29 | utilisation ramp (base 18 months) |
 | G3 | GDS Holdings | net floor area in service end-2024 / end-2025 | 613583/668283 sqm | [GDS Holdings](https://www.sec.gov/Archives/edgar/data/1526125/000110465926051006/gds-20251231x20f.htm), 2026-04-29 | input to derived G6 and G7 |
@@ -167,6 +169,8 @@ Every row was opened and the figure read from the source; derived rows give thei
 
 14 rules; 2 rest on verified official text, 12 on the project's own design basis and are labelled as assumptions (the clause text of the national design code could not be opened from an official source, see `docs/sources.md`). The base design passes all rules; the flawed design fails 14. Each rule is also failed on its own by a single-fault variant of the base design (`results/review.json`, tested in `tests/test_review_commissioning.py`). The utilisation floor in the last rule is a national aggregate target that I apply to one project as a planning check; the policy text does not set it per project.
 
+The two single-point-of-failure rules test whether a load is still connected, not whether enough capacity is left. The base design has a capacity gap they do not see: if one generator bus is lost during a utility outage, 7 sets with 14,000 kW remain, less than the 20,000 kW IT load and the 23,687 kW facility peak.
+
 | Rule | Check | Requirement | Base design finding | Base | Flawed design finding | Flawed | Basis |
 |---|---|---|---|---|---|---|---|
 | R01 | Utility supply | >= 2 independent 10 kV feeders | 2 feeder(s) | pass | 1 feeder(s) | fail | assumption (project design basis; GB 50174-2017 clause text not verified) |
@@ -179,15 +183,15 @@ Every row was opened and the figure read from the source; derived rows give thei
 | R08 | PUE vs policy | design PUE + model error band (0.024) <= 1.2 | design PUE 1.132 (+0.024 = 1.155) | pass | design PUE 1.220 (+0.024 = 1.243) | fail | verified: P2 |
 | R09 | Air-cooled rack density | <= 25 kW per air-cooled rack | 8 kW | pass | 30 kW | fail | assumption (limit); benchmark C1-C5 for typical densities |
 | R10 | Liquid rack residual air heat | <= 10 kW per liquid rack | (1 - 0.8) x 40 kW = 8.0 kW | pass | (1 - 0.6) x 40 kW = 16.0 kW | fail | assumption (project design basis; GB 50174-2017 clause text not verified) |
-| R11 | Power path SPOF | no single component whose loss drops IT load | SPOF: none | pass | SPOF: LV_COMMON | fail | assumption (project design basis; GB 50174-2017 clause text not verified) |
-| R12 | Cooling path SPOF | no single component whose loss stops cooling of a hall | SPOF: none | pass | SPOF: CHW_HDR, FW, TCS | fail | assumption (project design basis; GB 50174-2017 clause text not verified) |
+| R11 | Power path SPOF | every IT load stays connected after any single component loss (connection only, capacity not checked) | SPOF: none | pass | SPOF: LV_COMMON | fail | assumption (project design basis; GB 50174-2017 clause text not verified) |
+| R12 | Cooling path SPOF | every hall stays connected to cooling after any single component loss (connection only, capacity not checked) | SPOF: none | pass | SPOF: CHW_HDR, FW, TCS | fail | assumption (project design basis; GB 50174-2017 clause text not verified) |
 | R13 | Thermal ride-through | >= 1.2 x (generator start + chiller restart) | 875 s vs 374 s | pass | 90 s vs 374 s | fail | assumption (project design basis; GB 50174-2017 clause text not verified) |
 | R14 | Planned utilisation | >= national floor 60% | 75.5% | pass | 50.0% | fail | verified: P3 |
 
 ## C. Schedule, ledger and investment control
 
 - **WBS and CPM.** 82 activities and 124 logic links (finish-to-start, start-to-start, lags) across civil, steel, electrical, mechanical, fire, low-voltage, rack installation and five commissioning levels (`config/wbs.csv`). The forward and backward pass is cross-checked against exhaustive path enumeration on random small networks and against an edge-relaxation algorithm on the real network (the test caught a free-float error for start-to-start links, now fixed).
-- **Durations calibrated to public data.** My first-pass durations gave 475 days. The public construction periods are 365 and 691 days in two tenders, 411 days as the midpoint of an operator's stated range and 548 days implied by a municipal notice; their median is 479.4 days, reached with a scale factor of 1.011 on all non-fixed durations.
+- **Durations calibrated to public data.** My first-pass durations gave 475 days. The public construction periods are 365 and 691 days in two tenders, 411 days as the midpoint of an operator's stated range and 548 days implied by a municipal notice; their median is 479.4 days, reached with a scale factor of 1.011 on all non-fixed durations. The target is not robust: leaving out any one of the four moves the median to between 411 and 548 days, and the shortest one is a supervision tender for machine-room modules plus unbuilt earlier-phase work, not clearly a whole new building.
 - **Critical path** (21 activities have zero float; driving chain): M00 > C01 > C02 > C03 > C04 > C05 > S03 > S04 > S05 > C11 > C12 > M12 > M13 > M14 > M15 > X11 > X21 > X31 > X40 > X51.
 - **Schedule risk.** 5,000 seeded trials with three-point durations: P50 499 days, P80 507 days, 28 days of P80 contingency over the baseline. Peak labour 312 workers.
 
@@ -203,7 +207,7 @@ Every row was opened and the figure read from the source; derived rows give thei
 
 - **Commissioning checklist:** 30 items over five levels (factory witness, installation verification, start-up, functional performance, integrated systems test) in `config/commissioning.json`. Level names follow common industry usage; items and pass criteria are my own.
 - **Integrated-systems-test desk check:** 5 scenarios (loss of both utility feeds, generator fails to start, chiller trip, UPS system failure, CDU failure) evaluated on the topology graph and on simple energy balances; the base design passes 5, the flawed design 0. This predicts whether the design can pass; it is not a test record.
-- **Post-evaluation report** in English and Chinese (`reports/`). Its seven headings follow Article fourteen of the National Development and Reform Commission's major-project post-evaluation measures (发改评督规〔2024〕1103号), which was opened and read; the content is my own. Findings: cost 2.1 % over plan and ready for service 39 days late (both synthetic); the same design on 2025 weather gives a full-load PUE of 1.131, so the weather year matters little, while a slow move-in (14.0 % average utilisation in the first year) gives a first-year PUE of 1.327; re-forecast NPV -102.1 RMB million.
+- **Post-evaluation report** in English and Chinese (`reports/`). Its seven headings follow Article fourteen of the National Development and Reform Commission's major-project post-evaluation measures (发改评督规〔2024〕1103号), which was opened and read; the content is my own. Findings: cost 2.1 % over plan and ready for service 39 days late (both synthetic); the same design on 2025 weather gives a full-load PUE of 1.131, so the weather year matters little, while a slow move-in (14.0 % average utilisation in the first year) gives a first-year PUE of 1.327, and even the planned move-in gives 1.223, both above the 1.2 limit; steady state returns to 1.147; re-forecast NPV -102.1 RMB million.
 
 ## Reproduce
 
@@ -214,9 +218,9 @@ python -m venv .venv
 .venv/Scripts/python -m pytest
 ```
 
-To start from the raw data instead, run `scripts/fetch_weather.py` and `scripts/fetch_google_pue.py` first (network needed; hashes are checked against `data/raw_manifest.json`), then `scripts/run_all.py`. Raw files are kept in `data/raw/`, are never executed and are not committed.
+To start from the raw data instead, run `scripts/fetch_weather.py` and `scripts/fetch_google_pue.py` first (network needed). Weather files are checked against the hashes in `data/raw_manifest.json`; the Google page changes its bytes without changing its figures, so its figures are compared with the committed table. A mismatch stops the script and leaves the committed files alone. Then run `scripts/run_all.py`. Raw files are kept in `data/raw/`, are never executed and are not committed.
 
-Tests: 125 offline tests in 11 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. Final run after adding tests aimed at the survivors: 182 of 190 killed with 125 tests; of the 8 remaining survivors, 8 are judged equivalent with a written reason and 0 are unexplained (all listed in `results/mutation.json`).
+Tests: 127 offline tests in 12 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. Final run after adding tests aimed at the survivors: 182 of 190 killed with 127 tests; of the 8 remaining survivors, 8 are judged equivalent with a written reason and 0 are unexplained (all listed in `results/mutation.json`).
 
 ## Limitations
 
@@ -228,6 +232,7 @@ Tests: 125 offline tests in 11 files (network access is blocked by a fixture), i
 - Two of the five Chinese stations report every three hours; intermediate hours are interpolated.
 - The design-review requirements are a project design basis written by me. The clause text of the national data-centre design code was not available from an official source and is not quoted.
 - The ledger, the earned-value figures and the construction outcome in the post-evaluation are synthetic.
+- The cash-flow model starts operation after two full years, later than the calibrated schedule finishes; the two are not linked, and the post-evaluation adds the construction delay to the later date.
 - Financials are pre-tax, in constant prices, with no financing structure and no residual value.
 
 ## 中文摘要
@@ -240,7 +245,7 @@ Tests: 125 offline tests in 11 files (network access is blocked by a fixture), i
 - **方案审查**：14 条规则（含供电与制冷拓扑单点故障搜索），基准方案全部通过，缺陷方案 14 条不通过，每条规则均被证明可以判不合格。
 - **进度与投资**：82 项作业的 WBS 与 CPM，工期按公开工期中位数标定为 479 天，蒙特卡洛 P80 为 507 天；台账为**合成数据**，第 42 周 SPI 0.95、CPI 0.98；中英文周报中的每个数字都由代码对照台账核验。
 - **验收与后评价**：30 项调试清单与 5 个联调场景桌面校核；后评价报告章节结构依据发改评督规〔2024〕1103号第十四条。
-- **工程质量**：125 个离线测试；变异测试结果见正文。各项假设逐条登记在 `config/assumptions.json`。
+- **工程质量**：127 个离线测试；变异测试结果见正文。各项假设逐条登记在 `config/assumptions.json`。
 
 ## Sources and licence
 

@@ -82,6 +82,11 @@ def main() -> int:
         eligible = [k for k, c in cities.items() if c["hub_node"]]
     selected = min(eligible, key=lambda k: cities[k]["breakeven_rent_rmb_kw_month"])
     sel = cities[selected]
+    # the same rule with one tariff everywhere: is the choice made by the weather or by the assumed tariffs?
+    same = {k: finance.breakeven(finance_inputs(a, bm, sel["tariff_rmb_kwh"], cities[k]["pue_curve"]["pue"]),
+                                 "rent_rmb_kw_month", 50.0, 5000.0) for k in eligible}
+    equal_tariff = {"tariff_rmb_kwh": sel["tariff_rmb_kwh"], "breakeven_rent_rmb_kw_month": same,
+                    "selected_city": min(same, key=same.get)}
 
     inp = finance_inputs(a, bm, sel["tariff_rmb_kwh"], sel["pue_curve"]["pue"])
     base = finance.evaluate(inp)
@@ -134,7 +139,7 @@ def main() -> int:
                    "chiller_carnot_eff_calibrated": cool.chiller_carnot_eff},
         "thresholds": energy.thresholds(cool),
         "benchmarks_derived": bm,
-        "cities": cities, "selected_city": selected,
+        "cities": cities, "selected_city": selected, "equal_tariff_check": equal_tariff,
         "selection_rule": "hub-node cluster (P2), PUE verdict pass incl. hold-out MAE band, lowest breakeven rent",
         "selected": {
             "npv_rmb_m": base["npv"], "irr": base["irr"], "payback_years": base["payback_years"],

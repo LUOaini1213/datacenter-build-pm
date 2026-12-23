@@ -41,6 +41,10 @@ def test_selection_rule_holds(results):
     eligible = {k: c for k, c in f["cities"].items() if c["hub_node"] and c["policy_verdict"] == "pass"}
     best = min(eligible, key=lambda k: eligible[k]["breakeven_rent_rmb_kw_month"])
     assert f["selected_city"] == best
+    # README wording depends on this: with one tariff everywhere the rule picks another city
+    eq = f["equal_tariff_check"]
+    assert set(eq["breakeven_rent_rmb_kw_month"]) == set(eligible)
+    assert eq["selected_city"] == min(eq["breakeven_rent_rmb_kw_month"], key=eq["breakeven_rent_rmb_kw_month"].get) != best
     assert f["cities_compared"] == 5 and any("Guangdong" in c["city_en"] for c in f["cities"].values())
 
 
@@ -104,6 +108,9 @@ def test_schedule_results_recompute(root, results):
     mc = cpm.monte_carlo(net, base, s["monte_carlo"]["n"], s["monte_carlo"]["seed"])
     assert mc["p80"] == pytest.approx(s["monte_carlo"]["p80"], abs=1e-3)
     assert 60 <= s["activities"] <= 100
+    d = s["calibration_inputs_days"]
+    loo = [float(np.median([v for q, v in d.items() if q != k])) for k in d]
+    assert s["calibration_leave_one_out_days"] == {"min": pytest.approx(min(loo)), "max": pytest.approx(max(loo))}
 
 
 def test_committed_ledger_and_weekly_reports_agree(root, results):
@@ -140,10 +147,16 @@ def test_posteval_report_matches_results(root, results):
     assert p["schedule"]["variance_days"] == pytest.approx(
         p["schedule"]["actual_days"] - p["schedule"]["plan_days"], abs=1e-4)
     assert p["pue"]["operating_actual_year1"] > p["pue"]["design_plan_year"]
+    # README wording: both first-year values are above the limit, design and steady state are below it
+    assert min(p["pue"]["operating_plan_year1"], p["pue"]["operating_actual_year1"]) > p["pue"]["limit"]
+    assert max(p["pue"]["design_plan_year"], p["pue"]["operating_actual_steady"]) < p["pue"]["limit"]
+    assert p["pue"]["year1_meets_limit"] is False
 
 
 def test_review_results_shape(results):
     r = results["review"]
     assert r["base"]["failed"] == 0 and r["flawed"]["failed"] == r["rules_total"] == 14
     assert r["every_rule_can_fail"] is True
+    bus = r["generator_bus_loss_in_outage"]
+    assert bus["capacity_left_kw"] < bus["it_design_kw"] < bus["facility_peak_kw"] and bus["covers_it_load"] is False
     assert results["commissioning"]["ist_base_passed"] == results["commissioning"]["ist_total"]

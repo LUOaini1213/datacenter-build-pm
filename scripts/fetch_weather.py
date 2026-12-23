@@ -2,7 +2,9 @@
 
 Raw files go to data/raw/ghcnh/ (git-ignored, never executed). Their SHA-256
 hashes are written to data/raw_manifest.json, which is committed. If a file
-already exists its hash is checked against the manifest instead.
+already exists its hash is checked against the manifest instead. On a mismatch
+the committed hash is kept and the script exits 1; to accept a new version of
+a file, delete its manifest entry first.
 
 Usage: python scripts/fetch_weather.py [--verify-only]
 """
@@ -70,6 +72,7 @@ def main(verify_only: bool = False) -> int:
             if old and old["sha256"] != digest:
                 print("HASH MISMATCH", name)
                 bad += 1
+                continue
             manifest["files"][name] = {"url": url, "sha256": digest, "bytes": dest.stat().st_size,
                                        "retrieved": old["retrieved"] if old else time.strftime("%Y-%m-%d")}
             print("ok", name, digest[:12])

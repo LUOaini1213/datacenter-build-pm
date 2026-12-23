@@ -2,6 +2,7 @@
 
   python scripts/mutation_test.py --label first     # record the first run
   python scripts/mutation_test.py --label final     # record the run after adding tests
+  python scripts/mutation_test.py --check           # fail if the final run is older than the code
 
 AST mutants (arithmetic, comparison and boolean operators, numeric constants)
 are generated for MODULES; a seeded sample is run against the full test
@@ -155,12 +156,19 @@ def source_hash() -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--label", choices=["first", "final"], required=True)
+    ap.add_argument("--label", choices=["first", "final"])
+    ap.add_argument("--check", action="store_true")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--workdir", default=None)
     args = ap.parse_args()
     out_path = ROOT / "results" / "mutation.json"
     record = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
+    if args.check:
+        fresh = record.get("final_run", {}).get("source_sha256") == source_hash()
+        print("final mutation run matches the current modules" if fresh else "STALE: modules changed since the final run")
+        return 0 if fresh else 1
+    if args.label is None:
+        ap.error("--label or --check is required")
     if args.label == "first" and "first_run" in record:
         print("first run already recorded; refusing to overwrite")
         return 2

@@ -6,6 +6,7 @@ reports/weekly_report_wk<NN>_{en,zh}.md
 """
 from __future__ import annotations
 
+import statistics
 import sys
 from pathlib import Path
 
@@ -61,6 +62,9 @@ def main() -> int:
                               "duration": float(base_d[j]), "es": float(res["es"][j]), "ef": float(res["ef"][j]),
                               "tf": float(res["tf"][j]), "ff": float(res["ff"][j])} for j in range(len(net.ids))],
     }
+    periods = bm["construction_period_days"]
+    loo = [statistics.median(v for q, v in periods.items() if q != left_out) for left_out in periods]
+    sched["calibration_leave_one_out_days"] = {"min": min(loo), "max": max(loo)}
     dump_json(ROOT / "results" / "schedule.json", sched)
 
     # cost-loaded baseline: capex by system (feasibility base) spread by activity weight

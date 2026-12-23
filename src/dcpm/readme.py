@@ -90,7 +90,9 @@ def build(R: dict) -> str:
     a(table(["Result", "Value", "Source file"], [
         ["Energy model error on held-out Google campuses (mean absolute error of quarterly PUE)",
          f"{n(sh['mae'], 3)} on {sh['n']} campus-quarters at campuses never used for fitting; {n(th['mae'], 3)} on "
-         f"{th['n']} later quarters of the fitted campuses", "`results/validation.json`"],
+         f"{th['n']} later quarters of the fitted campuses. Predicting one constant gives "
+         f"{n(sp['spatial_holdout']['constant_baseline']['mae'], 3)} and "
+         f"{n(sp['temporal_holdout']['constant_baseline']['mae'], 3)}", "`results/validation.json`"],
         [f"Design PUE at the selected site ({city['city_en']}, {F['weather_year']} weather)",
          f"{n(city['design_pue'], 3)} against the national hub-node limit of {city['policy_limit']}",
          "`results/feasibility.json`"],
@@ -109,12 +111,23 @@ def build(R: dict) -> str:
          f"SPI {n(C['status']['spi'], 2)}, CPI {n(C['status']['cpi'], 2)}, EAC {n(C['status']['eac'], 1)} against "
          f"BAC {n(C['bac_rmb_m'], 1)} RMB million", "`results/control.json`"],
         ["Post-evaluation", f"cost {n(P['cost']['variance_pct'], 1)} % and {n(P['schedule']['variance_days'])} days "
-         f"over plan (synthetic); first-year PUE {n(P['pue']['operating_actual_year1'], 3)} against design "
-         f"{n(P['pue']['design_plan_year'], 3)}", "`results/posteval.json`"],
+         f"over plan (synthetic); modelled first-year PUE {n(P['pue']['operating_plan_year1'], 3)} at the planned "
+         f"move-in and {n(P['pue']['operating_actual_year1'], 3)} in a slow move-in stress case, both above the "
+         f"{P['pue']['limit']} limit that the full-load design value {n(P['pue']['design_plan_year'], 3)} meets",
+         "`results/posteval.json`"],
     ]))
     a("")
     a("The feasibility result is not flattering and is reported as computed: at the benchmark rent and the median "
       "benchmark capex the project earns slightly less than the assumed discount rate.")
+    a("")
+    eq = F["equal_tariff_check"]
+    bus = RV["generator_bus_loss_in_outage"]
+    a("Main limits: the energy model beats a constant only narrowly. Electricity tariffs are assumed, one rent "
+      f"is used for every city, and with one tariff everywhere the same rule picks {F['cities'][eq['selected_city']]['city_en']} "
+      f"instead. {RV['rule_basis_counts']['assumption']} of the {RV['rules_total']} review rules are my own assumptions, "
+      "because the national design code could not be opened from an official source. The single-point-of-failure rules "
+      "test connection only: losing a generator bus in a utility outage would leave too little capacity (section B). "
+      "The construction ledger is synthetic.")
     a("")
     a("## What is real, what is calibrated, what is synthetic")
     a("")
@@ -126,7 +139,7 @@ def build(R: dict) -> str:
          "`data/raw_manifest.json` (hash of every raw file), `scripts/fetch_weather.py`"],
         ["Per-campus quarterly PUE used for validation", f"**Real** - {V['points_total']} campus-quarters of PUE published by Google",
          "`data/derived/google_pue_quarterly.csv` (figures only)"],
-        ["Policy PUE limits and utilisation floor", "**Real** - quoted from the official text", "benchmark rows P1 to P6"],
+        ["Policy PUE limits and utilisation floor", "**Real** - quoted from the official text", "benchmark rows P1 to P3 (P4 to P6 are context from news reports on government sites)"],
         ["Capex per MW, rent, utilisation, move-in period, construction period",
          "**Real or derived from real** - operator filings, government approvals, public tenders",
          f"`config/benchmarks.csv` ({B['rows_with_source']} sourced rows, {B['rows_derived']} derived rows)"],
@@ -152,7 +165,8 @@ def build(R: dict) -> str:
       f"from the nearest GHCNh station, quarter by quarter for {V['design']['period']}. Three plant parameters were "
       f"fitted on {cc['calibration']} campuses using only their first year ({cal['n']} points); the second year of "
       f"those campuses and all quarters of {cc['holdout']} other campuses were held out. The split and the objective "
-      "were written down in `scripts/validate_google.py` before the hold-out sets were scored.")
+      "were written down in `scripts/validate_google.py` before the hold-out sets were scored; the script and the "
+      "scores entered the repository in the same commit, so its history cannot prove that order.")
     a("")
     rows = []
     names = {"calibration": "Calibration", "temporal_holdout": "Temporal hold-out", "spatial_holdout": "Spatial hold-out"}
@@ -213,7 +227,7 @@ def build(R: dict) -> str:
       "utility feeders, two independent UPS systems each sized for the IT load, generators and chillers with one "
       f"spare unit. Chilled water {D['chws_c']} / {D['chwr_c']} deg C for the air-cooled halls with tower free "
       f"cooling; facility water {D['fws_c']} / {D['fwr_c']} deg C for the liquid loop with dry coolers, evaporative "
-      "assist and trim chillers. The air-rack density follows the public approvals (benchmark rows C1 to C7); the "
+      "assist and trim chillers. The air-rack density follows the public approvals (benchmark rows C1, C2, C4, C5 and C7); the "
       "liquid-rack density is my assumption.")
     a("")
     a("### A3. Candidate cities on real weather")
@@ -246,7 +260,8 @@ def build(R: dict) -> str:
     a(f"Policy check. The limits are quoted from 《数据中心绿色低碳发展专项行动计划》 ({doc_no}, "
       f"{p1['issuer']}, dated {p1['published']}, [official attachment]({p1['url']}), retrieved {p1['retrieved']}): "
       f"{p1['metric']}: {p1['value']}; {p2['metric']}: {p2['value']}. Every "
-      "candidate passes on paper including the error band. "
+      "candidate passes at its full-load design PUE including the error band; part load in the first years is worse "
+      "(section D). "
       f"For context, approved design PUE ceilings in the benchmark table range from "
       f"{min(bd['design_pue_approvals'].values())} to {max(bd['design_pue_approvals'].values())}, and two operators "
       f"report fleet operating PUE of {bd['operating_pue_reports']['G9']} and {bd['operating_pue_reports']['V6']}; the "
@@ -254,7 +269,11 @@ def build(R: dict) -> str:
       "but they are model outputs, not measurements.")
     a("")
     a(f"Selection rule (fixed in the script): {F['selection_rule']}. Result: **{city['city_en']}**. The ranking is "
-      "driven by the assumed tariffs and by one rent for all cities; neither is verified per city.")
+      "driven by the assumed tariffs and by one rent for all cities; neither is verified per city. With the selected "
+      f"city's tariff of {n(eq['tariff_rmb_kwh'], 2)} RMB/kWh applied to every hub city, the breakeven rent is "
+      f"{n(eq['breakeven_rent_rmb_kw_month'][sel_key], 1)} here and "
+      f"{n(eq['breakeven_rent_rmb_kw_month'][eq['selected_city']], 1)} RMB per kW-month in "
+      f"{F['cities'][eq['selected_city']]['city_en']}, so the rule would pick the latter.")
     a("")
     a("### A4. Investment, returns and risk at the selected site")
     a("")
@@ -276,8 +295,9 @@ def build(R: dict) -> str:
       f"{pc(sel['breakeven_utilisation'])} or a rent of {n(sel['breakeven_rent_rmb_kw_month'])} RMB per kW-month "
       f"({n(sel['rent_gap_pct'], 1)} % above the benchmark). Seeded Monte Carlo ({n(mc['n'])} trials, seed "
       f"{mc['seed']}): P10 {n(mc['npv_p10'], 1)}, P50 {n(mc['npv_p50'], 1)}, P90 {n(mc['npv_p90'], 1)} RMB million, "
-      f"probability of a negative NPV {pc(mc['prob_npv_negative'])}. The median is above the base case because the "
-      "capex benchmark set is skewed towards the low side.")
+      f"probability of a negative NPV {pc(mc['prob_npv_negative'])}. The median is above the base case because "
+      "two benchmark ranges are skewed in the project's favour, capex towards low values and utilisation towards high "
+      "ones (first and third rows of the tornado table).")
     a("")
     a(table(["Tornado input (first / second value)", "NPV at first value", "NPV at second value", "Swing"],
             [[r["label"], n(r["npv_low"], 1), n(r["npv_high"], 1), n(r["swing"], 1)] for r in sel["tornado"]]))
@@ -306,6 +326,11 @@ def build(R: dict) -> str:
       "floor in the last rule is a national aggregate target that I apply to one project as a planning check; "
       "the policy text does not set it per project.")
     a("")
+    a("The two single-point-of-failure rules test whether a load is still connected, not whether enough capacity is "
+      f"left. The base design has a capacity gap they do not see: if one generator bus is lost during a utility outage, "
+      f"{bus['sets_left']} sets with {n(bus['capacity_left_kw'])} kW remain, less than the {n(bus['it_design_kw'])} kW IT "
+      f"load and the {n(bus['facility_peak_kw'])} kW facility peak.")
+    a("")
     fl = {r["rule"]: r for r in RV["flawed"]["records"]}
     rows = [[r["rule"], r["title"], r["requirement"], r["finding"], r["result"], fl[r["rule"]]["finding"],
              fl[r["rule"]]["result"], r["basis"]] for r in RV["base"]["records"]]
@@ -324,7 +349,10 @@ def build(R: dict) -> str:
       f"public construction periods are {n(ci['T2'])} and {n(ci['T1'])} days in two tenders, {n(ci['V5_midpoint'])} "
       f"days as the midpoint of an operator's stated range and {n(ci['C6_operate_minus_start'])} days implied by a "
       f"municipal notice; their median is {n(S['calibration_target_days'], 1)} days, reached with a scale factor of "
-      f"{n(S['duration_scale'], 3)} on all non-fixed durations.")
+      f"{n(S['duration_scale'], 3)} on all non-fixed durations. The target is not robust: leaving out any one of the "
+      f"four moves the median to between {n(S['calibration_leave_one_out_days']['min'])} and "
+      f"{n(S['calibration_leave_one_out_days']['max'])} days, and the shortest one is a supervision tender for "
+      "machine-room modules plus unbuilt earlier-phase work, not clearly a whole new building.")
     a(f"- **Critical path** ({S['critical_activities']} activities have zero float; driving chain): "
       f"{' > '.join(S['critical_path'])}.")
     smc = S["monte_carlo"]
@@ -365,7 +393,8 @@ def build(R: dict) -> str:
       f"late (both synthetic); the same design on {P['actual_weather_year']} weather gives a full-load PUE of "
       f"{n(pu['full_load_actual_year'], 3)}, so the weather year matters little, while a slow move-in "
       f"({pc(ut['actual_ramp'][0])} average utilisation in the first year) gives a first-year PUE of "
-      f"{n(pu['operating_actual_year1'], 3)}; re-forecast NPV {n(P['npv']['actual_rmb_m'], 1)} RMB million.")
+      f"{n(pu['operating_actual_year1'], 3)}, and even the planned move-in gives {n(pu['operating_plan_year1'], 3)}, "
+      f"both above the {pu['limit']} limit; steady state returns to {n(pu['operating_actual_steady'], 3)}; re-forecast NPV {n(P['npv']['actual_rmb_m'], 1)} RMB million.")
     a("")
     a("## Reproduce")
     a("")
@@ -377,7 +406,9 @@ def build(R: dict) -> str:
     a("```")
     a("")
     a("To start from the raw data instead, run `scripts/fetch_weather.py` and `scripts/fetch_google_pue.py` first "
-      "(network needed; hashes are checked against `data/raw_manifest.json`), then `scripts/run_all.py`. Raw files are "
+      "(network needed). Weather files are checked against the hashes in `data/raw_manifest.json`; the Google page changes "
+      "its bytes without changing its figures, so its figures are compared with the committed table. A mismatch stops "
+      "the script and leaves the committed files alone. Then run `scripts/run_all.py`. Raw files are "
       "kept in `data/raw/`, are never executed and are not committed.")
     a("")
     a(f"Tests: {M['tests_collected']} offline tests in {M['test_files']} files (network access is blocked by a "
@@ -401,6 +432,8 @@ def build(R: dict) -> str:
         "The design-review requirements are a project design basis written by me. The clause text of the national "
         "data-centre design code was not available from an official source and is not quoted.",
         "The ledger, the earned-value figures and the construction outcome in the post-evaluation are synthetic.",
+        "The cash-flow model starts operation after two full years, later than the calibrated schedule finishes; the two "
+        "are not linked, and the post-evaluation adds the construction delay to the later date.",
         "Financials are pre-tax, in constant prices, with no financing structure and no residual value.",
     ):
         a(f"- {line}")

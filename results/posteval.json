@@ -90,10 +90,12 @@
   "weather_effect": -0.000773,
   "load_effect_year1_plan": 0.091235,
   "operating_plan": 1.144493,
+  "operating_plan_year1": 1.223089,
   "operating_actual_year1": 1.326813,
   "operating_actual_steady": 1.146509,
   "limit": 1.2,
-  "steady_meets_limit": true
+  "steady_meets_limit": true,
+  "year1_meets_limit": false
  },
  "utilisation": {
   "plan_ramp": [
@@ -199,6 +201,9 @@
   "irr_actual": "4.4",
   "pue_verdict": "meets",
   "pue_verdict_zh": "满足",
+  "pue_op_y1_plan": "1.223",
+  "pue_y1_verdict": "exceeds",
+  "pue_y1_verdict_zh": "超出",
   "rules_passed": "14",
   "rules_total": "14",
   "ist_passed": "5",
@@ -215,14 +220,14 @@
    "mismatched_facts": [],
    "facts_not_in_text": [],
    "stray_numbers": [],
-   "facts_checked": 54
+   "facts_checked": 56
   },
   "zh": {
    "ok": true,
    "mismatched_facts": [],
    "facts_not_in_text": [],
    "stray_numbers": [],
-   "facts_checked": 54
+   "facts_checked": 56
   }
  }
 }

@@ -493,6 +493,16 @@
   }
  },
  "selected_city": "zhongwei",
+ "equal_tariff_check": {
+  "tariff_rmb_kwh": 0.36,
+  "breakeven_rent_rmb_kw_month": {
+   "zhongwei": 780.884437,
+   "horinger": 780.325437,
+   "guian": 783.809718,
+   "shaoguan": 787.914994
+  },
+  "selected_city": "horinger"
+ },
  "selection_rule": "hub-node cluster (P2), PUE verdict pass incl. hold-out MAE band, lowest breakeven rent",
  "selected": {
   "npv_rmb_m": -12.175435,
