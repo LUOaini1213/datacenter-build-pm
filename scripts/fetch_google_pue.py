@@ -1,6 +1,10 @@
 """Download Google's data-centre efficiency page, record its SHA-256 and keep
 only the per-campus PUE figures in data/derived/google_pue_quarterly.csv.
-The page itself stays in data/raw/google/ (git-ignored)."""
+The page itself stays in data/raw/google/ (git-ignored).
+
+The page bytes change without a change of the figures, so the figures are what
+is compared with the committed table. If they differ, nothing is overwritten
+and the script exits 1; run it with --accept-new to replace the committed table."""
 from __future__ import annotations
 
 import hashlib
@@ -12,12 +16,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from dcpm.google_pue import parse_efficiency_html, write_csv  # noqa: E402
+from dcpm.google_pue import load_quarterly, parse_efficiency_html, write_csv  # noqa: E402
 
 URL = "https://datacenters.google/efficiency/"
 
 
-def main() -> int:
+def main(accept_new: bool = False) -> int:
     raw_dir = ROOT / "data" / "raw" / "google"
     raw_dir.mkdir(parents=True, exist_ok=True)
     dest = raw_dir / "efficiency.html"
@@ -28,7 +32,18 @@ def main() -> int:
     data = dest.read_bytes()
     digest = hashlib.sha256(data).hexdigest()
     rows = parse_efficiency_html(data.decode("utf-8", "replace"))
-    write_csv(rows, ROOT / "data" / "derived" / "google_pue_quarterly.csv")
+    table = ROOT / "data" / "derived" / "google_pue_quarterly.csv"
+    if table.exists() and not accept_new:
+        old_rows = load_quarterly(table)
+        new_rows = {(r["campus"], r["year"], r["quarter"]): float(r["quarterly_pue"]) for r in rows if r["quarterly_pue"]}
+        changed = sorted(k for k in set(old_rows) | set(new_rows) if old_rows.get(k) != new_rows.get(k))
+        if changed:
+            print(f"FIGURES DIFFER from the committed table in {len(changed)} places, first: {changed[0]}; "
+                  "nothing written (use --accept-new to replace it)")
+            return 1
+        print("rows", len(rows), "sha256", digest, "- figures identical to the committed table, nothing written")
+        return 0
+    write_csv(rows, table)
     manifest_path = ROOT / "data" / "raw_manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     old = manifest.get("google_efficiency_page", {})
@@ -43,4 +58,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main("--accept-new" in sys.argv))

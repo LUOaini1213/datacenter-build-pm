@@ -20,10 +20,10 @@ The site was selected inside a national hub-node cluster with a design PUE of 1.
 - Utilisation: planned year-one average 25.2 %, steady 75.5 %; stress case 14.0 % and 70.1 % (move-in 24 months, start delayed 1.3 months).
 
 ## Five. Benefits and effects
-Re-forecast NPV -102.1 RMB million (planned -12.2); IRR 4.4 % (planned 6.7 %). Steady-state operating PUE 1.147 meets the 1.2 policy limit.
+Re-forecast NPV -102.1 RMB million (planned -12.2); IRR 4.4 % (planned 6.7 %). Steady-state operating PUE 1.147 meets the 1.2 policy limit. First-year operating PUE exceeds it because of part load: 1.223 at the planned move-in and 1.327 in the stress case.
 
 ## Six. Objectives, capability and sustainability
-Design review: 14 of 14 rules passed. IST desk check: 5 of 5 scenarios passed, so the full 20 MW is deliverable on paper. The utilisation stress case is above the national utilisation floor of 60 %.
+Design review: 14 of 14 rules passed. IST desk check: 5 of 5 scenarios passed for 20 MW of IT load. These desk checks cover connection and the loss of one unit; they do not cover the loss of a whole generator bus during a utility outage. The utilisation stress case is above the national utilisation floor of 60 %.
 
 ## Seven. Conclusions and recommendations
 - Cost: the overrun concentrates in bms_low_voltage; hold the contingency against that account in the next phase.

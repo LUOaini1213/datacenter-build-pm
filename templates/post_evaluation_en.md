@@ -20,10 +20,10 @@ The site was selected inside a national hub-node cluster with a design PUE of {p
 - Utilisation: planned year-one average {util_plan_y1} %, steady {util_plan_steady} %; stress case {util_act_y1} % and {util_act_steady} % (move-in {movein_act} months, start delayed {delay_months} months).
 
 ## Five. Benefits and effects
-Re-forecast NPV {npv_actual} RMB million (planned {npv_plan}); IRR {irr_actual} % (planned {irr_plan} %). Steady-state operating PUE {pue_op_steady} {pue_verdict} the {pue_limit} policy limit.
+Re-forecast NPV {npv_actual} RMB million (planned {npv_plan}); IRR {irr_actual} % (planned {irr_plan} %). Steady-state operating PUE {pue_op_steady} {pue_verdict} the {pue_limit} policy limit. First-year operating PUE {pue_y1_verdict} it because of part load: {pue_op_y1_plan} at the planned move-in and {pue_op_y1} in the stress case.
 
 ## Six. Objectives, capability and sustainability
-Design review: {rules_passed} of {rules_total} rules passed. IST desk check: {ist_passed} of {ist_total} scenarios passed, so the full {it_mw} MW is deliverable on paper. The utilisation stress case is {util_vs_floor} the national utilisation floor of {util_floor} %.
+Design review: {rules_passed} of {rules_total} rules passed. IST desk check: {ist_passed} of {ist_total} scenarios passed for {it_mw} MW of IT load. These desk checks cover connection and the loss of one unit; they do not cover the loss of a whole generator bus during a utility outage. The utilisation stress case is {util_vs_floor} the national utilisation floor of {util_floor} %.
 
 ## Seven. Conclusions and recommendations
 - Cost: the overrun concentrates in {worst_account}; hold the contingency against that account in the next phase.

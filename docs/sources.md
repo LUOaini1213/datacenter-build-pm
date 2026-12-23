@@ -70,7 +70,10 @@ Caveats on these figures:
 - **Utilisation is measured differently**: by area (GDS), by MW (VNET wholesale), by cabinets (润泽, and only for
   "mature" data centres without a definition of mature).
 - **PUE in approvals is a ceiling in the energy-review opinion** ("不高于"), not a measurement.
-- **Construction periods are planned**, from tender notices or an operator's general statement.
+- **Construction periods are planned**, from tender notices or an operator's general statement. T2 (365 days) is a
+  supervision tender whose stated scope is the installation of 16 machine-room modules with their equipment plus
+  approved but unbuilt phase-one work; the notice also lists main structure, so it is unclear how much is new building.
+  Without T2 the median is 548 days instead of 479.
 - "Standard rack" in the Guangdong opinions converts at 2.5 kW (my arithmetic from the stated rack counts; the
   opinions do not state the factor); the Shanghai guideline defines a standard rack as 6 kW.
 

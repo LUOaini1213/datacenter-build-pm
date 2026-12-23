@@ -41,7 +41,8 @@ for them.
 - Fitted: approach offset (grid -12 to 6 K, step 0.25), chiller efficiency eta (grid 0.30 to 0.80, step 0.025),
   proportional overhead (closed form: mean residual). Objective: RMSE on the calibration set.
 - Calibration: 8 campuses x 2024. Temporal hold-out: same campuses x 2025. Spatial hold-out: 7 other campuses,
-  all quarters. The campus assignment is in `config/stations.json` and was fixed before scoring.
+  all quarters. The campus assignment is in `config/stations.json` and was fixed before scoring (the git history adds
+  the assignment and the scores in one commit, so it does not prove the order).
 - Baselines: uncalibrated model (offset 0, eta 0.55, overhead 0.03), a constant equal to the calibration mean,
   and (temporal only) the same quarter one year earlier.
 - An exploratory extra term (fan power rising with dry bulb) was tried on the calibration set only, improved
@@ -64,7 +65,9 @@ limit, then lowest breakeven rent.
 
 Fourteen rules. Peak loads are evaluated at 100 % IT load and the 99.6th percentile dry bulb and wet bulb of the
 feasibility weather year. The topology check removes each component in turn and tests whether every load is still
-reachable from a live source, with utility available and in a utility outage. The flawed design applies one
+reachable from a live source, with utility available and in a utility outage. It does not check remaining capacity:
+the loss of one generator bus in an outage leaves half of the sets (`generator_bus_loss_in_outage` in
+`results/review.json`). The flawed design applies one
 fault per rule; single-fault variants show each rule failing on its own (lowering the liquid capture ratio also
 raises air-side heat and fails the chiller rule - recorded as a coupled failure).
 

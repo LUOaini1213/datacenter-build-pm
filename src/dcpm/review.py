@@ -91,13 +91,13 @@ def rules(d: dict, ctx: dict, policy: dict) -> list[dict]:
                     resid <= d["residual_air_limit_kw"], "air system per rack position", a))
     pe = topology.power_edges(d["power_topology"], d["generator_count"])
     ps = topology.single_points_of_failure(pe, topology.power_states(d["generator_count"]), {"IT_AIR", "IT_LIQ"})
-    out.append(_rec("R11", "Power path SPOF", "no single component whose loss drops IT load",
+    out.append(_rec("R11", "Power path SPOF", "every IT load stays connected after any single component loss (connection only, capacity not checked)",
                     f"SPOF: {', '.join(sorted(ps)) if ps else 'none'}", not ps,
                     "checked with utility available and in utility outage", a))
     ce = topology.cooling_edges(d["cooling_topology"], d["chiller_count"], d["dry_cooler_count"], d["cdu_count"])
     cs = topology.single_points_of_failure(ce, topology.cooling_states(d["chiller_count"], d["dry_cooler_count"]),
                                            {"HALL_AIR", "HALL_LIQ"})
-    out.append(_rec("R12", "Cooling path SPOF", "no single component whose loss stops cooling of a hall",
+    out.append(_rec("R12", "Cooling path SPOF", "every hall stays connected to cooling after any single component loss (connection only, capacity not checked)",
                     f"SPOF: {', '.join(sorted(cs)) if cs else 'none'}", not cs, "headers, loops, CDUs", a))
     ride = ride_through_s(d, ctx["peak_air_heat_kw"])
     need = d["ride_through_margin"] * (d["generator_start_s"] + d["chiller_restart_s"])

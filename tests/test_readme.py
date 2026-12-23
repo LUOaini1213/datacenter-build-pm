@@ -127,7 +127,7 @@ def test_meta_test_count_is_current(request, results):
 
 
 def test_no_local_paths_or_private_names(root):
-    pattern = re.compile(r"[A-Za-z]:\\\\?Users|/c/Users|/home/[a-z]+/|@(gmail|qq|outlook|163)\.", re.I)
+    pattern = re.compile(r"[A-Za-z]:[\\/]{1,2}Users|/c/Users|/home/[a-z]+/|@(gmail|qq|outlook|163)\.", re.I)
     skip = {".git", ".venv", ".mutants", "raw", "__pycache__", "figures"}
     hits = []
     for folder, dirs, files in os.walk(root):

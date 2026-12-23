@@ -7,6 +7,13 @@
   "band": 0.023559,
   "utilisation_floor": 0.6
  },
+ "generator_bus_loss_in_outage": {
+  "sets_left": 7,
+  "capacity_left_kw": 14000,
+  "facility_peak_kw": 23687.498479,
+  "it_design_kw": 20000,
+  "covers_it_load": false
+ },
  "design_point": {
   "tdb_c": 34.6,
   "twb_c": 21.969901
@@ -162,7 +169,7 @@
    {
     "rule": "R11",
     "title": "Power path SPOF",
-    "requirement": "no single component whose loss drops IT load",
+    "requirement": "every IT load stays connected after any single component loss (connection only, capacity not checked)",
     "finding": "SPOF: none",
     "result": "pass",
     "comment": "checked with utility available and in utility outage",
@@ -171,7 +178,7 @@
    {
     "rule": "R12",
     "title": "Cooling path SPOF",
-    "requirement": "no single component whose loss stops cooling of a hall",
+    "requirement": "every hall stays connected to cooling after any single component loss (connection only, capacity not checked)",
     "finding": "SPOF: none",
     "result": "pass",
     "comment": "headers, loops, CDUs",
@@ -349,7 +356,7 @@
    {
     "rule": "R11",
     "title": "Power path SPOF",
-    "requirement": "no single component whose loss drops IT load",
+    "requirement": "every IT load stays connected after any single component loss (connection only, capacity not checked)",
     "finding": "SPOF: LV_COMMON",
     "result": "fail",
     "comment": "checked with utility available and in utility outage",
@@ -358,7 +365,7 @@
    {
     "rule": "R12",
     "title": "Cooling path SPOF",
-    "requirement": "no single component whose loss stops cooling of a hall",
+    "requirement": "every hall stays connected to cooling after any single component loss (connection only, capacity not checked)",
     "finding": "SPOF: CHW_HDR, FW, TCS",
     "result": "fail",
     "comment": "headers, loops, CDUs",

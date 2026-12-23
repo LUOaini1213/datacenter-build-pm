@@ -20,10 +20,10 @@
 - 上架率：计划首年平均 {util_plan_y1}%、稳定期 {util_plan_steady}%；压力情景 {util_act_y1}% 与 {util_act_steady}%（入驻期 {movein_act} 个月，开始时间推迟 {delay_months} 个月）。
 
 ## 五、项目效益效果评价
-重新测算净现值 {npv_actual} 百万元（计划 {npv_plan}）；内部收益率 {irr_actual}%（计划 {irr_plan}%）。稳定期运行 PUE {pue_op_steady}，{pue_verdict_zh}政策限值 {pue_limit}。
+重新测算净现值 {npv_actual} 百万元（计划 {npv_plan}）；内部收益率 {irr_actual}%（计划 {irr_plan}%）。稳定期运行 PUE {pue_op_steady}，{pue_verdict_zh}政策限值 {pue_limit}。运营首年因负载率低，运行 PUE {pue_y1_verdict_zh}该限值：计划入驻情景 {pue_op_y1_plan}，压力情景 {pue_op_y1}。
 
 ## 六、项目目标及可持续性评价
-设计审查 {rules_total} 条规则通过 {rules_passed} 条；联调（IST）桌面校核 {ist_total} 个场景通过 {ist_passed} 个，按图纸可交付全部 {it_mw} MW。压力情景上架率{util_vs_floor_zh}全国上架率下限 {util_floor}%。
+设计审查 {rules_total} 条规则通过 {rules_passed} 条；联调（IST）桌面校核 {ist_total} 个场景通过 {ist_passed} 个（IT 负荷 {it_mw} MW）。以上桌面校核只覆盖连通性与单台设备退出，不覆盖市电中断时整段发电机母线退出的情况。压力情景上架率{util_vs_floor_zh}全国上架率下限 {util_floor}%。
 
 ## 七、项目后评价结论及意见建议
 （一）投资：超支集中在 {worst_account_zh}，下一期应针对该科目预留预备费。
