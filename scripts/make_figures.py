@@ -119,6 +119,39 @@ def schedule(sch):
     save(fig, "schedule.png")
 
 
+def change_gantt(c):
+    """Bars before and after the largest simulated event; activities finished well before it are left out."""
+    f = c["full_analysis"][0]
+    day = next(e["day"] for e in c["events"] if e["id"] == f["id"])
+    bars = sorted((b for b in f["bars"] if b["after"][1] > max(day, b["after"][0])), key=lambda b: (b["after"][0], b["after"][1]))
+    fig, ax = plt.subplots(figsize=(9.0, 5.6))
+    for k, b in enumerate(bars):
+        if b["before"]:
+            ax.barh(k + 0.19, b["before"][1] - b["before"][0], left=b["before"][0], height=0.3, color="#b8c0cc")
+        ax.barh(k - 0.19 if b["before"] else k, b["after"][1] - b["after"][0], left=b["after"][0], height=0.3,
+                color=ORANGE if b["step"] else BLUE)
+        if b["critical_after"]:
+            ax.text(b["after"][1] + 3, k - 0.19 if b["before"] else k, "critical", va="center", fontsize=7, color="#4a5568",
+                    bbox={"facecolor": "white", "edgecolor": "none", "pad": 0.6})
+    ax.axvline(day, c="k", lw=0.8, ls=":")
+    ax.text(day + 3, -0.9, f"event, day {day}", fontsize=8, va="center")
+    ax.axvline(f["finish_before_days"], c="#718096", lw=0.8)
+    ax.axvline(f["finish_after_days"], c=BLUE, lw=0.8)
+    ax.text(f["finish_before_days"] - 3, -0.9, f["finish_before_date"], fontsize=8, ha="right", va="center")
+    ax.text(f["finish_after_days"] + 3, -0.9, f"{f['finish_after_date']}\n+{f['days_added']:.1f} days", fontsize=8, va="center")
+    ax.set_yticks(range(len(bars)))
+    ax.set_yticklabels([f"{b['id']}  {b['name']}" for b in bars], fontsize=8)
+    ax.set_ylim(len(bars), -1.6)
+    ax.set_xlim(day - 45, f["finish_after_days"] + 62)
+    ax.set_xlabel("Day from start (day 0 = " + c["start_date"] + ")")
+    ax.set_title(f"{f['id']} {f['title']} (SIMULATED)", fontsize=11)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=x) for x in ("#b8c0cc", BLUE, ORANGE)]
+    ax.legend(handles, ["plan before", "plan after the event", "steps the event adds"], fontsize=8, loc="lower left")
+    ax.grid(axis="x", alpha=0.3)
+    ax.set_axisbelow(True)
+    save(fig, "change_gantt.png")
+
+
 def main() -> int:
     FIG.mkdir(exist_ok=True)
     validation(load_json(ROOT / "results" / "validation.json"))
@@ -127,6 +160,7 @@ def main() -> int:
     tornado(f)
     s_curve(load_json(ROOT / "results" / "control.json"))
     schedule(load_json(ROOT / "results" / "schedule.json"))
+    change_gantt(load_json(ROOT / "results" / "change_impact.json"))
     print("figures written:", sorted(p.name for p in FIG.glob("*.png")))
     return 0
 

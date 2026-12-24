@@ -24,6 +24,13 @@ jobs:
         # the tests recompute some values only; this step covers calibration, Monte Carlo, tornado and breakevens
         run: |
           python scripts/run_all.py --from-derived
-          git diff --stat --exit-code -- README.md results ledger reports data config
+          git diff --stat --exit-code -- README.md results ledger reports data config change_control/baseline.xml
       - name: Mutation report is not older than the code
-        run: python scripts/mutation_test.py --check
+        run: |
+          python scripts/mutation_test.py --check
+          python tools/mutation_check.py --check
+          # the step above rebuilt the workbook: compare it cell by cell, then check the record of the committed file
+          cp change_control/change_impact.xlsx "$RUNNER_TEMP/rebuilt.xlsx"
+          git checkout -- change_control/change_impact.xlsx
+          python tools/check_workbook.py --same "$RUNNER_TEMP/rebuilt.xlsx"
+          python tools/check_workbook.py --check

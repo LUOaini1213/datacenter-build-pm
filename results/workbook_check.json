@@ -1,0 +1,21 @@
+{
+ "program": "WPS Spreadsheets",
+ "formulas": 5886,
+ "different_from_python": 0,
+ "changed_input": {
+  "step": "CE-07.2",
+  "cell": "Event steps!E15",
+  "from_days": 105,
+  "to_days": 85,
+  "formulas": 5886,
+  "different_from_python": 0
+ },
+ "changed_notice": {
+  "cell": "Assumptions!B7",
+  "from_days": 14,
+  "to_days": 30,
+  "formulas": 5886,
+  "different_from_python": 0
+ },
+ "content_sha256": "c2b1f81b2e2d59a572499df3bc463e2fa157145ff0e4cd35249b12bbd9c06efb"
+}

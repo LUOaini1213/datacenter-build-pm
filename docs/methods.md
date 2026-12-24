@@ -85,6 +85,10 @@ raises air-side heat and fails the chiller rule - recorded as a coupled failure)
 - Report check: facts are computed with pandas and again with the csv module; the rendered text must contain
   every fact and no other digits.
 
+- Change matrix, full analysis of three events and recovery measures (`change_impact.py`): see
+  [design-change-impact.md](design-change-impact.md). `msproject.py` writes the plan as Microsoft Project XML on a
+  seven-day, eight-hour calendar, durations rounded to whole minutes. `workbook.py` writes the workbook with live formulas.
+
 ## 7. Post-evaluation (`scripts/run_posteval.py`)
 
 Plan = feasibility base case and baseline schedule. "Actual" cost and duration = synthetic ledger at completion.
@@ -99,3 +103,6 @@ must pass and a control mutant (project NPV with its sign flipped) must be kille
 The first run is recorded before any test is written against its survivors; the final run uses the same mutants.
 Survivors judged equivalent are listed with a reason in `config/mutation_equivalent.json`; they stay in the
 counts and are reported separately.
+
+The change-impact modules came later and are not in that sample. They have their own check: `tools/mutation_check.py`
+plants a fixed list of faults, each chosen to break one rule of the design note, and requires a failing test for each.

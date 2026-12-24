@@ -1,0 +1,2193 @@
+{
+ "simulated": true,
+ "method": {
+  "name": "impacted as-planned analysis",
+  "reference": "Society of Construction Law, Delay and Disruption Protocol, 2nd edition, part B, paragraph 11.6(a)",
+  "url": "https://www.scl.org.uk/resources/delay-disruption-protocol",
+  "read_on": "2026-12-24"
+ },
+ "start_date": "2027-03-01",
+ "duration_scale": 1.01058,
+ "events": [
+  {
+   "id": "CE-01",
+   "day": 30,
+   "type": "site delay",
+   "title": "Generator yard handed over late",
+   "cause": "Stored materials and a temporary fence are still in the yard",
+   "responsible": "Owner",
+   "ledger_ref": null,
+   "cost_level": "low",
+   "affected": [
+    "C08"
+   ],
+   "extra_work_days": 110.0,
+   "links": [
+    {
+     "step": "CE-01.1",
+     "held": "C08",
+     "float_of": "C08",
+     "released_before": 100.8993,
+     "released_after": 140.0,
+     "latest_start": 317.6979,
+     "slip": 39.1007,
+     "float_before": 216.7986,
+     "float_used": 39.1007,
+     "float_left": 177.6979,
+     "completion_days": 0.0
+    }
+   ],
+   "float_of": "C08",
+   "float_before": 216.7986,
+   "float_used": 39.1007,
+   "float_left": 177.6979,
+   "completion_days": 0.0,
+   "formula_days": 0.0,
+   "rule_of_thumb_days": 0.0,
+   "finish_after": 479.3907,
+   "date": "2027-03-31",
+   "finish_after_date": "2028-06-22"
+  },
+  {
+   "id": "CE-02",
+   "day": 60,
+   "type": "site delay",
+   "title": "Heavy rain floods the piling platform",
+   "cause": "Rain above the allowance in the plan; piling rigs stand idle",
+   "responsible": "Neither party (weather)",
+   "ledger_ref": null,
+   "cost_level": "medium",
+   "affected": [
+    "C03",
+    "C04"
+   ],
+   "extra_work_days": 9.0,
+   "links": [
+    {
+     "step": "CE-02.1",
+     "held": "C04",
+     "float_of": "C03",
+     "released_before": 96.0051,
+     "released_after": 105.0051,
+     "latest_start": 96.0051,
+     "slip": 9.0,
+     "float_before": 0.0,
+     "float_used": 0.0,
+     "float_left": 0.0,
+     "completion_days": 9.0
+    }
+   ],
+   "float_of": "C03",
+   "float_before": 0.0,
+   "float_used": 0.0,
+   "float_left": 0.0,
+   "completion_days": 9.0,
+   "formula_days": 9.0,
+   "rule_of_thumb_days": 9.0,
+   "finish_after": 488.3907,
+   "date": "2027-04-30",
+   "finish_after_date": "2028-07-01"
+  },
+  {
+   "id": "CE-03",
+   "day": 85,
+   "type": "supply delay",
+   "title": "Steel connection plates rejected at inspection",
+   "cause": "Mill certificates do not match the plates delivered",
+   "responsible": "Contractor (steel supplier)",
+   "ledger_ref": "ISS-0006",
+   "cost_level": "low",
+   "affected": [
+    "S03"
+   ],
+   "extra_work_days": 40.0,
+   "links": [
+    {
+     "step": "CE-03.1",
+     "held": "S03",
+     "float_of": "S03",
+     "released_before": 166.7457,
+     "released_after": 125.0,
+     "latest_start": 166.7457,
+     "slip": 0.0,
+     "float_before": 0.0,
+     "float_used": 0.0,
+     "float_left": 0.0,
+     "completion_days": 0.0
+    }
+   ],
+   "float_of": "S03",
+   "float_before": 0.0,
+   "float_used": 0.0,
+   "float_left": 0.0,
+   "completion_days": 0.0,
+   "formula_days": 0.0,
+   "rule_of_thumb_days": 40.0,
+   "finish_after": 479.3907,
+   "date": "2027-05-25",
+   "finish_after_date": "2028-06-22"
+  },
+  {
+   "id": "CE-04",
+   "day": 113,
+   "type": "design change",
+   "title": "Pile caps clash with a duct bank",
+   "cause": "Structural and electrical drawings were not coordinated",
+   "responsible": "Owner (design team)",
+   "ledger_ref": "ISS-0012",
+   "cost_level": "medium",
+   "affected": [
+    "C04",
+    "C05"
+   ],
+   "extra_work_days": 24.0,
+   "links": [
+    {
+     "step": "CE-04.2",
+     "held": "C05",
+     "float_of": "C04",
+     "released_before": 136.4283,
+     "released_after": 146.4283,
+     "latest_start": 136.4283,
+     "slip": 10.0,
+     "float_before": 0.0,
+     "float_used": 0.0,
+     "float_left": 0.0,
+     "completion_days": 10.0
+    }
+   ],
+   "float_of": "C04",
+   "float_before": 0.0,
+   "float_used": 0.0,
+   "float_left": 0.0,
+   "completion_days": 10.0,
+   "formula_days": 10.0,
+   "rule_of_thumb_days": 24.0,
+   "finish_after": 489.3907,
+   "date": "2027-06-22",
+   "finish_after_date": "2028-07-02"
+  },
+  {
+   "id": "CE-05",
+   "day": 150,
+   "type": "owner change",
+   "title": "Owner adds cameras and access doors",
+   "cause": "New security requirement from the owner's operations team",
+   "responsible": "Owner",
+   "ledger_ref": null,
+   "cost_level": "low",
+   "affected": [
+    "B03"
+   ],
+   "extra_work_days": 74.0,
+   "links": [
+    {
+     "step": "CE-05.2",
+     "held": "B03",
+     "float_of": "B03",
+     "released_before": 267.1689,
+     "released_after": 224.0,
+     "latest_start": 449.0733,
+     "slip": 0.0,
+     "float_before": 181.9044,
+     "float_used": 0.0,
+     "float_left": 181.9044,
+     "completion_days": 0.0
+    }
+   ],
+   "float_of": "B03",
+   "float_before": 181.9044,
+   "float_used": 0.0,
+   "float_left": 181.9044,
+   "completion_days": 0.0,
+   "formula_days": 0.0,
+   "rule_of_thumb_days": 0.0,
+   "finish_after": 479.3907,
+   "date": "2027-07-29",
+   "finish_after_date": "2028-06-22"
+  },
+  {
+   "id": "CE-06",
+   "day": 170,
+   "type": "site delay",
+   "title": "Cable route permit for the grid connection is late",
+   "cause": "Road-opening permit for the utility's cable route not granted in time",
+   "responsible": "Utility company",
+   "ledger_ref": null,
+   "cost_level": "low",
+   "affected": [
+    "E01",
+    "E16"
+   ],
+   "extra_work_days": 60.0,
+   "links": [
+    {
+     "step": "CE-06.1",
+     "held": "E16",
+     "float_of": "E01",
+     "released_before": 180.0,
+     "released_after": 240.0,
+     "latest_start": 388.4385,
+     "slip": 60.0,
+     "float_before": 208.4385,
+     "float_used": 60.0,
+     "float_left": 148.4385,
+     "completion_days": 0.0
+    }
+   ],
+   "float_of": "E01",
+   "float_before": 208.4385,
+   "float_used": 60.0,
+   "float_left": 148.4385,
+   "completion_days": 0.0,
+   "formula_days": 0.0,
+   "rule_of_thumb_days": 0.0,
+   "finish_after": 479.3907,
+   "date": "2027-08-18",
+   "finish_after_date": "2028-06-22"
+  },
+  {
+   "id": "CE-07",
+   "day": 205,
+   "type": "owner change",
+   "title": "Owner adds liquid-cooled racks",
+   "cause": "The owner changes the equipment plan and needs more liquid-cooling capacity",
+   "responsible": "Owner",
+   "ledger_ref": null,
+   "cost_level": "high",
+   "affected": [
+    "M12",
+    "M13"
+   ],
+   "extra_work_days": 147.0,
+   "links": [
+    {
+     "step": "CE-07.3",
+     "held": "M13",
+     "float_of": "M12",
+     "released_before": 317.6979,
+     "released_after": 352.0,
+     "latest_start": 317.6979,
+     "slip": 34.3021,
+     "float_before": 0.0,
+     "float_used": 0.0,
+     "float_left": 0.0,
+     "completion_days": 34.3021
+    }
+   ],
+   "float_of": "M12",
+   "float_before": 0.0,
+   "float_used": 0.0,
+   "float_left": 0.0,
+   "completion_days": 34.3021,
+   "formula_days": 34.3021,
+   "rule_of_thumb_days": 147.0,
+   "finish_after": 513.6928,
+   "date": "2027-09-22",
+   "finish_after_date": "2028-07-26"
+  },
+  {
+   "id": "CE-08",
+   "day": 246,
+   "type": "design change",
+   "title": "Openings in fire walls are the wrong size",
+   "cause": "Cable and pipe sizes were updated after the wall drawings were issued",
+   "responsible": "Owner (design team)",
+   "ledger_ref": "ISS-0040",
+   "cost_level": "medium",
+   "affected": [
+    "C11",
+    "C12"
+   ],
+   "extra_work_days": 36.0,
+   "links": [
+    {
+     "step": "CE-08.3",
+     "held": "C12",
+     "float_of": "C11",
+     "released_before": 267.1689,
+     "released_after": 282.0,
+     "latest_start": 267.1689,
+     "slip": 14.8311,
+     "float_before": 0.0,
+     "float_used": 0.0,
+     "float_left": 0.0,
+     "completion_days": 14.8311
+    }
+   ],
+   "float_of": "C11",
+   "float_before": 0.0,
+   "float_used": 0.0,
+   "float_left": 0.0,
+   "completion_days": 14.8311,
+   "formula_days": 14.8311,
+   "rule_of_thumb_days": 36.0,
+   "finish_after": 494.2218,
+   "date": "2027-11-02",
+   "finish_after_date": "2028-07-07"
+  },
+  {
+   "id": "CE-09",
+   "day": 250,
+   "type": "design change",
+   "title": "Cable trays rerouted",
+   "cause": "Trays and ducts share the same ceiling space",
+   "responsible": "Contractor (services coordination)",
+   "ledger_ref": "ISS-0042",
+   "cost_level": "low",
+   "affected": [
+    "B02",
+    "E08"
+   ],
+   "extra_work_days": 15.0,
+   "links": [
+    {
+     "step": "CE-09.1",
+     "held": "B02",
+     "float_of": "E08",
+     "released_before": 277.2747,
+     "released_after": 292.2747,
+     "latest_start": 363.174,
+     "slip": 15.0,
+     "float_before": 85.8993,
+     "float_used": 15.0,
+     "float_left": 70.8993,
+     "completion_days": 0.0
+    }
+   ],
+   "float_of": "E08",
+   "float_before": 85.8993,
+   "float_used": 15.0,
+   "float_left": 70.8993,
+   "completion_days": 0.0,
+   "formula_days": 0.0,
+   "rule_of_thumb_days": 0.0,
+   "finish_after": 479.3907,
+   "date": "2027-11-06",
+   "finish_after_date": "2028-06-22"
+  },
+  {
+   "id": "CE-10",
+   "day": 273,
+   "type": "supply delay",
+   "title": "Pipe fittings for the main cooling pipes are late",
+   "cause": "The supplier missed its production slot",
+   "responsible": "Contractor (pipe supplier)",
+   "ledger_ref": "ISS-0045",
+   "cost_level": "medium",
+   "affected": [
+    "M10"
+   ],
+   "extra_work_days": 45.0,
+   "links": [
+    {
+     "step": "CE-10.1",
+     "held": "M10",
+     "float_of": "M10",
+     "released_before": 292.4334,
+     "released_after": 318.0,
+     "latest_start": 307.5921,
+     "slip": 25.5666,
+     "float_before": 15.1587,
+     "float_used": 15.1587,
+     "float_left": 0.0,
+     "completion_days": 10.4079
+    }
+   ],
+   "float_of": "M10",
+   "float_before": 15.1587,
+   "float_used": 15.1587,
+   "float_left": 0.0,
+   "completion_days": 10.4079,
+   "formula_days": 10.4079,
+   "rule_of_thumb_days": 29.8413,
+   "finish_after": 489.7986,
+   "date": "2027-11-29",
+   "finish_after_date": "2028-07-02"
+  },
+  {
+   "id": "CE-11",
+   "day": 283,
+   "type": "supply delay",
+   "title": "Cooling units damaged in transit",
+   "cause": "Pumps inside the units were not braced for transport",
+   "responsible": "Contractor (equipment supplier)",
+   "ledger_ref": "ISS-0046",
+   "cost_level": "medium",
+   "affected": [
+    "M12"
+   ],
+   "extra_work_days": 28.0,
+   "links": [
+    {
+     "step": "CE-11.3",
+     "held": "M12",
+     "float_of": "M12",
+     "released_before": 292.4334,
+     "released_after": 311.0,
+     "latest_start": 292.4334,
+     "slip": 18.5666,
+     "float_before": 0.0,
+     "float_used": 0.0,
+     "float_left": 0.0,
+     "completion_days": 18.5666
+    }
+   ],
+   "float_of": "M12",
+   "float_before": 0.0,
+   "float_used": 0.0,
+   "float_left": 0.0,
+   "completion_days": 18.5666,
+   "formula_days": 18.5666,
+   "rule_of_thumb_days": 28.0,
+   "finish_after": 497.9573,
+   "date": "2027-12-09",
+   "finish_after_date": "2028-07-10"
+  },
+  {
+   "id": "CE-12",
+   "day": 320,
+   "type": "owner change",
+   "title": "Owner raises the busway rating",
+   "cause": "Higher rack power after the owner's equipment change",
+   "responsible": "Owner",
+   "ledger_ref": null,
+   "cost_level": "high",
+   "affected": [
+    "E14",
+    "E15",
+    "X10"
+   ],
+   "extra_work_days": 53.0,
+   "links": [
+    {
+     "step": "CE-12.3",
+     "held": "X10",
+     "float_of": "E15",
+     "released_before": 357.9624,
+     "released_after": 373.0,
+     "latest_start": 383.3856,
+     "slip": 15.0376,
+     "float_before": 25.4232,
+     "float_used": 15.0376,
+     "float_left": 10.3856,
+     "completion_days": 0.0
+    }
+   ],
+   "float_of": "E15",
+   "float_before": 25.4232,
+   "float_used": 15.0376,
+   "float_left": 10.3856,
+   "completion_days": 0.0,
+   "formula_days": 0.0,
+   "rule_of_thumb_days": 27.5768,
+   "finish_after": 479.3907,
+   "date": "2028-01-15",
+   "finish_after_date": "2028-06-22"
+  }
+ ],
+ "events_total": 12,
+ "no_event": {
+  "activities": 82,
+  "finish_days": 479.3907,
+  "finish_date": "2028-06-22"
+ },
+ "events_that_move_finish": 6,
+ "events_absorbed": 6,
+ "events_with_ledger_prompt": 6,
+ "largest_days": 34.3021,
+ "third_largest_days": 14.8311,
+ "sum_of_single_results_days": 97.1077,
+ "all_together_days": 45.0,
+ "network_vs_formula_max_diff_days": 0.0,
+ "rule_of_thumb": {
+  "rule": "longest chain of extra work minus total float of the affected activity",
+  "same_as_network": 5,
+  "different": 7,
+  "too_high": 7,
+  "false_alarms": 2,
+  "largest_error_days": 112.6979
+ },
+ "full_analysis": [
+  {
+   "id": "CE-07",
+   "title": "Owner adds liquid-cooled racks",
+   "finish_before_days": 479.3907,
+   "finish_before_date": "2028-06-22",
+   "finish_after_days": 513.6928,
+   "finish_after_date": "2028-07-26",
+   "days_added": 34.3021,
+   "steps": [
+    {
+     "id": "CE-07.1",
+     "name": "Instruction, heat-load check and pipework redesign",
+     "days": 28,
+     "follows": [],
+     "holds": [],
+     "start_date": "2027-09-22",
+     "start_day": 205.0,
+     "finish_day": 233.0
+    },
+    {
+     "id": "CE-07.2",
+     "name": "Make and deliver extra cooling units and manifolds",
+     "days": 105,
+     "follows": [
+      "CE-07.1"
+     ],
+     "holds": [],
+     "start_date": "2027-10-20",
+     "start_day": 233.0,
+     "finish_day": 338.0
+    },
+    {
+     "id": "CE-07.3",
+     "name": "Install the extra cooling units",
+     "days": 14,
+     "follows": [
+      "CE-07.2",
+      "M12"
+     ],
+     "holds": [
+      "M13"
+     ],
+     "start_date": "2028-02-02",
+     "start_day": 338.0,
+     "finish_day": 352.0
+    }
+   ],
+   "path_before": [
+    "M00",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "S03",
+    "S04",
+    "S05",
+    "C11",
+    "C12",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "X11",
+    "X21",
+    "X31",
+    "X40",
+    "X51"
+   ],
+   "path_after": [
+    "M00",
+    "CE-07.1",
+    "CE-07.2",
+    "CE-07.3",
+    "M13",
+    "M14",
+    "M15",
+    "X11",
+    "X21",
+    "X31",
+    "X40",
+    "X51"
+   ],
+   "left_critical": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C11",
+    "C12",
+    "S03",
+    "S04",
+    "S05",
+    "M12"
+   ],
+   "joined_critical": [
+    "CE-07.1",
+    "CE-07.2",
+    "CE-07.3"
+   ],
+   "bars": [
+    {
+     "id": "M00",
+     "name": "Notice to proceed and construction permit",
+     "step": false,
+     "before": [
+      0.0,
+      0.0
+     ],
+     "after": [
+      0.0,
+      0.0
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "C01",
+     "name": "Site mobilisation and temporary works",
+     "step": false,
+     "before": [
+      0.0,
+      20.2116
+     ],
+     "after": [
+      0.0,
+      20.2116
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C02",
+     "name": "Earthworks and site levelling",
+     "step": false,
+     "before": [
+      20.2116,
+      50.529
+     ],
+     "after": [
+      20.2116,
+      50.529
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C03",
+     "name": "Piling",
+     "step": false,
+     "before": [
+      50.529,
+      96.0051
+     ],
+     "after": [
+      50.529,
+      96.0051
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C04",
+     "name": "Pile caps and foundations - data hall",
+     "step": false,
+     "before": [
+      96.0051,
+      136.4283
+     ],
+     "after": [
+      96.0051,
+      136.4283
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C05",
+     "name": "Ground slab and trenches - data hall",
+     "step": false,
+     "before": [
+      136.4283,
+      166.7457
+     ],
+     "after": [
+      136.4283,
+      166.7457
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C11",
+     "name": "Internal walls and fire compartments",
+     "step": false,
+     "before": [
+      226.7457,
+      267.1689
+     ],
+     "after": [
+      226.7457,
+      267.1689
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C12",
+     "name": "Floor finishes and containment bases",
+     "step": false,
+     "before": [
+      267.1689,
+      292.4334
+     ],
+     "after": [
+      267.1689,
+      292.4334
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "S03",
+     "name": "Steel erection - data hall frame",
+     "step": false,
+     "before": [
+      166.7457,
+      217.2747
+     ],
+     "after": [
+      166.7457,
+      217.2747
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "S04",
+     "name": "Roof steel and metal deck",
+     "step": false,
+     "before": [
+      191.7457,
+      222.0631
+     ],
+     "after": [
+      191.7457,
+      222.0631
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "S05",
+     "name": "Roofing and envelope cladding",
+     "step": false,
+     "before": [
+      206.7457,
+      252.2218
+     ],
+     "after": [
+      206.7457,
+      252.2218
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "M12",
+     "name": "CDU installation",
+     "step": false,
+     "before": [
+      292.4334,
+      317.6979
+     ],
+     "after": [
+      292.4334,
+      317.6979
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "M13",
+     "name": "Liquid-cooling secondary loop and manifolds",
+     "step": false,
+     "before": [
+      317.6979,
+      358.1211
+     ],
+     "after": [
+      352.0,
+      392.4232
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M14",
+     "name": "Flushing pressure testing and water treatment",
+     "step": false,
+     "before": [
+      358.1211,
+      378.3327
+     ],
+     "after": [
+      392.4232,
+      412.6348
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M15",
+     "name": "Insulation and labelling",
+     "step": false,
+     "before": [
+      378.3327,
+      403.5972
+     ],
+     "after": [
+      412.6348,
+      437.8993
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X11",
+     "name": "L2 installation verification - mechanical",
+     "step": false,
+     "before": [
+      403.5972,
+      413.703
+     ],
+     "after": [
+      437.8993,
+      448.0051
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X21",
+     "name": "L3 start-up - mechanical",
+     "step": false,
+     "before": [
+      413.703,
+      433.9146
+     ],
+     "after": [
+      448.0051,
+      468.2167
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X31",
+     "name": "L4 functional tests - cooling modes and liquid loop",
+     "step": false,
+     "before": [
+      433.9146,
+      449.0733
+     ],
+     "after": [
+      468.2167,
+      483.3754
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X40",
+     "name": "L5 integrated systems test with load banks",
+     "step": false,
+     "before": [
+      449.0733,
+      464.232
+     ],
+     "after": [
+      483.3754,
+      498.5341
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X51",
+     "name": "Completion acceptance and handover",
+     "step": false,
+     "before": [
+      464.232,
+      479.3907
+     ],
+     "after": [
+      498.5341,
+      513.6928
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M99",
+     "name": "Ready for service",
+     "step": false,
+     "before": [
+      479.3907,
+      479.3907
+     ],
+     "after": [
+      513.6928,
+      513.6928
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "CE-07.1",
+     "name": "Instruction, heat-load check and pipework redesign",
+     "step": true,
+     "before": null,
+     "after": [
+      205.0,
+      233.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    },
+    {
+     "id": "CE-07.2",
+     "name": "Make and deliver extra cooling units and manifolds",
+     "step": true,
+     "before": null,
+     "after": [
+      233.0,
+      338.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    },
+    {
+     "id": "CE-07.3",
+     "name": "Install the extra cooling units",
+     "step": true,
+     "before": null,
+     "after": [
+      338.0,
+      352.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    }
+   ],
+   "recovery": {
+    "overtime": {
+     "measure": "overtime",
+     "chosen": [
+      "M13",
+      "M14",
+      "M15"
+     ],
+     "available": 21,
+     "days_won_back": 11.673036,
+     "days_still_late": 22.629064,
+     "finish_after": 502.019764,
+     "labour_cost_rmb": 202471.516596,
+     "cost_per_day_rmb": 17345.231664,
+     "finish_after_date": "2028-07-15",
+     "share_won_back": 0.340301
+    },
+    "overlap": {
+     "measure": "overlap",
+     "chosen": [
+      [
+       "M13",
+       "M14"
+      ],
+      [
+       "M14",
+       "M15"
+      ],
+      [
+       "M15",
+       "X11"
+      ]
+     ],
+     "available": 7,
+     "days_won_back": 20.211585,
+     "days_still_late": 14.090515,
+     "finish_after": 493.481215,
+     "labour_cost_rmb": 64677.055323,
+     "cost_per_day_rmb": 3199.9992,
+     "finish_after_date": "2028-07-06",
+     "share_won_back": 0.589223
+    }
+   },
+   "cheapest_overlap": {
+    "sets_tried": 128,
+    "chosen": [
+     [
+      "M13",
+      "M14"
+     ],
+     [
+      "M14",
+      "M15"
+     ],
+     [
+      "M15",
+      "X11"
+     ]
+    ],
+    "labour_cost_rmb": 64677.055323
+   }
+  },
+  {
+   "id": "CE-11",
+   "title": "Cooling units damaged in transit",
+   "finish_before_days": 479.3907,
+   "finish_before_date": "2028-06-22",
+   "finish_after_days": 497.9573,
+   "finish_after_date": "2028-07-10",
+   "days_added": 18.5666,
+   "steps": [
+    {
+     "id": "CE-11.1",
+     "name": "Inspect the damage and agree the repair",
+     "days": 3,
+     "follows": [],
+     "holds": [],
+     "start_date": "2027-12-09",
+     "start_day": 283.0,
+     "finish_day": 286.0
+    },
+    {
+     "id": "CE-11.2",
+     "name": "Make and ship replacement pumps",
+     "days": 18,
+     "follows": [
+      "CE-11.1"
+     ],
+     "holds": [],
+     "start_date": "2027-12-12",
+     "start_day": 286.0,
+     "finish_day": 304.0
+    },
+    {
+     "id": "CE-11.3",
+     "name": "Fit the pumps and test the units again",
+     "days": 7,
+     "follows": [
+      "CE-11.2"
+     ],
+     "holds": [
+      "M12"
+     ],
+     "start_date": "2027-12-30",
+     "start_day": 304.0,
+     "finish_day": 311.0
+    }
+   ],
+   "path_before": [
+    "M00",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "S03",
+    "S04",
+    "S05",
+    "C11",
+    "C12",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "X11",
+    "X21",
+    "X31",
+    "X40",
+    "X51"
+   ],
+   "path_after": [
+    "M00",
+    "CE-11.1",
+    "CE-11.2",
+    "CE-11.3",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "X11",
+    "X21",
+    "X31",
+    "X40",
+    "X51"
+   ],
+   "left_critical": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C11",
+    "C12",
+    "S03",
+    "S04",
+    "S05"
+   ],
+   "joined_critical": [
+    "CE-11.1",
+    "CE-11.2",
+    "CE-11.3"
+   ],
+   "bars": [
+    {
+     "id": "M00",
+     "name": "Notice to proceed and construction permit",
+     "step": false,
+     "before": [
+      0.0,
+      0.0
+     ],
+     "after": [
+      0.0,
+      0.0
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "C01",
+     "name": "Site mobilisation and temporary works",
+     "step": false,
+     "before": [
+      0.0,
+      20.2116
+     ],
+     "after": [
+      0.0,
+      20.2116
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C02",
+     "name": "Earthworks and site levelling",
+     "step": false,
+     "before": [
+      20.2116,
+      50.529
+     ],
+     "after": [
+      20.2116,
+      50.529
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C03",
+     "name": "Piling",
+     "step": false,
+     "before": [
+      50.529,
+      96.0051
+     ],
+     "after": [
+      50.529,
+      96.0051
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C04",
+     "name": "Pile caps and foundations - data hall",
+     "step": false,
+     "before": [
+      96.0051,
+      136.4283
+     ],
+     "after": [
+      96.0051,
+      136.4283
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C05",
+     "name": "Ground slab and trenches - data hall",
+     "step": false,
+     "before": [
+      136.4283,
+      166.7457
+     ],
+     "after": [
+      136.4283,
+      166.7457
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C11",
+     "name": "Internal walls and fire compartments",
+     "step": false,
+     "before": [
+      226.7457,
+      267.1689
+     ],
+     "after": [
+      226.7457,
+      267.1689
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C12",
+     "name": "Floor finishes and containment bases",
+     "step": false,
+     "before": [
+      267.1689,
+      292.4334
+     ],
+     "after": [
+      267.1689,
+      292.4334
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "S03",
+     "name": "Steel erection - data hall frame",
+     "step": false,
+     "before": [
+      166.7457,
+      217.2747
+     ],
+     "after": [
+      166.7457,
+      217.2747
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "S04",
+     "name": "Roof steel and metal deck",
+     "step": false,
+     "before": [
+      191.7457,
+      222.0631
+     ],
+     "after": [
+      191.7457,
+      222.0631
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "S05",
+     "name": "Roofing and envelope cladding",
+     "step": false,
+     "before": [
+      206.7457,
+      252.2218
+     ],
+     "after": [
+      206.7457,
+      252.2218
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "M12",
+     "name": "CDU installation",
+     "step": false,
+     "before": [
+      292.4334,
+      317.6979
+     ],
+     "after": [
+      311.0,
+      336.2645
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M13",
+     "name": "Liquid-cooling secondary loop and manifolds",
+     "step": false,
+     "before": [
+      317.6979,
+      358.1211
+     ],
+     "after": [
+      336.2645,
+      376.6877
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M14",
+     "name": "Flushing pressure testing and water treatment",
+     "step": false,
+     "before": [
+      358.1211,
+      378.3327
+     ],
+     "after": [
+      376.6877,
+      396.8993
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M15",
+     "name": "Insulation and labelling",
+     "step": false,
+     "before": [
+      378.3327,
+      403.5972
+     ],
+     "after": [
+      396.8993,
+      422.1638
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X11",
+     "name": "L2 installation verification - mechanical",
+     "step": false,
+     "before": [
+      403.5972,
+      413.703
+     ],
+     "after": [
+      422.1638,
+      432.2696
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X21",
+     "name": "L3 start-up - mechanical",
+     "step": false,
+     "before": [
+      413.703,
+      433.9146
+     ],
+     "after": [
+      432.2696,
+      452.4812
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X31",
+     "name": "L4 functional tests - cooling modes and liquid loop",
+     "step": false,
+     "before": [
+      433.9146,
+      449.0733
+     ],
+     "after": [
+      452.4812,
+      467.6399
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X40",
+     "name": "L5 integrated systems test with load banks",
+     "step": false,
+     "before": [
+      449.0733,
+      464.232
+     ],
+     "after": [
+      467.6399,
+      482.7986
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X51",
+     "name": "Completion acceptance and handover",
+     "step": false,
+     "before": [
+      464.232,
+      479.3907
+     ],
+     "after": [
+      482.7986,
+      497.9573
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M99",
+     "name": "Ready for service",
+     "step": false,
+     "before": [
+      479.3907,
+      479.3907
+     ],
+     "after": [
+      497.9573,
+      497.9573
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "CE-11.1",
+     "name": "Inspect the damage and agree the repair",
+     "step": true,
+     "before": null,
+     "after": [
+      283.0,
+      286.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    },
+    {
+     "id": "CE-11.2",
+     "name": "Make and ship replacement pumps",
+     "step": true,
+     "before": null,
+     "after": [
+      286.0,
+      304.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    },
+    {
+     "id": "CE-11.3",
+     "name": "Fit the pumps and test the units again",
+     "step": true,
+     "before": null,
+     "after": [
+      304.0,
+      311.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    }
+   ],
+   "recovery": {
+    "overtime": {
+     "measure": "overtime",
+     "chosen": [
+      "M12",
+      "M13",
+      "M14",
+      "M15"
+     ],
+     "available": 7,
+     "days_won_back": 15.435834,
+     "days_still_late": 3.130766,
+     "finish_after": 482.521466,
+     "labour_cost_rmb": 243754.784681,
+     "cost_per_day_rmb": 15791.487782,
+     "finish_after_date": "2028-06-25",
+     "share_won_back": 0.831376
+    },
+    "overlap": {
+     "measure": "overlap",
+     "chosen": [
+      [
+       "M13",
+       "M14"
+      ],
+      [
+       "M14",
+       "M15"
+      ],
+      [
+       "M15",
+       "X11"
+      ]
+     ],
+     "available": 4,
+     "days_won_back": 18.5666,
+     "days_still_late": 0.0,
+     "finish_after": 477.745715,
+     "labour_cost_rmb": 64677.055323,
+     "cost_per_day_rmb": 3483.516385,
+     "finish_after_date": "2028-06-20",
+     "share_won_back": 1.0
+    }
+   },
+   "cheapest_overlap": {
+    "sets_tried": 16,
+    "chosen": [
+     [
+      "M13",
+      "M14"
+     ],
+     [
+      "M14",
+      "M15"
+     ],
+     [
+      "M15",
+      "X11"
+     ]
+    ],
+    "labour_cost_rmb": 64677.055323
+   }
+  },
+  {
+   "id": "CE-08",
+   "title": "Openings in fire walls are the wrong size",
+   "finish_before_days": 479.3907,
+   "finish_before_date": "2028-06-22",
+   "finish_after_days": 494.2218,
+   "finish_after_date": "2028-07-07",
+   "days_added": 14.8311,
+   "steps": [
+    {
+     "id": "CE-08.1",
+     "name": "Revise and reissue the opening schedule",
+     "days": 10,
+     "follows": [],
+     "holds": [],
+     "start_date": "2027-11-02",
+     "start_day": 246.0,
+     "finish_day": 256.0
+    },
+    {
+     "id": "CE-08.2",
+     "name": "Order and deliver fire-stopping sleeves",
+     "days": 14,
+     "follows": [
+      "CE-08.1"
+     ],
+     "holds": [],
+     "start_date": "2027-11-12",
+     "start_day": 256.0,
+     "finish_day": 270.0
+    },
+    {
+     "id": "CE-08.3",
+     "name": "Recut the openings and make good",
+     "days": 12,
+     "follows": [
+      "CE-08.2",
+      "C11"
+     ],
+     "holds": [
+      "C12"
+     ],
+     "start_date": "2027-11-26",
+     "start_day": 270.0,
+     "finish_day": 282.0
+    }
+   ],
+   "path_before": [
+    "M00",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "S03",
+    "S04",
+    "S05",
+    "C11",
+    "C12",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "X11",
+    "X21",
+    "X31",
+    "X40",
+    "X51"
+   ],
+   "path_after": [
+    "M00",
+    "CE-08.1",
+    "CE-08.2",
+    "CE-08.3",
+    "C12",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "X11",
+    "X21",
+    "X31",
+    "X40",
+    "X51"
+   ],
+   "left_critical": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C11",
+    "S03",
+    "S04",
+    "S05"
+   ],
+   "joined_critical": [
+    "CE-08.1",
+    "CE-08.2",
+    "CE-08.3"
+   ],
+   "bars": [
+    {
+     "id": "M00",
+     "name": "Notice to proceed and construction permit",
+     "step": false,
+     "before": [
+      0.0,
+      0.0
+     ],
+     "after": [
+      0.0,
+      0.0
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "C01",
+     "name": "Site mobilisation and temporary works",
+     "step": false,
+     "before": [
+      0.0,
+      20.2116
+     ],
+     "after": [
+      0.0,
+      20.2116
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C02",
+     "name": "Earthworks and site levelling",
+     "step": false,
+     "before": [
+      20.2116,
+      50.529
+     ],
+     "after": [
+      20.2116,
+      50.529
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C03",
+     "name": "Piling",
+     "step": false,
+     "before": [
+      50.529,
+      96.0051
+     ],
+     "after": [
+      50.529,
+      96.0051
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C04",
+     "name": "Pile caps and foundations - data hall",
+     "step": false,
+     "before": [
+      96.0051,
+      136.4283
+     ],
+     "after": [
+      96.0051,
+      136.4283
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C05",
+     "name": "Ground slab and trenches - data hall",
+     "step": false,
+     "before": [
+      136.4283,
+      166.7457
+     ],
+     "after": [
+      136.4283,
+      166.7457
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C11",
+     "name": "Internal walls and fire compartments",
+     "step": false,
+     "before": [
+      226.7457,
+      267.1689
+     ],
+     "after": [
+      226.7457,
+      267.1689
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "C12",
+     "name": "Floor finishes and containment bases",
+     "step": false,
+     "before": [
+      267.1689,
+      292.4334
+     ],
+     "after": [
+      282.0,
+      307.2645
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "S03",
+     "name": "Steel erection - data hall frame",
+     "step": false,
+     "before": [
+      166.7457,
+      217.2747
+     ],
+     "after": [
+      166.7457,
+      217.2747
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "S04",
+     "name": "Roof steel and metal deck",
+     "step": false,
+     "before": [
+      191.7457,
+      222.0631
+     ],
+     "after": [
+      191.7457,
+      222.0631
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "S05",
+     "name": "Roofing and envelope cladding",
+     "step": false,
+     "before": [
+      206.7457,
+      252.2218
+     ],
+     "after": [
+      206.7457,
+      252.2218
+     ],
+     "critical_before": true,
+     "critical_after": false
+    },
+    {
+     "id": "M12",
+     "name": "CDU installation",
+     "step": false,
+     "before": [
+      292.4334,
+      317.6979
+     ],
+     "after": [
+      307.2645,
+      332.529
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M13",
+     "name": "Liquid-cooling secondary loop and manifolds",
+     "step": false,
+     "before": [
+      317.6979,
+      358.1211
+     ],
+     "after": [
+      332.529,
+      372.9522
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M14",
+     "name": "Flushing pressure testing and water treatment",
+     "step": false,
+     "before": [
+      358.1211,
+      378.3327
+     ],
+     "after": [
+      372.9522,
+      393.1638
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M15",
+     "name": "Insulation and labelling",
+     "step": false,
+     "before": [
+      378.3327,
+      403.5972
+     ],
+     "after": [
+      393.1638,
+      418.4283
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X11",
+     "name": "L2 installation verification - mechanical",
+     "step": false,
+     "before": [
+      403.5972,
+      413.703
+     ],
+     "after": [
+      418.4283,
+      428.5341
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X21",
+     "name": "L3 start-up - mechanical",
+     "step": false,
+     "before": [
+      413.703,
+      433.9146
+     ],
+     "after": [
+      428.5341,
+      448.7457
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X31",
+     "name": "L4 functional tests - cooling modes and liquid loop",
+     "step": false,
+     "before": [
+      433.9146,
+      449.0733
+     ],
+     "after": [
+      448.7457,
+      463.9044
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X40",
+     "name": "L5 integrated systems test with load banks",
+     "step": false,
+     "before": [
+      449.0733,
+      464.232
+     ],
+     "after": [
+      463.9044,
+      479.0631
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "X51",
+     "name": "Completion acceptance and handover",
+     "step": false,
+     "before": [
+      464.232,
+      479.3907
+     ],
+     "after": [
+      479.0631,
+      494.2218
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "M99",
+     "name": "Ready for service",
+     "step": false,
+     "before": [
+      479.3907,
+      479.3907
+     ],
+     "after": [
+      494.2218,
+      494.2218
+     ],
+     "critical_before": true,
+     "critical_after": true
+    },
+    {
+     "id": "CE-08.1",
+     "name": "Revise and reissue the opening schedule",
+     "step": true,
+     "before": null,
+     "after": [
+      246.0,
+      256.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    },
+    {
+     "id": "CE-08.2",
+     "name": "Order and deliver fire-stopping sleeves",
+     "step": true,
+     "before": null,
+     "after": [
+      256.0,
+      270.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    },
+    {
+     "id": "CE-08.3",
+     "name": "Recut the openings and make good",
+     "step": true,
+     "before": null,
+     "after": [
+      270.0,
+      282.0
+     ],
+     "critical_before": false,
+     "critical_after": true
+    }
+   ],
+   "recovery": {
+    "overtime": {
+     "measure": "overtime",
+     "chosen": [
+      "M12",
+      "M13",
+      "M14",
+      "M15"
+     ],
+     "available": 19,
+     "days_won_back": 14.8311,
+     "days_still_late": 0.0,
+     "finish_after": 478.785966,
+     "labour_cost_rmb": 243754.784681,
+     "cost_per_day_rmb": 16435.381373,
+     "finish_after_date": "2028-06-21",
+     "share_won_back": 1.0
+    },
+    "overlap": {
+     "measure": "overlap",
+     "chosen": [
+      [
+       "C12",
+       "M12"
+      ],
+      [
+       "M14",
+       "M15"
+      ],
+      [
+       "M15",
+       "X11"
+      ]
+     ],
+     "available": 6,
+     "days_won_back": 14.8311,
+     "days_still_late": 0.0,
+     "finish_after": 477.799886,
+     "labour_cost_rmb": 52550.10745,
+     "cost_per_day_rmb": 3543.237349,
+     "finish_after_date": "2028-06-20",
+     "share_won_back": 1.0
+    }
+   },
+   "cheapest_overlap": {
+    "sets_tried": 64,
+    "chosen": [
+     [
+      "M13",
+      "M14"
+     ],
+     [
+      "M15",
+      "X11"
+     ]
+    ],
+    "labour_cost_rmb": 40423.159577
+   }
+  }
+ ],
+ "recovery_assumptions": {
+  "status": "assumption",
+  "note": "Every value here is the author's assumption, not measured and not taken from a source.",
+  "notice_days": 14,
+  "normal_hours_per_day": 8,
+  "overtime_hours_per_day": 2,
+  "overtime_efficiency": 0.7,
+  "overtime_limit_days": 28,
+  "overtime_pay_multiple": 1.5,
+  "labour_rate_rmb_per_hour": 60,
+  "overtime_risk_classes": [
+   "civil",
+   "steel",
+   "mep",
+   "fitout"
+  ],
+  "overlap_share": 0.333333,
+  "overlap_loss": 0.25,
+  "overlap_pairs": [
+   {
+    "first": "C11",
+    "second": "C12",
+    "reason": "Floors start in rooms whose walls are finished"
+   },
+   {
+    "first": "C12",
+    "second": "M12",
+    "reason": "Cooling units go into the first finished rooms"
+   },
+   {
+    "first": "M12",
+    "second": "M13",
+    "reason": "Pipework starts at the first installed units"
+   },
+   {
+    "first": "M13",
+    "second": "M14",
+    "reason": "Loops are flushed hall by hall"
+   },
+   {
+    "first": "M10",
+    "second": "M14",
+    "reason": "Main pipes are flushed hall by hall"
+   },
+   {
+    "first": "M14",
+    "second": "M15",
+    "reason": "Insulation follows the tested sections"
+   },
+   {
+    "first": "M15",
+    "second": "X11",
+    "reason": "Checks start on the finished sections"
+   }
+  ],
+  "pessimistic_overlap_loss": 0.5,
+  "optimistic_overtime_efficiency": 0.9
+ },
+ "recovery_checks": {
+  "overlap_loss_high": {
+   "overlap_loss": 0.5,
+   "days_won_back": {
+    "CE-07": {
+     "overtime": 11.673036,
+     "overlap": 14.316536
+    },
+    "CE-11": {
+     "overtime": 15.435834,
+     "overlap": 18.527281
+    },
+    "CE-08": {
+     "overtime": 14.8311,
+     "overlap": 14.8311
+    }
+   }
+  },
+  "overtime_efficiency_high": {
+   "overtime_efficiency": 0.9,
+   "days_won_back": {
+    "CE-07": {
+     "overtime": 14.652753,
+     "overlap": 20.211585
+    },
+    "CE-11": {
+     "overtime": 18.5666,
+     "overlap": 18.5666
+    },
+    "CE-08": {
+     "overtime": 14.8311,
+     "overlap": 14.8311
+    }
+   }
+  }
+ },
+ "recovery_summary": {
+  "overtime": {
+   "min_days": 11.673036,
+   "max_days": 15.435834,
+   "fully_recovered": 1,
+   "labour_cost_total_rmb": 689981.085957
+  },
+  "overlap": {
+   "min_days": 14.8311,
+   "max_days": 20.211585,
+   "fully_recovered": 2,
+   "labour_cost_total_rmb": 181904.218096
+  }
+ },
+ "hand_example": {
+  "finish_before": 20.0,
+  "finish_after": 22.0,
+  "float_before": 6.0,
+  "float_used": 6.0,
+  "days_added": 2.0,
+  "path_before": [
+   "A",
+   "B",
+   "D"
+  ],
+  "path_after": [
+   "A",
+   "C",
+   "EV.1",
+   "D"
+  ]
+ },
+ "xml": {
+  "activities": 82,
+  "links": 124,
+  "finish_days": 479.391667,
+  "finish_time": "2028-06-22T11:08:00",
+  "critical_activities": 21,
+  "read_back_activities": 82,
+  "read_back_finish_days": 479.391667
+ }
+}

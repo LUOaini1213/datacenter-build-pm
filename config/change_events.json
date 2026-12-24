@@ -1,0 +1,426 @@
+{
+ "simulated": true,
+ "note": "All twelve events are simulated, written by the author for this hypothetical project. Six use the number and date of an entry in the synthetic ledger (ledger/issue_log.csv) as a prompt; the ledger holds no text and no link to an activity, so cause, party, affected work and days are invented. Days are calendar days on a seven-day week.",
+ "cost_level_bands": {
+  "low": "below RMB 1 million",
+  "medium": "RMB 1 to 5 million",
+  "high": "above RMB 5 million"
+ },
+ "events": [
+  {
+   "id": "CE-01",
+   "day": 30,
+   "type": "site delay",
+   "title": "Generator yard handed over late",
+   "cause": "Stored materials and a temporary fence are still in the yard",
+   "responsible": "Owner",
+   "ledger_ref": null,
+   "cost_level": "low",
+   "steps": [
+    {
+     "id": "CE-01.1",
+     "name": "Clear and hand over the generator yard",
+     "days": 110,
+     "after": [],
+     "holds": [
+      "C08"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-02",
+   "day": 60,
+   "type": "site delay",
+   "title": "Heavy rain floods the piling platform",
+   "cause": "Rain above the allowance in the plan; piling rigs stand idle",
+   "responsible": "Neither party (weather)",
+   "ledger_ref": null,
+   "cost_level": "medium",
+   "steps": [
+    {
+     "id": "CE-02.1",
+     "name": "Pump out, repair the platform and make up the lost piling days",
+     "days": 9,
+     "after": [
+      "C03"
+     ],
+     "holds": [
+      "C04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-03",
+   "day": 85,
+   "type": "supply delay",
+   "title": "Steel connection plates rejected at inspection",
+   "cause": "Mill certificates do not match the plates delivered",
+   "responsible": "Contractor (steel supplier)",
+   "ledger_ref": "ISS-0006",
+   "cost_level": "low",
+   "steps": [
+    {
+     "id": "CE-03.1",
+     "name": "Re-order, cut and deliver the connection plates",
+     "days": 40,
+     "after": [],
+     "holds": [
+      "S03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-04",
+   "day": 113,
+   "type": "design change",
+   "title": "Pile caps clash with a duct bank",
+   "cause": "Structural and electrical drawings were not coordinated",
+   "responsible": "Owner (design team)",
+   "ledger_ref": "ISS-0012",
+   "cost_level": "medium",
+   "steps": [
+    {
+     "id": "CE-04.1",
+     "name": "Redesign the clash and reissue drawings",
+     "days": 14,
+     "after": [],
+     "holds": []
+    },
+    {
+     "id": "CE-04.2",
+     "name": "Break out and recast the affected pile caps",
+     "days": 10,
+     "after": [
+      "CE-04.1",
+      "C04"
+     ],
+     "holds": [
+      "C05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-05",
+   "day": 150,
+   "type": "owner change",
+   "title": "Owner adds cameras and access doors",
+   "cause": "New security requirement from the owner's operations team",
+   "responsible": "Owner",
+   "ledger_ref": null,
+   "cost_level": "low",
+   "steps": [
+    {
+     "id": "CE-05.1",
+     "name": "Instruction and revised security layout",
+     "days": 14,
+     "after": [],
+     "holds": []
+    },
+    {
+     "id": "CE-05.2",
+     "name": "Buy the extra cameras and door hardware",
+     "days": 60,
+     "after": [
+      "CE-05.1"
+     ],
+     "holds": [
+      "B03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-06",
+   "day": 170,
+   "type": "site delay",
+   "title": "Cable route permit for the grid connection is late",
+   "cause": "Road-opening permit for the utility's cable route not granted in time",
+   "responsible": "Utility company",
+   "ledger_ref": null,
+   "cost_level": "low",
+   "steps": [
+    {
+     "id": "CE-06.1",
+     "name": "Obtain the permit and finish the last cable section",
+     "days": 60,
+     "after": [
+      "E01"
+     ],
+     "holds": [
+      "E16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-07",
+   "day": 205,
+   "type": "owner change",
+   "title": "Owner adds liquid-cooled racks",
+   "cause": "The owner changes the equipment plan and needs more liquid-cooling capacity",
+   "responsible": "Owner",
+   "ledger_ref": null,
+   "cost_level": "high",
+   "steps": [
+    {
+     "id": "CE-07.1",
+     "name": "Instruction, heat-load check and pipework redesign",
+     "days": 28,
+     "after": [],
+     "holds": []
+    },
+    {
+     "id": "CE-07.2",
+     "name": "Make and deliver extra cooling units and manifolds",
+     "days": 105,
+     "after": [
+      "CE-07.1"
+     ],
+     "holds": []
+    },
+    {
+     "id": "CE-07.3",
+     "name": "Install the extra cooling units",
+     "days": 14,
+     "after": [
+      "CE-07.2",
+      "M12"
+     ],
+     "holds": [
+      "M13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-08",
+   "day": 246,
+   "type": "design change",
+   "title": "Openings in fire walls are the wrong size",
+   "cause": "Cable and pipe sizes were updated after the wall drawings were issued",
+   "responsible": "Owner (design team)",
+   "ledger_ref": "ISS-0040",
+   "cost_level": "medium",
+   "steps": [
+    {
+     "id": "CE-08.1",
+     "name": "Revise and reissue the opening schedule",
+     "days": 10,
+     "after": [],
+     "holds": []
+    },
+    {
+     "id": "CE-08.2",
+     "name": "Order and deliver fire-stopping sleeves",
+     "days": 14,
+     "after": [
+      "CE-08.1"
+     ],
+     "holds": []
+    },
+    {
+     "id": "CE-08.3",
+     "name": "Recut the openings and make good",
+     "days": 12,
+     "after": [
+      "CE-08.2",
+      "C11"
+     ],
+     "holds": [
+      "C12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-09",
+   "day": 250,
+   "type": "design change",
+   "title": "Cable trays rerouted",
+   "cause": "Trays and ducts share the same ceiling space",
+   "responsible": "Contractor (services coordination)",
+   "ledger_ref": "ISS-0042",
+   "cost_level": "low",
+   "steps": [
+    {
+     "id": "CE-09.1",
+     "name": "Move the affected trays",
+     "days": 15,
+     "after": [
+      "E08"
+     ],
+     "holds": [
+      "B02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-10",
+   "day": 273,
+   "type": "supply delay",
+   "title": "Pipe fittings for the main cooling pipes are late",
+   "cause": "The supplier missed its production slot",
+   "responsible": "Contractor (pipe supplier)",
+   "ledger_ref": "ISS-0045",
+   "cost_level": "medium",
+   "steps": [
+    {
+     "id": "CE-10.1",
+     "name": "Wait for the late fittings",
+     "days": 45,
+     "after": [],
+     "holds": [
+      "M10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-11",
+   "day": 283,
+   "type": "supply delay",
+   "title": "Cooling units damaged in transit",
+   "cause": "Pumps inside the units were not braced for transport",
+   "responsible": "Contractor (equipment supplier)",
+   "ledger_ref": "ISS-0046",
+   "cost_level": "medium",
+   "steps": [
+    {
+     "id": "CE-11.1",
+     "name": "Inspect the damage and agree the repair",
+     "days": 3,
+     "after": [],
+     "holds": []
+    },
+    {
+     "id": "CE-11.2",
+     "name": "Make and ship replacement pumps",
+     "days": 18,
+     "after": [
+      "CE-11.1"
+     ],
+     "holds": []
+    },
+    {
+     "id": "CE-11.3",
+     "name": "Fit the pumps and test the units again",
+     "days": 7,
+     "after": [
+      "CE-11.2"
+     ],
+     "holds": [
+      "M12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CE-12",
+   "day": 320,
+   "type": "owner change",
+   "title": "Owner raises the busway rating",
+   "cause": "Higher rack power after the owner's equipment change",
+   "responsible": "Owner",
+   "ledger_ref": null,
+   "cost_level": "high",
+   "steps": [
+    {
+     "id": "CE-12.1",
+     "name": "Order and deliver the larger busway sections",
+     "days": 35,
+     "after": [],
+     "holds": []
+    },
+    {
+     "id": "CE-12.2",
+     "name": "Swap the busway sections",
+     "days": 10,
+     "after": [
+      "CE-12.1",
+      "E14"
+     ],
+     "holds": []
+    },
+    {
+     "id": "CE-12.3",
+     "name": "Reconnect and retest the cables",
+     "days": 8,
+     "after": [
+      "CE-12.2",
+      "E15"
+     ],
+     "holds": [
+      "X10"
+     ]
+    }
+   ]
+  }
+ ],
+ "full_analysis": {
+  "count": 3,
+  "rule": "the events that move the finish date most; ties go to the lower number"
+ },
+ "recovery": {
+  "status": "assumption",
+  "note": "Every value here is the author's assumption, not measured and not taken from a source.",
+  "notice_days": 14,
+  "normal_hours_per_day": 8,
+  "overtime_hours_per_day": 2,
+  "overtime_efficiency": 0.7,
+  "overtime_limit_days": 28,
+  "overtime_pay_multiple": 1.5,
+  "labour_rate_rmb_per_hour": 60,
+  "overtime_risk_classes": [
+   "civil",
+   "steel",
+   "mep",
+   "fitout"
+  ],
+  "overlap_share": 0.333333,
+  "overlap_loss": 0.25,
+  "overlap_pairs": [
+   {
+    "first": "C11",
+    "second": "C12",
+    "reason": "Floors start in rooms whose walls are finished"
+   },
+   {
+    "first": "C12",
+    "second": "M12",
+    "reason": "Cooling units go into the first finished rooms"
+   },
+   {
+    "first": "M12",
+    "second": "M13",
+    "reason": "Pipework starts at the first installed units"
+   },
+   {
+    "first": "M13",
+    "second": "M14",
+    "reason": "Loops are flushed hall by hall"
+   },
+   {
+    "first": "M10",
+    "second": "M14",
+    "reason": "Main pipes are flushed hall by hall"
+   },
+   {
+    "first": "M14",
+    "second": "M15",
+    "reason": "Insulation follows the tested sections"
+   },
+   {
+    "first": "M15",
+    "second": "X11",
+    "reason": "Checks start on the finished sections"
+   }
+  ],
+  "pessimistic_overlap_loss": 0.5,
+  "optimistic_overtime_efficiency": 0.9
+ }
+}
