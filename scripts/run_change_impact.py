@@ -6,6 +6,7 @@ change_control/change_impact.xlsx (needs results/schedule.json).
 """
 from __future__ import annotations
 
+import itertools
 import sys
 from pathlib import Path
 
@@ -29,15 +30,27 @@ def baseline(sched: dict) -> ci.Plan:
     return ci.Plan.of(net, cpm.scaled(net, sched["duration_scale"]))
 
 
+def cheapest_overlap(after: ci.Plan, target: float, event_day: float, days: float, r: dict) -> dict:
+    """Lowest labour cost of any set of overlaps that wins back `days` (tries every set)."""
+    cost = ci.options(after, event_day, "overlap", r)
+    sets = [c for k in range(len(cost) + 1) for c in itertools.combinations(cost, k)]
+    good = [c for c in sets if after.finish - max(target, ci.apply(after, "overlap", c, r).finish) >= days - ci.TOL]
+    best = min(good, key=lambda c: sum(cost[o] for o in c))
+    return {"sets_tried": len(sets), "chosen": [list(o) for o in best], "labour_cost_rmb": sum(cost[o] for o in best)}
+
+
 def full_analysis(plan: ci.Plan, event: dict, row: dict, r: dict, day, choice=None) -> dict:
     after = ci.insert(plan, [event])
     crit_b, crit_a = plan.zero_float(), after.zero_float()
     shown = [a for a in after.net.ids if a in set(crit_b) | set(crit_a) | set(row["affected"])]
     if choice is None:
         rec = ci.compare(plan, event, r)
-    else:
-        rec = {m: ci.outcome(after, plan.finish, event["day"], m,
-                             [tuple(o) if m == "overlap" else o for o in v["chosen"]], r) for m, v in choice.items()}
+    else:                                                     # keep the switches, as in the workbook; the notice rule still holds
+        rec = {}
+        for m, v in choice.items():
+            can = ci.options(after, event["day"], m, r)
+            on = [tuple(o) if m == "overlap" else o for o in v["chosen"]]
+            rec[m] = ci.outcome(after, plan.finish, event["day"], m, [o for o in on if o in can], r)
     for m in rec.values():
         m["finish_after_date"] = day(m["finish_after"])
         m["share_won_back"] = m["days_won_back"] / row["completion_days"]
@@ -59,7 +72,8 @@ def full_analysis(plan: ci.Plan, event: dict, row: dict, r: dict, day, choice=No
             "path_before": plan.path(), "path_after": after.path(),
             "left_critical": [a for a in crit_b if a not in crit_a],
             "joined_critical": [a for a in crit_a if a not in crit_b],
-            "bars": bars, "recovery": rec}
+            "bars": bars, "recovery": rec, "cheapest_overlap":
+                cheapest_overlap(after, plan.finish, event["day"], rec["overlap"]["days_won_back"], r)}
 
 
 def study(cfg: dict, keep: dict | None = None) -> tuple[ci.Plan, dict, dict]:

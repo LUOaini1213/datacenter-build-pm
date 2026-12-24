@@ -6,8 +6,8 @@
    "started work may be held"
   ]
  },
- "mutants": 24,
- "caught": 24,
+ "mutants": 26,
+ "caught": 26,
  "missed": [],
  "faults": [
   {
@@ -125,6 +125,12 @@
    "by": "test_recovery_cannot_be_improved"
   },
   {
+   "file": "change_impact.py",
+   "fault": "float measured on the earlier of two predecessors",
+   "caught": true,
+   "by": "test_float_is_measured_on_the_predecessor_that_finishes_last"
+  },
+  {
    "file": "msproject.py",
    "fault": "start-to-start links exported as finish-to-start",
    "caught": true,
@@ -153,7 +159,13 @@
    "fault": "matrix shows float left as float used",
    "caught": true,
    "by": "test_workbook_is_the_one_that_was_recalculated"
+  },
+  {
+   "file": "workbook.py",
+   "fault": "overtime switch ignores the notice period",
+   "caught": true,
+   "by": "test_workbook_is_the_one_that_was_recalculated"
   }
  ],
- "code_sha256": "85328cd4fe3c6566870fe93bcb174685dc5127ec7056ec61d09a0f51db5cd173"
+ "code_sha256": "d9f857a42f47d37c82239cdb92971171dba325165b684268608fcd2a01a57359"
 }

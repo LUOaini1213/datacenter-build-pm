@@ -90,6 +90,13 @@ def test_extra_work_that_ends_early_changes_nothing():
     assert [z[k] for k in ("float_before", "float_used", "float_left", "completion_days")] == [6, 6, 0, 2]
 
 
+def test_float_is_measured_on_the_predecessor_that_finishes_last():
+    # B (days 5-15) and C (5-9) both come before D (15-20); 3 days of extra work follow both
+    p = small([5, 10, 4, 5], [("M", "A", "FS", 0), ("A", "B", "FS", 0), ("A", "C", "FS", 0), ("B", "D", "FS", 0), ("C", "D", "FS", 0)])
+    x = ci.assess(p, event(5, ("S1", 3, ["C", "B"], ["D"])))
+    assert (x["float_of"], x["float_before"], x["float_used"], x["completion_days"]) == ("B", 0, 0, 3)
+
+
 # ------------------------------------------------------------------ the twelve events
 
 def test_events_file(cfg, plan, root):
@@ -210,6 +217,28 @@ def test_recovery_cannot_be_improved(cfg, plan, out):
             assert v["days_won_back"] + v["days_still_late"] == pytest.approx(f["days_added"], abs=1e-6)
 
 
+def test_cheapest_overlap(cfg, plan, out):
+    """No set of overlaps with the same gain costs less than the one the README names."""
+    r = cfg["recovery"]
+    for f in out["full_analysis"]:
+        e = next(x for x in cfg["events"] if x["id"] == f["id"])
+        after, v, low = ci.insert(plan, [e]), f["recovery"]["overlap"], f["cheapest_overlap"]
+        cost = ci.options(after, e["day"], "overlap", r)
+        assert low["sets_tried"] == 2 ** len(cost)
+        chosen = [tuple(o) for o in low["chosen"]]
+        reached = max(plan.finish, ci.apply(after, "overlap", chosen, r).finish)
+        assert after.finish - reached == pytest.approx(v["days_won_back"], abs=1e-6)
+        assert low["labour_cost_rmb"] == pytest.approx(sum(cost[o] for o in chosen), abs=1e-3)
+        assert low["labour_cost_rmb"] <= v["labour_cost_rmb"] + 1e-3
+        for k in range(len(cost) + 1):
+            for c in itertools.combinations(cost, k):
+                if sum(cost[o] for o in c) < low["labour_cost_rmb"] - 0.01:
+                    assert max(plan.finish, ci.apply(after, "overlap", c, r).finish) > reached + 1e-6
+    dearer = [f["id"] for f in out["full_analysis"]
+              if f["recovery"]["overlap"]["labour_cost_rmb"] > f["cheapest_overlap"]["labour_cost_rmb"] + 1]
+    assert dearer == ["CE-08"]                                       # README names this one only
+
+
 def test_recovery_takes_the_cheaper_option_first():
     # B and C follow each other; one day is needed; either alone gives it; C has the smaller crew
     p = small([10, 9, 9], [*CHAIN, ("B", "C", "FS", 0)])
@@ -294,6 +323,7 @@ def test_workbook_has_every_event_and_live_formulas(root, out, results):
 def test_workbook_is_the_one_that_was_recalculated(root, results, tmp_path, cfg):
     c = results["workbook_check"]
     assert c["different_from_python"] == 0 == c["changed_input"]["different_from_python"]
+    assert c["changed_notice"]["different_from_python"] == 0 and c["changed_notice"]["formulas"] == c["formulas"]
     sys.path[:0] = [str(root / "tools"), str(root / "scripts")]
     import check_workbook
     import run_change_impact
@@ -304,6 +334,14 @@ def test_workbook_is_the_one_that_was_recalculated(root, results, tmp_path, cfg)
     workbook.write(tmp_path / "new.xlsx", plan, cfg, json.loads(json.dumps(out)))
     count, wrong = check_workbook.compare(committed, tmp_path / "new.xlsx")
     assert wrong == [] and count == c["formulas"]
+    a, b = openpyxl.load_workbook(committed), openpyxl.load_workbook(tmp_path / "new.xlsx")
+    for ws in a:                                                      # same formulas and texts, not only the same values
+        assert [[x.value for x in line] for line in ws.iter_rows()] == [[x.value for x in line] for line in b[ws.title].iter_rows()]
+    sheet = a["CE-11"]                                                # the switches follow the notice period
+    head = next(r[0].row for r in sheet.iter_rows() if r[0].value == "ID")
+    m12 = next(r[0].row for r in sheet.iter_rows(min_row=head) if r[0].value == "M12")
+    assert "Assumptions!$B$7" in sheet[f"N{m12}"].value and "Assumptions!$B$7" in sheet["D14"].value
+    assert a["Assumptions"]["A7"].value.startswith("Notice")
 
 
 def test_files_carry_no_names(root):

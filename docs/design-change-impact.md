@@ -100,3 +100,7 @@ Microsoft Project XML; one before-and-after bar chart in `figures/`.
 - **Float left.** The first definition (latest start of `j` - released after) gave more float after CE-05 than before it,
   because the cameras arrive before they are needed. Float left is now float before - float used. The days added to
   completion did not change.
+- **Recovery switches in the workbook.** "Allowed" was a typed 1 or 0, so a new notice period changed nothing. It is now a
+  formula, and the workbook check also changes the notice period.
+- **Lowest cost of overlap.** All sets of overlaps are now tried as a check. For CE-08 a cheaper set wins back the same days;
+  the table keeps the result of the rule fixed above.

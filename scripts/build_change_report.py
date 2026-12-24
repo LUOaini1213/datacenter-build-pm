@@ -55,6 +55,10 @@ def main() -> int:
                f"{x['float_before']:.0f}", f"{x['float_used']:.0f}", f"{x['completion_days']:.1f}"] for x in ev],
              [13, 9, 47, 21, 37, 19, 12, 11, 13],
              [k for k, x in enumerate(ev, 1) if x["completion_days"] > 0.05]),
+        Spacer(1, 3),
+        Paragraph("Codes of affected work: C civil, S steel, E electrical, M mechanical, B building systems, X testing and handover; "
+                  "full names, causes and days are in change_impact.xlsx. An event with no float can still add no days, when its extra "
+                  "work ends before the affected activity was due to start.", BODY),
         Paragraph("Three largest events: days won back by overtime and by overlapping work, each on its own", H2),
         grid([["Event", "Finish before", "Finish after", "Days added", "Overtime wins back", "Labour cost, RMB",
                "Overlap wins back", "Labour cost, RMB"]] +
@@ -67,7 +71,7 @@ def main() -> int:
                   f"{s['overlap']['min_days']:.1f} to {s['overlap']['max_days']:.1f}. Neither fully recovers {top[0]['id']}: "
                   f"making the extra equipment takes {max(x['days'] for x in top[0]['steps']):.0f} days, and neither measure "
                   "touches a factory. Overtime efficiency, overlap, rework and pay rates are assumptions; site overheads and "
-                  "rework material are not counted.", BODY),
+                  "rework material are not counted, and the cost is not proven to be the lowest possible.", BODY),
         Spacer(1, 3),
         Image(str(ROOT / "figures" / "change_gantt.png"), width=150 * mm, height=150 * mm * 5.6 / 9.0),
         Paragraph(f"Method: impacted as-planned analysis (Society of Construction Law Delay and Disruption Protocol, 2nd "

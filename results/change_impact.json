@@ -1005,6 +1005,24 @@
      "finish_after_date": "2028-07-06",
      "share_won_back": 0.589223
     }
+   },
+   "cheapest_overlap": {
+    "sets_tried": 128,
+    "chosen": [
+     [
+      "M13",
+      "M14"
+     ],
+     [
+      "M14",
+      "M15"
+     ],
+     [
+      "M15",
+      "X11"
+     ]
+    ],
+    "labour_cost_rmb": 64677.055323
    }
   },
   {
@@ -1503,6 +1521,24 @@
      "finish_after_date": "2028-06-20",
      "share_won_back": 1.0
     }
+   },
+   "cheapest_overlap": {
+    "sets_tried": 16,
+    "chosen": [
+     [
+      "M13",
+      "M14"
+     ],
+     [
+      "M14",
+      "M15"
+     ],
+     [
+      "M15",
+      "X11"
+     ]
+    ],
+    "labour_cost_rmb": 64677.055323
    }
   },
   {
@@ -2002,6 +2038,20 @@
      "finish_after_date": "2028-06-20",
      "share_won_back": 1.0
     }
+   },
+   "cheapest_overlap": {
+    "sets_tried": 64,
+    "chosen": [
+     [
+      "M13",
+      "M14"
+     ],
+     [
+      "M15",
+      "X11"
+     ]
+    ],
+    "labour_cost_rmb": 40423.159577
    }
   }
  ],

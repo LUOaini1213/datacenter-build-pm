@@ -208,7 +208,7 @@ The two single-point-of-failure rules test whether a load is still connected, no
 
 ### Change matrix and schedule impact (simulated events)
 
-What does one change do to the finish date? I wrote 12 simulated change and delay events, added each one to the 82-activity plan and recalculated the critical path. 6 events are absorbed and 6 move the finish date. Float means the days a task can slip before the finish date moves.
+What does one change do to the finish date? I wrote 12 simulated change and delay events, added each one to the 82-activity plan and recalculated the critical path. 6 events are absorbed (no change to the finish date) and 6 move the finish date. Float means the days a task can slip before the finish date moves.
 
 | Event | Day | What happened | Type | Responsible | Float before | Float used | Days added to completion |
 |---|---|---|---|---|---|---|---|
@@ -225,7 +225,7 @@ What does one change do to the finish date? I wrote 12 simulated change and dela
 | CE-11 | 283 | Cooling units damaged in transit | supply delay | Contractor (equipment supplier) | 0 | 0 | 18.6 |
 | CE-12 | 320 | Owner raises the busway rating | owner change | Owner | 25 | 15 | 0.0 |
 
-The days must not be summed: all events together add 45.0 days, not 97.1, because they share the same path. An event with zero float before can still add nothing, when its extra work ends before the held activity was due to start.
+The days must not be summed: all events together add 45.0 days, not 97.1, because they share the same path. An event with zero float before can still add nothing, when its extra work ends before the held activity was due to start. The cause and the affected activities of each event are in the workbook.
 
 The three largest events in full, with two ways to win days back, each on its own:
 
@@ -236,12 +236,13 @@ The three largest events in full, with two ways to win days back, each on its ow
 | CE-08 | 2028-06-22 | 2028-07-07 | 14.8 | 14.8 | 243,755 | 14.8 | 52,550 |
 
 - **CE-07 is not fully recovered by either measure.** The longest added step is 105 days in a factory, which neither measure touches. Only the held activity and the work after it can still win days back.
-- **Overlap wins back at least as much here, on assumed rates.** With twice the overlap loss it wins back 14.3 instead of 20.2 days for CE-07; with more efficient overtime, overtime wins back 14.7. Each change alone keeps the order for CE-07; both together put overtime slightly ahead. Labour cost leaves out site overheads and rework material.
+- **Overlap wins back at least as much here, on assumed rates.** With twice the overlap loss it wins back 14.3 instead of 20.2 days for CE-07; with more efficient overtime, overtime wins back 14.7. Each change alone keeps the order for CE-07; both together put overtime slightly ahead.
+- **The labour cost is an estimate, not the lowest possible.** It leaves out site overheads and rework material. The program adds one measure at a time; trying all 64 sets of overlaps for CE-08 finds the same days for RMB 40,423 instead of 52,550.
 - **The rule of thumb is not enough.** "Extra days minus float" gives the network's answer for 5 of 12 events and too many days for the other 7, by up to 113. It ignores work that runs in parallel.
 
 ![Plan before and after the largest event](figures/change_gantt.png)
 
-**Checks.** With no event the plan is still 82 activities and 479 days. A small network worked by hand (finish day 20, then 22) gives the same answer. WPS Spreadsheets recalculated all 5,721 formulas of the workbook; 0 differ from Python, also after one input was changed. A script loaded the exported plan with the scheduling code of ProjectLibre 1.9.8, without opening its window: 82 activities, 21 critical, every finish time equal to the minute. 24 of 24 faults planted in the new code are caught by the tests; the first run caught 23, and one test was made stricter (`results/mutation_change.json`).
+**Checks.** With no event the plan is still 82 activities and 479 days. A small network worked by hand (finish day 20, then 22) gives the same answer. WPS Spreadsheets recalculated all 5,886 formulas of the workbook; 0 differ from Python, also after a step length or the notice period was changed. A script loaded the exported plan with the scheduling code of ProjectLibre 1.9.8 (free planning software), without opening its window: 82 activities, 21 critical, every finish time equal to the minute. 26 of 26 faults planted in the new code are caught by the tests; the first run caught 23 of 24, and tests were added for the gaps (`results/mutation_change.json`).
 
 **Method.** Impacted as-planned analysis ([Society of Construction Law, Delay and Disruption Protocol, 2nd edition, part B, paragraph 11.6(a)](https://www.scl.org.uk/resources/delay-disruption-protocol)). The plan is assumed to run to plan until the event; a full time impact analysis would first update it with real progress. Rules and pass criteria were written before the code: [docs/design-change-impact.md](docs/design-change-impact.md).
 
@@ -264,7 +265,7 @@ python -m venv .venv
 
 To start from the raw data instead, run `scripts/fetch_weather.py` and `scripts/fetch_google_pue.py` first (network needed). Weather files are checked against the hashes in `data/raw_manifest.json`; the Google page changes its bytes without changing its figures, so its figures are compared with the committed table. A mismatch stops the script and leaves the committed files alone. Then run `scripts/run_all.py`. Raw files are kept in `data/raw/`, are never executed and are not committed.
 
-Tests: 156 offline tests in 13 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. Final run after adding tests aimed at the survivors: 182 of 190 killed with 127 tests; of the 8 remaining survivors, 8 are judged equivalent with a written reason and 0 are unexplained (all listed in `results/mutation.json`).
+Tests: 158 offline tests in 13 files (network access is blocked by a fixture), including hand-calculated cases, a regeneration check of this README and a check that every number in it is present in `results/`. Mutation testing (`scripts/mutation_test.py`): a seeded sample of AST mutants from 14 modules, scored only after a control mutant was killed. First run: 133 of 190 killed with 107 tests. Final run after adding tests aimed at the survivors: 182 of 190 killed with 127 tests; of the 8 remaining survivors, 8 are judged equivalent with a written reason and 0 are unexplained (all listed in `results/mutation.json`).
 
 ## Limitations
 
@@ -292,7 +293,7 @@ Tests: 156 offline tests in 13 files (network access is blocked by a fixture), i
 - **变更与工期影响**（**事件全部为模拟**）：12 条变更和延误，6 条被浮时或等待时间吸收，6 条推迟完工，最大三条推迟 14.8 至 34.3 天；加班可追回 11.7 至 15.4 天，搭接可追回 14.8 至 20.2 天（效率、返工、工价均为假设）。
 - **验收与后评价**：30 项调试清单与 5 个联调场景桌面校核；后评价报告章节结构依据发改评督规〔2024〕1103号第十四条。
 - **主要局限**：能耗模型仅略优于常数。电价为假设值，各城市共用同一租金；若各城市电价相同，同一规则会以极小差距改选和林格尔（呼和浩特）。14 条审查规则中 12 条是本人假设，国家标准条文未能从官方渠道取得。单点故障规则只检验连通性，不检验剩余容量：市电中断时若再失去一段发电机母线，剩余 14,000 kW，低于 20,000 kW 的 IT 负荷。运营首年 PUE 模型值为 1.223（计划入驻）和 1.327（入驻较慢的压力情景），均高于限值 1.2。
-- **工程质量**：156 个离线测试；变异测试结果见正文。各项假设逐条登记在 `config/assumptions.json`。
+- **工程质量**：158 个离线测试；变异测试结果见正文。各项假设逐条登记在 `config/assumptions.json`。
 
 ## Sources and licence
 

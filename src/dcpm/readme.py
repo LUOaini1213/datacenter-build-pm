@@ -59,7 +59,7 @@ def change_section(a, C, W, PL, MU):
     a("")
     a(f"What does one change do to the finish date? I wrote {C['events_total']} simulated change and delay events, added each one "
       f"to the {C['no_event']['activities']}-activity plan and recalculated the critical path. {C['events_absorbed']} events are "
-      f"absorbed and {C['events_that_move_finish']} move the finish date. Float means the days a task can slip before the finish "
+      f"absorbed (no change to the finish date) and {C['events_that_move_finish']} move the finish date. Float means the days a task can slip before the finish "
       "date moves.")
     a("")
     a(table(["Event", "Day", "What happened", "Type", "Responsible", "Float before", "Float used", "Days added to completion"],
@@ -68,7 +68,8 @@ def change_section(a, C, W, PL, MU):
     a("")
     a(f"The days must not be summed: all events together add {n(C['all_together_days'], 1)} days, not "
       f"{n(C['sum_of_single_results_days'], 1)}, because they share the same path. An event with zero float before can still add "
-      "nothing, when its extra work ends before the held activity was due to start.")
+      "nothing, when its extra work ends before the held activity was due to start. The cause and "
+      "the affected activities of each event are in the workbook.")
     a("")
     a("The three largest events in full, with two ways to win days back, each on its own:")
     a("")
@@ -86,7 +87,11 @@ def change_section(a, C, W, PL, MU):
       "in a factory, which neither measure touches. Only the held activity and the work after it can still win days back.")
     a(f"- **Overlap wins back at least as much here, on assumed rates.** With twice the overlap loss it wins back {n(hi[big]['overlap'], 1)} "
       f"instead of {n(top[0]['recovery']['overlap']['days_won_back'], 1)} days for {big}; with more efficient overtime, overtime wins back "
-      f"{n(ef[big]['overtime'], 1)}. Each change alone keeps the order for {big}; both together put overtime slightly ahead. Labour cost leaves out site overheads and rework material.")
+      f"{n(ef[big]['overtime'], 1)}. Each change alone keeps the order for {big}; both together put overtime slightly ahead.")
+    late = next(f for f in top if f["recovery"]["overlap"]["labour_cost_rmb"] > f["cheapest_overlap"]["labour_cost_rmb"] + 1)
+    a(f"- **The labour cost is an estimate, not the lowest possible.** It leaves out site overheads and rework material. The program "
+      f"adds one measure at a time; trying all {late['cheapest_overlap']['sets_tried']} sets of overlaps for {late['id']} finds the same days for RMB "
+      f"{n(late['cheapest_overlap']['labour_cost_rmb'])} instead of {n(late['recovery']['overlap']['labour_cost_rmb'])}.")
     a(f"- **The rule of thumb is not enough.** \"Extra days minus float\" gives the network's answer for {rt['same_as_network']} of "
       f"{C['events_total']} events and too many days for the other {rt['different']}, by up to {n(rt['largest_error_days'])}. It "
       "ignores work that runs in parallel.")
@@ -96,11 +101,11 @@ def change_section(a, C, W, PL, MU):
     pu = PL["progress_update"]
     a(f"**Checks.** With no event the plan is still {C['no_event']['activities']} activities and {n(C['no_event']['finish_days'])} days. A small "
       f"network worked by hand (finish day {n(hc['finish_before'])}, then {n(hc['finish_after'])}) gives the same answer. {W['program']} "
-      f"recalculated all {n(W['formulas'])} formulas of the workbook; {W['different_from_python']} differ from Python, also after one input was "
-      f"changed. A script loaded the exported plan with the scheduling code of {PL['program']}, without opening its window: "
+      f"recalculated all {n(W['formulas'])} formulas of the workbook; {W['different_from_python']} differ from Python, also after a "
+      f"step length or the notice period was changed. A script loaded the exported plan with the scheduling code of {PL['program']} (free planning software), without opening its window: "
       f"{PL['activities']} activities, {PL['critical_activities']} critical, every finish time equal to the minute. {MU['caught']} of "
-      f"{MU['mutants']} faults planted in the new code are caught by the tests; the first run caught {MU['first_run']['caught']}, "
-      "and one test was made stricter (`results/mutation_change.json`).")
+      f"{MU['mutants']} faults planted in the new code are caught by the tests; the first run caught "
+      f"{MU['first_run']['caught']} of {MU['first_run']['mutants']}, and tests were added for the gaps (`results/mutation_change.json`).")
     a("")
     a(f"**Method.** {C['method']['name'].capitalize()} ([{C['method']['reference']}]({C['method']['url']})). The plan is assumed to run "
       "to plan until the event; a full time impact analysis would first update it with real progress. Rules and pass criteria were "

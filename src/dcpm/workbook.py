@@ -36,7 +36,7 @@ class Book:
         self.wb.set_calc_mode("auto")
         base = {"font_name": "Arial", "font_size": 10, "valign": "top"}
         self.fmt = {}
-        for name, x in {"text": {"text_wrap": True, "indent": 1}, "plain": {}, "day": {"num_format": "0.0"},
+        for name, x in {"text": {"text_wrap": True, "indent": 1}, "plain": {"indent": 1}, "day": {"num_format": "0.0"},
                         "int": {"num_format": "0"}, "date": {"num_format": "yyyy-mm-dd"},
                         "money": {"num_format": "#,##0"}, "ratio": {"num_format": "0.0000"},
                         "title": {"bold": True, "font_size": 14}, "note": {"font_color": "#555555"},
@@ -44,7 +44,7 @@ class Book:
                         "bold": {"bold": True}, "bold_day": {"bold": True, "num_format": "0.0"},
                         "in_day": {"bg_color": "#FFF2CC", "num_format": "0.0"},
                         "in_int": {"bg_color": "#FFF2CC", "num_format": "0"},
-                        "in_num": {"bg_color": "#FFF2CC", "num_format": "0.######"},
+                        "in_num": {"bg_color": "#FFF2CC", "num_format": "General"},
                         "in_date": {"bg_color": "#FFF2CC", "num_format": "yyyy-mm-dd"}}.items():
             self.fmt[name] = self.wb.add_format({**base, **x})
         self.red = self.wb.add_format({"font_color": "#C00000", "bold": True})
@@ -52,6 +52,7 @@ class Book:
 
     def sheet(self, name, title, note, widths, landscape=True):
         ws = self.wb.add_worksheet(name)
+        ws.set_row(0, 21)
         ws.write("A1", title, self.fmt["title"])
         ws.write("A2", note, self.fmt["note"])
         for k, w in enumerate(widths):
@@ -305,7 +306,8 @@ def write(path, plan: ci.Plan, cfg: dict, out: dict) -> dict:
     for k, text in enumerate((
             "Overtime: extra hours for labour work that starts after the notice period; not for factories, tests or authorities.",
             "Overlap: a listed activity starts before the one ahead of it is finished; crowding and rework lengthen it.",
-            "Not counted: site overheads, damages for delay, material for rework. All recovery values are assumptions."), q + 1):
+            "Not counted: site overheads, damages for delay, material for rework. All recovery values are assumptions.",
+            "Days won back count up to the delay, not beyond it. The labour cost is not proven to be the lowest possible."), q + 1):
         b.put(s, f"A{k}", text, "note")
 
     s = ws["Read me"]
@@ -318,7 +320,7 @@ def write(path, plan: ci.Plan, cfg: dict, out: dict) -> dict:
             ", ".join(x["id"] for x in out["full_analysis"]) + ": the whole plan before the event, after it, and with each measure.",
             "Event steps: the extra work each event brings. Baseline: the plan. Assumptions: rates and limits.",
             "",
-            "Yellow cells may be changed; every start, finish, float, date and cost follows by formula.",
+            "Yellow cells may be changed; every start, finish, float, date and cost follows by formula. Text does not.",
             "If you change a number, check again which recovery switches make sense: the switches were set by the program.",
             "Days are calendar days (seven-day week). Day 0 is the start date.",
             "Method: impacted as-planned analysis, Society of Construction Law Delay and Disruption Protocol, 2nd edition, "
@@ -345,8 +347,8 @@ def impact_sheet(b: Book, s, plan, e, full, r, A, B, step_row, first_row, start)
     # summary block (rows 4 to 9)
     for k, t in enumerate(("", "", "Before", "After event", "With overtime", "With overlap")):
         s.write(3, k, t, b.fmt["head"])
-    s.set_row(3, 28)
-    s.set_row(12, 40)
+    s.set_row(3, 30)
+    s.set_row(12, 44)
     for q, t in ((5, "Finish day"), (6, "Finish date"), (7, "Days late"), (8, "Days won back"), (9, "Labour cost, RMB")):
         b.put(s, f"B{q}", t, "bold")
     for c, src, p in (("C", "F", plan), ("D", "I", after), ("E", "S", ot), ("F", "W", lap)):
@@ -359,7 +361,7 @@ def impact_sheet(b: Book, s, plan, e, full, r, A, B, step_row, first_row, start)
     b.f(s, "F9", f"=SUM(H14:H{13 + len(pairs)})", full["recovery"]["overlap"]["labour_cost_rmb"], "money")
     b.put(s, "H4", "Event day", "bold")
     b.f(s, "J4", f"='Event steps'!B{first_row[e['id']]}", e["day"], "int")
-    b.put(s, "H5", "Critical path after the event:", "bold")
+    b.put(s, "H5", "Critical path after the event (text, for the values as published):", "bold")
     b.put(s, "H6", " > ".join(full["path_after"]))
     b.put(s, "H7", "No longer critical: " + ", ".join(full["left_critical"]))
 
@@ -367,6 +369,7 @@ def impact_sheet(b: Book, s, plan, e, full, r, A, B, step_row, first_row, start)
     for k, t in enumerate(("First", "Reason", "Second", "Allowed", "On (1/0)", "Overlap days", "Extra days", "Labour cost, RMB")):
         s.write(12, k, t, b.fmt["head"])
     allowed = ci.options(after, e["day"], "overlap", r)
+    after_notice = f">=$J$4+{A['notice']}-0.000001"
     x_of = {i: v for i, v in zip(net.ids, net.info)}
     replace, extra_terms = {}, {}
     for k, p in enumerate(pairs):
@@ -376,7 +379,7 @@ def impact_sheet(b: Book, s, plan, e, full, r, A, B, step_row, first_row, start)
         b.put(s, f"A{q}", p["first"])
         b.put(s, f"B{q}", p["reason"])
         b.put(s, f"C{q}", p["second"])
-        b.put(s, f"D{q}", int(key in allowed), "int")
+        b.f(s, f"D{q}", f"=IF(AND(H{R[p['first']]}{after_notice},H{R[p['second']]}{after_notice}),1,0)", int(key in allowed), "int")
         b.put(s, f"E{q}", on, "in_int")
         b.f(s, f"F{q}", f"=D{q}*E{q}*D{R[p['first']]}*{A['share']}", on * eff["overlap"])
         b.f(s, f"G{q}", f"=F{q}*{A['loss']}", on * eff["extra"])
@@ -427,7 +430,10 @@ def impact_sheet(b: Book, s, plan, e, full, r, A, B, step_row, first_row, start)
         b.f(s, f"M{q}", f"=IF(K{q}<0.000001,1,0)", int(after.at(a, "tf") <= ci.TOL), "int")
         on = a in chosen
         eff = ci.overtime_effect(d, r)
-        b.put(s, f"N{q}", int(a in can), "int")
+        if x["crew"] > 0 and x["risk"] in r["overtime_risk_classes"]:
+            b.f(s, f"N{q}", f"=IF(H{q}{after_notice},1,0)", int(a in can), "int")
+        else:                                             # factory, test or authority: never
+            b.put(s, f"N{q}", 0, "int")
         b.put(s, f"O{q}", int(on), "in_int")
         b.f(s, f"P{q}", f"=IF(N{q}*O{q}=1,MIN(D{q}/(1+{gain}),{A['ot_limit']}),0)", on * eff["days_on"])
         b.f(s, f"Q{q}", f"=D{q}-P{q}*{gain}", ot.d[k])

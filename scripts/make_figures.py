@@ -131,7 +131,8 @@ def change_gantt(c):
         ax.barh(k - 0.19 if b["before"] else k, b["after"][1] - b["after"][0], left=b["after"][0], height=0.3,
                 color=ORANGE if b["step"] else BLUE)
         if b["critical_after"]:
-            ax.text(b["after"][1] + 3, k - 0.19 if b["before"] else k, "critical", va="center", fontsize=7, color="#4a5568")
+            ax.text(b["after"][1] + 3, k - 0.19 if b["before"] else k, "critical", va="center", fontsize=7, color="#4a5568",
+                    bbox={"facecolor": "white", "edgecolor": "none", "pad": 0.6})
     ax.axvline(day, c="k", lw=0.8, ls=":")
     ax.text(day + 3, -0.9, f"event, day {day}", fontsize=8, va="center")
     ax.axvline(f["finish_before_days"], c="#718096", lw=0.8)

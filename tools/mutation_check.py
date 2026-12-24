@@ -48,11 +48,13 @@ FAULTS = [
     ("change_impact", "factory work may go on overtime", ' and x[a]["risk"] in r["overtime_risk_classes"]', ''),
     ("change_impact", "dearest option first", 'best = min(gains, key', 'best = max(gains, key'),
     ("change_impact", "unneeded options are kept", 'chosen = rest', 'pass'),
+    ("change_impact", "float measured on the earlier of two predecessors", 'measured = max(after, key', 'measured = min(after, key'),
     ("msproject", "start-to-start links exported as finish-to-start", '"SS": 3}', '"SS": 1}'),
     ("msproject", "lag exported in the wrong unit", 'lag * MINUTES * 10', 'lag * MINUTES'),
     ("msproject", "end of day shown as next morning", 'if finish and m == 0 and total > 0:', 'if False:'),
     ("workbook", "added days formula subtracts nothing", 'f"=MAX(0,M{q}-N{q})", x["completion_days"]', 'f"=M{q}", x["float_used"]'),
     ("workbook", "matrix shows float left as float used", '("N", "P", "float_used")', '("N", "Q", "float_left")'),
+    ("workbook", "overtime switch ignores the notice period", 'f"=IF(H{q}{after_notice},1,0)"', 'f"={int(a in can)}"'),
 ]
 
 

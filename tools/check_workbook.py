@@ -1,9 +1,10 @@
 """Recalculate the workbook in a spreadsheet program and compare it with Python (Windows, WPS or Excel).
 
-Two runs on temporary copies:
+Three runs on temporary copies:
   1. as committed: every formula must give the value Python stored in the file;
   2. one yellow cell changed (extra units of CE-07 arrive 20 days sooner): the workbook must match a workbook
-     built by Python from the changed input.
+     built by Python from the changed input;
+  3. the notice period changed from 14 to 30 days, which rules out one overtime activity of CE-11: same comparison.
 Writes results/workbook_check.json.  `--check` only tests that the record belongs to the committed workbook.
 """
 from __future__ import annotations
@@ -84,24 +85,35 @@ def main() -> int:
         cfg2 = copy.deepcopy(cfg)
         step = next(s for e in cfg2["events"] for s in e["steps"] if s["id"] == "CE-07.2")
         old, step["days"] = step["days"], step["days"] - 20
-        plan, out, _ = run.study(cfg2, keep=load_json(ROOT / "results" / "change_impact.json"))
-        expected, changed = tmp / "expected.xlsx", tmp / "changed.xlsx"
-        workbook.write(expected, plan, cfg2, out)
-        shutil.copy(BOOK, changed)
         cell = next(f"E{r[0].row}" for r in openpyxl.load_workbook(BOOK)["Event steps"].iter_rows(min_row=6)
                     if r[2].value == "CE-07.2")
-        recalculate(changed, "Event steps", cell, step["days"])
-        count2, wrong2 = compare(changed, expected)
+        keep = load_json(ROOT / "results" / "change_impact.json")
+        cfg3 = copy.deepcopy(cfg)
+        cfg3["recovery"]["notice_days"] = 30
+        notice = next(f"B{r[0].row}" for r in openpyxl.load_workbook(BOOK)["Assumptions"].iter_rows(min_row=5)
+                      if str(r[0].value).startswith("Notice"))
+        checks = []
+        for name, c2, sheet, at, value in (("days", cfg2, "Event steps", cell, step["days"]),
+                                           ("notice", cfg3, "Assumptions", notice, 30)):
+            plan, out, _ = run.study(c2, keep=keep)
+            expected, changed = tmp / f"{name}_expected.xlsx", tmp / f"{name}.xlsx"
+            workbook.write(expected, plan, c2, out)
+            shutil.copy(BOOK, changed)
+            recalculate(changed, sheet, at, value)
+            checks.append(compare(changed, expected))
+        (count2, wrong2), (count3, wrong3) = checks
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     dump_json(RECORD, {"program": app, "formulas": count, "different_from_python": len(wrong),
                        "changed_input": {"step": "CE-07.2", "cell": f"Event steps!{cell}", "from_days": old,
                                          "to_days": step["days"], "formulas": count2,
                                          "different_from_python": len(wrong2)},
+                       "changed_notice": {"cell": f"Assumptions!{notice}", "from_days": cfg["recovery"]["notice_days"], "to_days": 30,
+                                          "formulas": count3, "different_from_python": len(wrong3)},
                        "content_sha256": content_hash(BOOK)})
-    print(app, count, "formulas,", len(wrong), "different; after the change", count2, len(wrong2))
-    print("\n".join((wrong + wrong2)[:15]))
-    return 1 if wrong or wrong2 else 0
+    print(app, count, "formulas,", len(wrong), "different; after the changes", count2, len(wrong2), count3, len(wrong3))
+    print("\n".join((wrong + wrong2 + wrong3)[:15]))
+    return 1 if wrong or wrong2 or wrong3 else 0
 
 
 if __name__ == "__main__":
