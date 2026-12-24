@@ -6,6 +6,7 @@ Three runs on temporary copies:
      built by Python from the changed input;
   3. the notice period changed from 14 to 30 days, which rules out one overtime activity of CE-11: same comparison.
 Writes results/workbook_check.json.  `--check` only tests that the record belongs to the committed workbook.
+`--same FILE` compares a rebuilt copy with the committed workbook cell by cell; it needs no spreadsheet program.
 """
 from __future__ import annotations
 
@@ -58,6 +59,24 @@ def compare(got_path, want_path) -> tuple[int, list[str]]:
     return count, wrong
 
 
+def same_book(other_path) -> list[str]:
+    """Differences between another copy of the workbook and the committed one: sheets, text, formulas and stored values."""
+    a, b = openpyxl.load_workbook(other_path), openpyxl.load_workbook(BOOK)
+    if a.sheetnames != b.sheetnames:
+        return [f"sheets {a.sheetnames} instead of {b.sheetnames}"]
+    wrong = compare(other_path, BOOK)[1]
+    for ws in b:
+        if a[ws.title].dimensions != ws.dimensions:
+            wrong.append(f"{ws.title}: range {a[ws.title].dimensions} instead of {ws.dimensions}")
+        for line in ws.iter_rows():
+            for c in line:
+                x, y = a[ws.title][c.coordinate].value, c.value
+                close = abs(x - y) <= TOL if isinstance(x, (int, float)) and isinstance(y, (int, float)) else x == y
+                if not close:
+                    wrong.append(f"{ws.title}!{c.coordinate}: {x!r} instead of {y!r}")
+    return wrong
+
+
 def recalculate(path, *change) -> str:
     cmd = ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ROOT / "tools" / "recalculate.ps1"),
            "-Path", str(path)]
@@ -70,6 +89,10 @@ def recalculate(path, *change) -> str:
 
 
 def main() -> int:
+    if "--same" in sys.argv:
+        wrong = same_book(sys.argv[sys.argv.index("--same") + 1])
+        print("\n".join(wrong[:20]) or "the rebuilt workbook has the same cells as the committed one")
+        return 1 if wrong else 0
     if "--check" in sys.argv:
         fresh = load_json(RECORD)["content_sha256"] == content_hash(BOOK)
         print("workbook check belongs to the committed workbook" if fresh else "STALE: run tools/check_workbook.py")

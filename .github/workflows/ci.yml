@@ -29,4 +29,8 @@ jobs:
         run: |
           python scripts/mutation_test.py --check
           python tools/mutation_check.py --check
+          # the step above rebuilt the workbook: compare it cell by cell, then check the record of the committed file
+          cp change_control/change_impact.xlsx "$RUNNER_TEMP/rebuilt.xlsx"
+          git checkout -- change_control/change_impact.xlsx
+          python tools/check_workbook.py --same "$RUNNER_TEMP/rebuilt.xlsx"
           python tools/check_workbook.py --check
