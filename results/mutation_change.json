@@ -1,0 +1,159 @@
+{
+ "first_run": {
+  "mutants": 24,
+  "caught": 23,
+  "missed": [
+   "started work may be held"
+  ]
+ },
+ "mutants": 24,
+ "caught": 24,
+ "missed": [],
+ "faults": [
+  {
+   "file": "change_impact.py",
+   "fault": "steps may start before the event day",
+   "caught": true,
+   "by": "test_work_beside_other_work_costs_less_than_its_length"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "held activities are not held",
+   "caught": true,
+   "by": "test_hand_calculation"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "steps ignore the work they follow",
+   "caught": true,
+   "by": "test_hand_calculation"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "float measured to the latest finish",
+   "caught": true,
+   "by": "test_hand_calculation"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "all of the slip counted as float used",
+   "caught": true,
+   "by": "test_hand_calculation"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "float left ignores what was used",
+   "caught": true,
+   "by": "test_extra_work_that_ends_early_changes_nothing"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "added days include the float",
+   "caught": true,
+   "by": "test_matrix_recomputes_and_two_methods_agree"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "chain adds steps that run beside each other",
+   "caught": true,
+   "by": "test_matrix_recomputes_and_two_methods_agree"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "rule of thumb forgets the float",
+   "caught": true,
+   "by": "test_matrix_recomputes_and_two_methods_agree"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "started work may be held",
+   "caught": true,
+   "by": "test_senseless_events_are_refused"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "overtime without its limit",
+   "caught": true,
+   "by": "test_overtime_hand_values"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "overtime hours count in full",
+   "caught": true,
+   "by": "test_overtime_hand_values"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "overtime paid at the normal rate",
+   "caught": true,
+   "by": "test_overtime_hand_values"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "overlap without crowding and rework",
+   "caught": true,
+   "by": "test_overlap_hand_values"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "second activity may finish before the first",
+   "caught": true,
+   "by": "test_overlap_hand_values"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "no notice before a measure starts",
+   "caught": true,
+   "by": "test_only_work_after_the_notice_period_may_change"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "factory work may go on overtime",
+   "caught": true,
+   "by": "test_only_work_after_the_notice_period_may_change"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "dearest option first",
+   "caught": true,
+   "by": "test_recovery_cannot_be_improved"
+  },
+  {
+   "file": "change_impact.py",
+   "fault": "unneeded options are kept",
+   "caught": true,
+   "by": "test_recovery_cannot_be_improved"
+  },
+  {
+   "file": "msproject.py",
+   "fault": "start-to-start links exported as finish-to-start",
+   "caught": true,
+   "by": "test_project_xml_round_trip"
+  },
+  {
+   "file": "msproject.py",
+   "fault": "lag exported in the wrong unit",
+   "caught": true,
+   "by": "test_project_xml_round_trip"
+  },
+  {
+   "file": "msproject.py",
+   "fault": "end of day shown as next morning",
+   "caught": true,
+   "by": "test_project_xml_round_trip"
+  },
+  {
+   "file": "workbook.py",
+   "fault": "added days formula subtracts nothing",
+   "caught": true,
+   "by": "test_workbook_is_the_one_that_was_recalculated"
+  },
+  {
+   "file": "workbook.py",
+   "fault": "matrix shows float left as float used",
+   "caught": true,
+   "by": "test_workbook_is_the_one_that_was_recalculated"
+  }
+ ],
+ "code_sha256": "85328cd4fe3c6566870fe93bcb174685dc5127ec7056ec61d09a0f51db5cd173"
+}

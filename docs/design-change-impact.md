@@ -94,3 +94,9 @@ Failed: any of these differs by more than 0.01 day (exported plan: one hour, bec
 
 `results/change_impact.json`; in `change_control/`: a workbook with live formulas, a one-page PDF and the plan in
 Microsoft Project XML; one before-and-after bar chart in `figures/`.
+
+## Changed after the first run
+
+- **Float left.** The first definition (latest start of `j` - released after) gave more float after CE-05 than before it,
+  because the cameras arrive before they are needed. Float left is now float before - float used. The days added to
+  completion did not change.

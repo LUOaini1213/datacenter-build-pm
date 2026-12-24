@@ -36,6 +36,11 @@ study applies them as limits to a hypothetical later project; whether a newer do
 found (an article on the NDRC site dated 2026-07-27 mentions an April 2026 opinion that "严格PUE等能效指标管理"
 without figures).
 
+Delay analysis method: Society of Construction Law, Delay and Disruption Protocol, 2nd edition, February 2017,
+https://www.scl.org.uk/resources/delay-disruption-protocol (page read 2026-12-24). Guidance part B, paragraphs 4.3, 4.8,
+4.10 and 11.6(a), and core principle 8 were read. All rights reserved; only paragraph numbers are given here. The
+Protocol is guidance, not a contract, and is not specific to Chinese law.
+
 ## 3. Benchmarks from operators, approvals and tenders (verified)
 
 Listed with URL, page or section and date in `config/benchmarks.csv` (rows G, V, R, C, T, B). Local copies of the

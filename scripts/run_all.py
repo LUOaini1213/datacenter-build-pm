@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STEPS_RAW = ["build_weather.py"]
 STEPS = ["validate_google.py", "run_feasibility.py", "run_review.py", "run_control.py", "run_posteval.py",
-         "count_tests.py", "make_figures.py", "build_readme.py"]
+         "run_change_impact.py", "count_tests.py", "make_figures.py", "build_change_report.py", "build_readme.py"]
 
 
 def main() -> int:

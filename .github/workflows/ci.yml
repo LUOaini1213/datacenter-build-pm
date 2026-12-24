@@ -24,6 +24,9 @@ jobs:
         # the tests recompute some values only; this step covers calibration, Monte Carlo, tornado and breakevens
         run: |
           python scripts/run_all.py --from-derived
-          git diff --stat --exit-code -- README.md results ledger reports data config
+          git diff --stat --exit-code -- README.md results ledger reports data config change_control/baseline.xml
       - name: Mutation report is not older than the code
-        run: python scripts/mutation_test.py --check
+        run: |
+          python scripts/mutation_test.py --check
+          python tools/mutation_check.py --check
+          python tools/check_workbook.py --check

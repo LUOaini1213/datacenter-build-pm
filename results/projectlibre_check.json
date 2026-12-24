@@ -1,0 +1,26 @@
+{
+ "program": "ProjectLibre 1.9.8",
+ "window_opened": false,
+ "activities": 82,
+ "critical_activities": 21,
+ "finish": "2028-06-22T11:08:00",
+ "largest_finish_difference_minutes": 0.0,
+ "critical_flags_different": 0,
+ "progress_update": {
+  "entered": {
+   "C01": [
+    "2027-03-01T08:00",
+    "2027-03-23T17:00"
+   ],
+   "C02": [
+    "2027-03-24T08:00",
+    "2027-04-27T17:00"
+   ]
+  },
+  "finish": "2028-06-29T15:54:00",
+  "finish_cpm": "2028-06-29T15:54:00",
+  "finish_days_cpm": 486.8625,
+  "days_later": 7.470833
+ },
+ "xml_finish_days": 479.391667
+}

@@ -35,7 +35,8 @@ MODULES = ["energy", "psychro", "finance", "cpm", "evm", "topology", "review", "
            "report", "weather", "posteval", "benchmarks", "progress", "ledger"]
 PER_MODULE = 14
 SEED = 20261117
-COPY = ["src", "tests", "config", "data/derived", "results", "ledger", "reports", "templates", "scripts",
+COPY = ["src", "tests", "config", "data/derived", "results", "ledger", "reports", "templates", "scripts", "tools",
+        "change_control", "docs",
         "README.md", "LICENSE", "pytest.ini", "data/raw_manifest.json"]
 CONTROL = ("finance", "    return npv(rate, net) / (1.0 + np.asarray(rate, dtype=float))",
            "    return -npv(rate, net) / (1.0 + np.asarray(rate, dtype=float))")
